@@ -1,0 +1,71 @@
+{
+  "title": "Adrešu slazdi",
+  "hook": "Tu gribi atkal nosūtīt draugam monētas. Maka vēsturē ir adrese, kas sākas un beidzas tieši tāpat kā viņējā. Vai kopēsi?",
+  "card1": "Krāpnieki sūta niecīgas summas no līdzīgām [[address|adresēm]], lai tās parādītos tavā vēsturē. To sauc par adrešu saindēšanu. Ja kopē no vēstures, vari nokopēt viņu adresi.",
+  "analogy1": "Tas ir kā viltots kontakts „Mamma” ar gandrīz tādu pašu numuru. Viens nepareizs cipars, un zvans aiziet svešiniekam.",
+  "card2": "Vienmēr ņem adresi no avota: no paša drauga ziņas, no viņa maka ekrāna „Saņemt” vai no kontakta, ko pats esi saglabājis un pārbaudījis.",
+  "card3": "Ja summa ir svarīga, pārbaudi vairāk nekā pirmās un pēdējās četras rakstzīmes, jo daži viltojumi sakrīt abos galos. Palīdz arī vispirms nosūtīt nelielu testu.",
+  "sim": {
+    "history": {
+      "prompt": "Vēsturē ir divas adreses: tā, uz kuru pagājušajā nedēļā maksāji draugam, un vakardienas adrese, no kuras tev atnāca niecīga 0,001 monēta, ko tu neatceries. Abas sākas ar „bb1qx7” un beidzas ar „9kd2”.",
+      "newest": {
+        "label": "Nokopēt jaunāko, tā ir augšā",
+        "before": "Tu nokopē augšējo adresi un nosūti 20 monētas.",
+        "what": "Tu nosūtīji 20 mācību monētas uz krāpnieka viltoto adresi. Tās ir zaudētas.",
+        "why": "Niecīgais darījums bija ēsma, lai viltotā adrese nonāktu vēstures augšā.",
+        "how": "Krāpnieki veido adreses, kurām sakrīt pirmās un pēdējās rakstzīmes. Vidus ir atšķirīgs.",
+        "realLife": "Nekad nekopē adresi no vēstures, nepārbaudot, no kurienes tā nāk."
+      },
+      "compare": {
+        "label": "Salīdzināt pirmās un pēdējās rakstzīmes",
+        "before": "Tu pārbaudi katras adreses abus galus.",
+        "what": "Abas sakrīt. Tu joprojām nezini, kura ir īstā.",
+        "why": "Viltotās adreses ir veidotas tieši tā, lai izietu šo pārbaudi.",
+        "how": "Krāpnieka datoram nav grūti pielāgot dažas sakrītošas rakstzīmes katrā galā.",
+        "realLife": "Ja sakrīt abi gali, pārbaudi arī vidu vai palūdz adresi vēlreiz."
+      },
+      "ask": {
+        "label": "Palūgt draugam atsūtīt adresi vēlreiz",
+        "before": "Tu prasi adresi tieši draugam.",
+        "what": "Draugs to atsūtīja. Tā sakrīt ar pagājušās nedēļas adresi, nevis vakardienas. Tu droši nosūtīji monētas.",
+        "why": "Adrese no avota ir labāka par jebkuru atmiņu vai vēsturi.",
+        "how": "Dīvainais 0,001 pārvedums nāca no svešinieka, nevis no drauga.",
+        "realLife": "Saglabā makā pārbaudītus kontaktus un ignorē negaidītus mazus pārvedumus."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas ir adrešu saindēšana?",
+    "a": "Krāpnieki iespraucina viltotu adresi tavā vēsturē",
+    "b": "Vīruss, kas salauž maku",
+    "c": "Kad blokķēde tiek sabojāta",
+    "explanation": "Niecīgi pārvedumi no viltotām adresēm cenšas panākt, lai tu vēlāk nokopētu nepareizo adresi."
+  },
+  "q2": {
+    "prompt": "Kur visdrošāk iegūt drauga adresi?",
+    "a": "Maka vēsturē",
+    "b": "Tieši no drauga vai no kontakta, ko esi saglabājis un pārbaudījis",
+    "c": "Meklētājprogrammā",
+    "explanation": "Katru reizi ņem to no avota vai no kontakta, ko esi pats pārbaudījis."
+  },
+  "q3": {
+    "prompt": "Tu saņēmi 0,001 monētas no nepazīstamas adreses. Kas jādara?",
+    "a": "Nosūtīt atpakaļ",
+    "b": "Ignorēt un nekad nekopēt šo adresi",
+    "c": "Pateikt paldies, tā ir dāvana",
+    "explanation": "Negaidīti mazi pārvedumi bieži ir ēsma. Ignorē tos un neatbildi."
+  },
+  "misc": {
+    "poisonVirus": "„Tas ir vīruss.” Adrešu saindēšanai vīruss nav vajadzīgs. Tevi vienkārši pamudina nokopēt nepareizo adresi.",
+    "poisonBlock": "„Blokķēde ir saindēta.” Ar blokķēdi viss ir kārtībā. Viltots ieraksts parādās tikai tavā vēsturē.",
+    "historyCopy": "„No vēstures var droši kopēt.” Krāpnieki tur var iespraucināt viltotas adreses.",
+    "searchAddr": "„Adresi var atrast internetā.” Meklēšanas rezultātus var viltot. Pajautā draugam.",
+    "sendBack": "„Nosūtīt atpakaļ aiz pieklājības.” Tieši to viņi grib: atbilde atkal ieliek viņu adresi tavā vēsturē.",
+    "smallGift": "„Tā ir maza dāvana.” Negaidīti mazi pārvedumi parasti ir ēsma."
+  },
+  "t1": "Viltotām [[address|adresēm]] var būt tās pašas pirmās un pēdējās rakstzīmes.",
+  "t2": "Ņem adresi no avota, nevis no vēstures.",
+  "t3": "Ignorē negaidītus mazus pārvedumus un saglabā pārbaudītus kontaktus.",
+  "talk1": "Vai mēs kādreiz esam saglabājuši nepareizu numuru vai e-pastu? Kā mēs to pamanījām?",
+  "talk2": "Kā tu varētu pārbaudīt adresi ar draugu tā, lai krāpnieks to nevarētu atdarināt?"
+}

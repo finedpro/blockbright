@@ -1,0 +1,78 @@
+{
+  "title": "Viltotas vietnes un lietotnes",
+  "hook": "Tu meklē savu maka lietotni. Pirmais rezultāts saucas „Oficiālā maka lejupielāde”, un tam ir maza atzīme „Sponsorēts”. Vai pieskaries?",
+  "card1": "Krāpnieki maksā par reklāmām un kopē īstas vietnes un lietotnes. Kopija izskatās pareiza, bet nozog to, ko tu ievadi, vai lūdz „pievienoties” un kaut ko apstiprināt.",
+  "analogy1": "Viltota vietne ir kā viltots veikals ar īstā veikala izkārtni. Viss izskatās vienādi, līdz tu samaksā kasē.",
+  "card2": "Kad vietne lūdz pievienot [[wallet|maku]] un apstiprināt pieprasījumu, izlasi to. Apstiprinājums var ļaut vietnei vēlāk pārvietot tavas monētas, pat pēc tam, kad esi to pametis.",
+  "walk": {
+    "title": "Kā viltota maka lietotne nozog monētas",
+    "f1": "Tu meklē „maka lietotne” un pieskaries pašai augšējai reklāmai.",
+    "f2": "Atveras īstās vietnes kopija ar lielu lejupielādes pogu.",
+    "f3": "Lietotne izskatās īsta un lūdz „atjaunot” maku ar tavu [[seed-phrase|atkopšanas frāzi]].",
+    "f4": "Vārdi aiziet tieši pie krāpnieka, un viņš iztukšo maku."
+  },
+  "card3": "Instalē lietotnes tikai no sava telefona oficiālā veikala un pārbaudi izstrādātāja vārdu un atsauksmes. Svarīgu vietņu adreses ieraksti pats vai izmanto saglabātu grāmatzīmi.",
+  "sim": {
+    "search": {
+      "prompt": "Tu gribi instalēt maka lietotni. Meklēšana rāda sponsorētu rezultātu „WaIIet - Official” (ar diviem lielajiem I) un parasto rezultātu zem tā.",
+      "ad": {
+        "label": "Pieskarties sponsorētajam rezultātam un instalēt",
+        "before": "Tu instalē lietotni no reklāmas.",
+        "what": "Lietotne lūdza atjaunot maku ar atkopšanas frāzi. Dažās minūtēs visas tavas mācību monētas bija pazudušas.",
+        "why": "Reklāmu var nopirkt jebkurš, un nosaukumā mazo l vietā bija lielie I.",
+        "how": "Līdzīgi burti, piemēram, I un l vai 0 un O, liek viltotiem nosaukumiem izskatīties īstiem.",
+        "realLife": "Neinstalē maku no reklāmas. Ej uz oficiālo veikalu un pārbaudi izstrādātāju."
+      },
+      "check": {
+        "label": "Atvērt reklāmu, bet vispirms apskatīt adresi",
+        "before": "Tu pārbaudi adreses joslu, pirms kaut ko dari.",
+        "what": "Adrese bija „wallet-official-app.co”. Tā šķita dīvaina, tāpēc tu aizgāji. Nekas nav zaudēts.",
+        "why": "Pārbaudīt adresi ir labi, bet viltotas adreses var būt ļoti pārliecinošas.",
+        "how": "Krāpnieki reģistrē nosaukumus, kas izklausās oficiāli, ar nelielām atšķirībām.",
+        "realLife": "Vēl drošāk: nekad nesāc no reklāmas."
+      },
+      "store": {
+        "label": "Atvērt telefona veikalu, meklēt tur un pārbaudīt izstrādātāju",
+        "before": "Tu meklē oficiālajā veikalā.",
+        "what": "Tu atradi īsto lietotni ar miljoniem lejupielāžu un pareizo izstrādātāju. Tavas monētas ir drošībā.",
+        "why": "Oficiālie veikali pārbauda lietotnes, un izstrādātāja vārds un atsauksmes palīdz pamanīt viltojumus.",
+        "how": "Dažreiz viltotas lietotnes nonāk arī veikalos, tāpēc izstrādātāja vārds ir svarīgs.",
+        "realLife": "Ja šaubies, ņem saiti no paša maka oficiālās vietnes."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Reklāma meklēšanas rezultātos saucas „Oficiālā maka lejupielāde”. Kas ir patiesība?",
+    "a": "Reklāmas augšā vienmēr ir oficiālas",
+    "b": "Reklāmu var nopirkt jebkurš, tāpēc pats ej uz oficiālo veikalu",
+    "c": "Ja vietnei ir slēdzenīte, tā ir droša",
+    "explanation": "Krāpnieki arī pērk reklāmas. Sāc no oficiālā veikala vai saglabātas grāmatzīmes."
+  },
+  "q2": {
+    "prompt": "Vietne lūdz pievienot maku un apstiprināt pieprasījumu. Kas tev jāzina?",
+    "a": "Apstiprinājums var ļaut vietnei vēlāk pārvietot tavas monētas",
+    "b": "Tas ir tāpat kā pieteikšanās, nekas vairāk",
+    "c": "Apstiprinājumi beidzas, kad aizver vietni",
+    "explanation": "Izlasi katru pieprasījumu. Apstiprinājumi var ļaut vietnei pārvietot tavas monētas, un daudzi ir spēkā, līdz tu tos atsauc."
+  },
+  "q3": {
+    "prompt": "Maka lietotne uzreiz pēc instalēšanas prasa tavu atkopšanas frāzi. Ko tu dari?",
+    "a": "Ievadu to, lietotnei tā vajadzīga",
+    "b": "Ievadu tikai pusi",
+    "c": "Apstājos un vispirms pārbaudu, vai lietotne ir īsta",
+    "explanation": "Ievadi atkopšanas frāzi tikai tad, ja esi pārliecināts, ka lietotne ir īsta un tu atjauno savu maku."
+  },
+  "misc": {
+    "adOfficial": "„Reklāmas augšā ir oficiālas.” Reklāmu var nopirkt jebkurš, arī krāpnieki.",
+    "lockSafe": "„Slēdzenīte nozīmē, ka ir droši.” Slēdzenīte nozīmē tikai to, ka savienojums ir šifrēts. Viltotām vietnēm tā arī ir.",
+    "connectHarmless": "„Pievienoties ir tikai pieteikties.” Apstiprinājumi var ļaut vietnei pārvietot tavas monētas.",
+    "approvalOnce": "„Apstiprinājumi beidzas, kad aizveru vietni.” Daudzi ir spēkā, līdz tu tos atsauc.",
+    "restoreNeeded": "„Lietotnei darbībai vajag manu atkopšanas frāzi.” Jauns maks izveido savu. Ievadi savējo tikai lietotnē, par kuras īstumu esi pārliecināts.",
+    "halfPhrase": "„Ievadīt pusi frāzes ir droši.” Puse padara pārējo daudz vieglāk uzminamu."
+  },
+  "t1": "Neinstalē lietotnes un neatver maku vietnes no reklāmām.",
+  "t2": "Izlasi katru pieprasījumu, pirms to apstiprini savā [[wallet|makā]].",
+  "t3": "Izmanto oficiālo veikalu, pārbaudi izstrādātāju un ieraksti adreses pats.",
+  "talk1": "Kā mēs pārbaudām, ka lietotne ir īstā, pirms to instalējam?",
+  "talk2": "Kuras svarīgās vietnes mums vajadzētu saglabāt grāmatzīmēs?"
+}

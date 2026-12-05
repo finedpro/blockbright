@@ -1,0 +1,94 @@
+{
+  "title": "Slēdzenes taviem kontiem",
+  "hook": "Telefonā ienāk 6 ciparu pieteikšanās kods no tavas kripto lietotnes. Tu to neprasīji. Pēc minūtes drauga konts raksta: „Ups, es nejauši nosūtīju savu kodu uz tavu numuru. Vari pārsūtīt?”",
+  "card1": "Lietotnes, kas glabā monētas tavā vietā, aizsargā parole un otrs solis — [[two-factor|divfaktoru autentifikācija]] (2FA): kods no lietotnes vai SMS.",
+  "analogy1": "2FA ir kā durvis ar divām slēdzenēm. Zaglis, kurš nozadzis vienu atslēgu, tik un tā netiks iekšā, ja vien tu pats neiedosi viņam otru.",
+  "card2": "Vienreizējais kods ir tieši otrā atslēga. Ikviens, kas to prasa, pat no drauga konta, mēģina iekļūt tavā kontā. Nekad nedalies ar kodiem.",
+  "card3": "Izmanto garu un atšķirīgu paroli katram kontam un glabā tās paroļu pārvaldniekā. Ja no vienas vietnes noplūst dati, pārējās paliek drošībā.",
+  "adviceIntro": "Video tiek doti „drošības padomi”. Kuri ir slikti?",
+  "advice": {
+    "l1": {
+      "text": "Izmanto vienu spēcīgu paroli visur, lai neaizmirstu.",
+      "why": "Ja no vienas vietnes noplūst dati, visi konti ar šo paroli ir atvērti."
+    },
+    "l2": {
+      "text": "Ieslēdz 2FA ar autentifikatora lietotni.",
+      "why": "Kodu no lietotnes ir grūtāk nozagt nekā SMS."
+    },
+    "l3": {
+      "text": "Nosūti savu pieteikšanās kodu atbalstam, ja tas to prasa.",
+      "why": "Atbalstam nekad nevajag tavus kodus. Kas tos prasa, tas mēģina pieteikties tavā vietā."
+    },
+    "l4": {
+      "text": "Glabā garas un atšķirīgas paroles paroļu pārvaldniekā.",
+      "why": "Tas tās atceras tavā vietā, tāpēc tev nekad nav jāatkārto parole."
+    },
+    "l5": {
+      "text": "Ieraksti paroli savā profila aprakstā, lai to neaizmirstu.",
+      "why": "Visu publisko var redzēt ikviens."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "Drauga konts raksta: „Es nejauši nosūtīju tev savu pieteikšanās kodu, lūdzu, pārsūti to man!”",
+      "send": {
+        "label": "Nosūtīt kodu",
+        "before": "Tu nosūti 6 ciparus šim kontam.",
+        "what": "Viltotais „draugs” ar kodu pieteicās tavā lietotnes kontā un pārsūtīja visas tavas mācību monētas.",
+        "why": "Kods bija tavs: kāds pieteicās tavā kontā, un viņam vajadzēja šo kodu.",
+        "how": "Kodi tiek sūtīti uz tavu telefonu tieši tāpēc, ka tie drīkst būt tikai tev.",
+        "realLife": "Nekad nedalies ar pieteikšanās kodu, lai kurš to prasītu."
+      },
+      "call": {
+        "label": "Piezvanīt draugam un pārbaudīt",
+        "before": "Tu piezvani draugam, pirms kaut ko dari.",
+        "what": "Draugs saka, ka neko nesūtīja: viņa konts ir uzlauzts. Kods palika pie tevis.",
+        "why": "Pārbaudīt citā veidā bija gudri. Bet dalīties ar kodu nekad nav vajadzīgs, tāpēc to varēja vienkārši ignorēt.",
+        "how": "Krāpnieki bieži izmanto uzlauztus tavu paziņu kontus, jo tiem tu uzticies.",
+        "realLife": "Pasaki draugam, ka viņa konts ir uzlauzts, un nomaini arī savu paroli."
+      },
+      "change": {
+        "label": "Nedalīties un nomainīt paroli",
+        "before": "Tu ignorē lūgumu un uzreiz nomaini paroli.",
+        "what": "Kādam bija tava parole, bet otrajai slēdzenei viņš netika cauri. Tagad parole ir jauna, un viņš palika aiz durvīm.",
+        "why": "Negaidīts kods nozīmē, ka kāds ievadīja tavu paroli un mēģināja pieteikties.",
+        "how": "Viņu apturēja 2FA. Jaunā parole atņem atslēgu, kas viņam jau bija.",
+        "realLife": "Negaidīts kods ir brīdinājums: uzreiz nomaini paroli."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas ir 2FA?",
+    "a": "Otrs solis, piemēram, kods, papildus parolei",
+    "b": "Divas paroles vienam kontam",
+    "c": "Kaut kas, ko izmanto tikai bankas",
+    "explanation": "2FA ir kaut kas, ko tu zini (parole), plus kaut kas, kas tev ir (telefons vai lietotne)."
+  },
+  "q2": {
+    "prompt": "Tu saņēmi pieteikšanās kodu, ko neprasīji. Ko tas nozīmē?",
+    "a": "Tā ir tikai kļūme",
+    "b": "Iespējams, kāds mēģina pieteikties ar tavu paroli",
+    "c": "Tas vajadzīgs draugam",
+    "explanation": "Parasti kāds ir ievadījis tavu paroli. Nedalies ar kodu un nomaini paroli."
+  },
+  "q3": {
+    "prompt": "Kāpēc katram kontam izmantot atšķirīgu paroli?",
+    "a": "Ja no vienas vietnes noplūst dati, pārējās paliek drošībā",
+    "b": "Tam nav nozīmes, ja parole ir spēcīga",
+    "c": "Lai tās varētu mainīt katru nedēļu",
+    "explanation": "Noplūdušu paroli uzreiz izmēģina citās vietnēs. Atšķirīgas paroles to aptur."
+  },
+  "misc": {
+    "twoPasswords": "„2FA ir divas paroles.” Tā ir parole plus kaut kas, kas tev ir, piemēram, telefons.",
+    "onlyBanks": "„2FA izmanto tikai bankas.” To piedāvā lielākā daļa lietotņu. Ieslēdz to visur, kur vari.",
+    "codeGlitch": "„Nejauši kodi ir kļūmes.” Parasti kāds mēģina pieteikties ar tavu paroli.",
+    "codeShare": "„Draugam vajag manu kodu.” Tavs kods nevienam nekad nav vajadzīgs.",
+    "reuseOk": "„Ar vienu spēcīgu paroli pietiek visur.” Ja tā kādreiz noplūst, visi konti ar to ir atvērti.",
+    "pwChange": "„Galvenais ir bieži mainīt paroli.” Garas un atšķirīgas paroles ir svarīgākas nekā bieža maiņa."
+  },
+  "t1": "Ieslēdz [[two-factor|2FA]], vēlams ar autentifikatora lietotni.",
+  "t2": "Nekad nedalies ar pieteikšanās kodu, lai kurš to prasītu.",
+  "t3": "Izmanto garas un atšķirīgas paroles un glabā tās paroļu pārvaldniekā.",
+  "talk1": "Kuros mūsu ģimenes kontos ir ieslēgta 2FA?",
+  "talk2": "Ko mēs darītu, ja kāds no mūsu kontiem tiktu uzlauzts?"
+}

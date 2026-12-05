@@ -63,7 +63,7 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--font); font-size: 1rem; line-height: 1.55; color: var(--ink); background: var(--bg); }
-h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; letter-spacing: -0.025em; margin-block: 0 0.5em; }
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; letter-spacing: -0.025em; margin-block: 0 0.5em; overflow-wrap: break-word; }
 h1 { font-size: 1.9rem; font-weight: 800; }
 h2 { font-size: 1.3rem; font-weight: 700; }
 p { margin-block: 0 1em; text-wrap: pretty; }

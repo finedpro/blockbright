@@ -1,0 +1,71 @@
+{
+  "title": "Komisijas maksas un gaidīšana",
+  "hook": "Tu sūti monētas, un maks rāda „Gaida”. Pēc desmit minūtēm joprojām gaida. Vai kaut kas nogāja greizi?",
+  "card1": "Katrs [[transaction|darījums]] maksā [[fee|komisijas maksu]] datoriem, kas to pievieno [[block|blokam]]. Komisija aiziet tīklam, nevis tam, kam tu maksā.",
+  "analogy1": "Noslogota blokķēde ir kā autobuss ar ierobežotu vietu skaitu. Kad iekāpt grib daudzi, pirmie iekāpj tie, kas maksā vairāk. Mazas komisijas var pagaidīt nākamo autobusu.",
+  "card2": "Katrs jauns bloks, kas pievienots pēc bloka ar tavu darījumu, ir [[confirmation|apstiprinājums]]. Jo vairāk apstiprinājumu, jo grūtāk to mainīt. Veikali bieži gaida dažus apstiprinājumus, pirms uzskata maksājumu par veiktu.",
+  "card3": "Komisijas maksas mainās atkarībā no tīkla noslodzes. Pirms sūtīšanas apskati komisiju, ko rāda maks. Daži tīkli ir lēti, citi var būt dārgi.",
+  "sim": {
+    "busy": {
+      "prompt": "Tu gribi nosūtīt draugam 5 mācību monētas, bet tīkls ir ļoti noslogots. Maks piedāvā trīs komisijas līmeņus.",
+      "lowest": {
+        "label": "Izvēlēties zemāko iespējamo komisiju",
+        "before": "Tu maksā mazāko komisiju un gaidi.",
+        "what": "Tavs darījums gaidīja vairākas stundas, pirms izgāja cauri. Arī draugam bija jāgaida.",
+        "why": "Zema komisija noslogotā tīklā noliek tevi rindas beigās.",
+        "how": "Datori, kas veido blokus, parasti vispirms ņem darījumus, kas maksā vairāk.",
+        "realLife": "Ja nav steidzami, zema komisija der. Ja ir steidzami, maksā parasto."
+      },
+      "normal": {
+        "label": "Izvēlēties parasto komisiju (ieteicams)",
+        "before": "Tu maksā komisiju, ko iesaka maks.",
+        "what": "Darījums tika apstiprināts dažās minūtēs, un komisija bija saprātīga.",
+        "why": "Maki iesaka komisiju atkarībā no tā, cik noslogots tīkls ir tieši tagad.",
+        "how": "Tavs darījums iekļuva vienā no nākamajiem blokiem, jo tā komisija bija citu līmenī.",
+        "realLife": "Ieteiktā komisija parasti ir pareizā izvēle."
+      },
+      "again": {
+        "label": "Tas ir iestrēdzis, tāpēc nosūtīt vēlreiz ar lielāku komisiju",
+        "before": "Tu sūti vēl 5 monētas, kamēr pirmais darījums joprojām gaida.",
+        "what": "Beigās izgāja abi darījumi. Draugs saņēma 10 monētas 5 vietā, un tu divreiz samaksāji komisiju.",
+        "why": "Gaidošs darījums parasti nav pazudis. Atkārtota sūtīšana var nozīmēt, ka samaksāsi divreiz.",
+        "how": "Daži maki prot pareizi paātrināt vai atcelt gaidošu darījumu. Nosūtīt jaunu nav tas pats.",
+        "realLife": "Ja kaut kas gaida, esi pacietīgs un pārbaudi to bloku pārlūkā, pirms dari kaut ko citu."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas saņem tīkla komisiju?",
+    "a": "Cilvēks, kuram tu sūti monētas",
+    "b": "Tīkls, kas apstrādā darījumu",
+    "c": "Vienmēr maka lietotne",
+    "explanation": "Tīkla komisijas aiziet datoriem, kas pievieno blokus. Dažas lietotnes virsū pieliek savu komisiju, un tām tā jāparāda."
+  },
+  "q2": {
+    "prompt": "Tavs darījums jau ilgi gaida. Ko vislabāk darīt vispirms?",
+    "a": "Nosūtīt to vēlreiz",
+    "b": "Pagaidīt un pārbaudīt to bloku pārlūkā",
+    "c": "Uzskatīt, ka tas ir pazudis, un lūgt draugam atdot monētas",
+    "explanation": "„Gaida” parasti nozīmē tikai „rindā”. Pārbaudi, pirms dari kaut ko, kas liktu tev maksāt divreiz."
+  },
+  "q3": {
+    "prompt": "Kas ir apstiprinājums?",
+    "a": "Jauns bloks, kas pievienots pēc bloka ar tavu darījumu",
+    "b": "E-pasts no maka lietotnes",
+    "c": "Draugs saka, ka saņēma monētas",
+    "explanation": "Katrs jauns bloks virsū padara tavu darījumu grūtāk maināmu. Tāpēc veikali gaida apstiprinājumus."
+  },
+  "misc": {
+    "feeToReceiver": "„Komisija aiziet tam, kam es maksāju.” Tā aiziet tīklam, kas apstrādā darījumu.",
+    "feeToApp": "„Komisiju paņem maka lietotne.” Tīkla komisijas aiziet datoriem, kas pievieno blokus. Ja lietotne pieliek savu komisiju, tai tā jāparāda.",
+    "sendAgain": "„Vienkārši nosūtīšu vēlreiz.” Pirmais visticamāk vēl ir ceļā. Tu vari samaksāt divreiz.",
+    "pendingLost": "„Gaida nozīmē, ka pazudis.” Parasti tas vienkārši gaida rindā.",
+    "confirmEmail": "„Apstiprinājums ir e-pasts.” Tas ir jauns bloks ķēdē.",
+    "confirmFriend": "„Apstiprina mans draugs.” Darījumu apstiprina tikai tīkls."
+  },
+  "t1": "Katrs [[transaction|darījums]] maksā tīklam [[fee|komisijas maksu]].",
+  "t2": "Kad tīkls ir noslogots, tu maksā vairāk vai gaidi ilgāk.",
+  "t3": "„Gaida” nenozīmē „pazudis”. Pārbaudi, pirms sūti vēlreiz.",
+  "talk1": "Kur vēl cilvēki maksā vairāk, lai būtu ātrāk, piemēram, par ekspresspiegādi?",
+  "talk2": "Vai tu labāk maksātu vairāk vai gaidītu ilgāk? Kad tam ir nozīme?"
+}

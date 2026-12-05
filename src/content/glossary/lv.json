@@ -1,0 +1,23 @@
+{
+  "address": {"term": "adrese", "definition": "Publisks kods, kas apzīmē maku. Citiem tas vajadzīgs, lai sūtītu tev monētas."},
+  "wallet": {"term": "maks", "definition": "Lietotne vai ierīce, kas glabā tavu monētu atslēgas un ļauj tās sūtīt un saņemt."},
+  "private-key": {"term": "privātā atslēga", "definition": "Slepens kods, kas pierāda, ka monētas adresē pieder tev. Kam tā ir, tas var tās pārvietot."},
+  "seed-phrase": {"term": "atkopšanas frāze", "definition": "12 vai 24 vārdi, kas atjauno maku un visas tā atslēgas. Nekad nevienam to nerādi."},
+  "transaction": {"term": "darījums", "definition": "Monētu pārvedums no vienas adreses uz citu, kas ierakstīts blokķēdē."},
+  "fee": {"term": "komisijas maksa", "definition": "Neliela samaksa tīklam par darījuma apstrādi."},
+  "irreversible": {"term": "neatgriezenisks", "definition": "Nevar atsaukt. Apstiprinātu kriptodarījumu nevar atcelt vai atmaksāt."},
+  "blockchain": {"term": "blokķēde", "definition": "Kopīgs darījumu reģistrs, ko uztur daudzi datori un ko neviens nevar slepeni mainīt."},
+  "airdrop": {"term": "airdrop", "definition": "Bezmaksas monētu vai žetonu izdale daudziem makiem. Ir arī īsti, bet viltoti airdrop ir izplatīts triks, lai tu pievienotu savu maku."},
+  "phishing": {"term": "pikšķerēšana", "definition": "Viltība, kurā krāpnieki uzdodas par kādu uzticamu, bieži ar viltotu ziņu vai vietni, lai nozagtu tavas paroles vai atkopšanas frāzi."},
+  "cryptocurrency": {"term": "kriptovalūta", "definition": "Digitāla nauda, kas darbojas datoru tīklā, nevis bankā. Bitkoins bija pirmā."},
+  "block": {"term": "bloks", "definition": "Darījumu kopa, kas kopā tiek pievienota blokķēdei. Katrs bloks ir saistīts ar iepriekšējo."},
+  "exchange": {"term": "kriptobirža", "definition": "Platforma, kurā pērk un pārdod kriptovalūtu, bieži par eiro vai dolāriem. Lielākā daļa ir tikai pieaugušajiem."},
+  "volatility": {"term": "svārstīgums", "definition": "Cik stipri un ātri cena kāpj un krīt. Kriptovalūtu cenas ir ļoti svārstīgas."},
+  "rug-pull": {"term": "rug pull", "definition": "Krāpšana, kurā monētas veidotāji paņem pircēju naudu un pazūd, atstājot monētu gandrīz bez vērtības."},
+  "kyc": {"term": "KYC (identitātes pārbaude)", "definition": "Identitātes pārbaude, ko licencēta platforma veic, pirms tu vari to lietot, parasti ar personu apliecinošu dokumentu."},
+  "token": {"term": "žetons", "definition": "Monēta, kas izveidota jau esošā blokķēdē, nevis savā. Ikviens to var izveidot dažās minūtēs."},
+  "stablecoin": {"term": "stabilā monēta", "definition": "Monēta, kas cenšas vienmēr būt tikpat vērta kā parasta nauda, piemēram, 1 eiro vai 1 dolārs."},
+  "confirmation": {"term": "apstiprinājums", "definition": "Katrs jauns bloks, kas pievienots pēc bloka ar tavu darījumu. Jo vairāk apstiprinājumu, jo grūtāk to mainīt."},
+  "two-factor": {"term": "divfaktoru autentifikācija (2FA)", "definition": "Otrs solis piesakoties, piemēram, kods no lietotnes, papildus parolei."},
+  "leverage": {"term": "finanšu svira", "definition": "Tirgošanās ar aizņemtu naudu. Tā padara gan peļņu, gan zaudējumus daudz lielākus."}
+}

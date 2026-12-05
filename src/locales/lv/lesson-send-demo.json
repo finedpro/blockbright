@@ -1,0 +1,61 @@
+{
+  "title": "Prakse: monētu sūtīšana",
+  "hook": "Draugs lūdz nosūtīt 50 mācību monētas uz viņa maku. Viņš ielīmē savu [[address|adresi]] tērzēšanā.",
+  "card1": "[[address|Adrese]] ir kā [[wallet|maka]] konta numurs. Uz to monētas var sūtīt jebkurš, bet izņemt tās var tikai tas, kam ir [[private-key|privātā atslēga]].",
+  "card2": "Adreses ir garas un grūti lasāmas. Krāpnieki to izmanto: nomaina vienu rakstzīmi vai aizstāj tevis nokopēto adresi ar savējo.",
+  "card3": "Monētu sūtīšana izveido [[transaction|darījumu]]. Par tā apstrādi tu tīklam maksā arī nelielu [[fee|komisijas maksu]].",
+  "card4": "Kad darījums ir apstiprināts, tas ir [[irreversible|neatgriezenisks]]. Neviena banka nevar to atcelt vai atdot tev monētas.",
+  "sim": {
+    "paste": {
+      "prompt": "Drauga adrese ir atnākusi tērzēšanā. Ko tu darīsi, pirms nospied „Sūtīt”?",
+      "type": {
+        "label": "Ierakstīt adresi ar roku",
+        "before": "Tu pats pārraksti adresi zīmi pa zīmei.",
+        "what": "Tu kļūdījies vienā rakstzīmē. Tavas 50 mācību monētas aizgāja uz citu adresi un ir zaudētas uz visiem laikiem.",
+        "why": "Gandrīz jebkura pareiza garuma rakstzīmju virkne var būt derīga adrese, tāpēc tīkls to pieņēma un piegādāja monētas.",
+        "how": "Vidū nav bankas, kas pārbauda vārdus vai aptur kļūdas. Tīkls pārbauda tikai to, ka adresei ir derīgs formāts.",
+        "realLife": "Nekad neraksti adresi ar roku. Nokopē un ielīmē to, tad salīdzini pirmās 4 un pēdējās 4 rakstzīmes ar oriģinālu.",
+        "more": "Nepareizā adrese var kādam piederēt, bet var arī nevienam. Jebkurā gadījumā bez šīs adreses [[private-key|privātās atslēgas]] neviens nevar monētas atdot."
+      },
+      "send": {
+        "label": "Nokopēt, ielīmēt un uzreiz sūtīt",
+        "before": "Tu ielīmē adresi un sūti bez pārbaudes.",
+        "what": "Šoreiz monētas atnāca. Bet tu izlaidi pārbaudi, kas pasargā no ļaunprogrammatūras, kura aizstāj adreses.",
+        "why": "Dažas ļaunprātīgas programmas seko līdzi tam, ko tu kopē, un aizstāj maka adresi ar uzbrucēja adresi.",
+        "how": "Aizstāta adrese no pirmā acu uzmetiena izskatās pēc oriģināla, to atklāj tikai rakstzīmju salīdzināšana.",
+        "realLife": "Pēc ielīmēšanas vienmēr salīdzini pirmās 4 un pēdējās 4 rakstzīmes ar adresi, ko atsūtīja draugs."
+      },
+      "check": {
+        "label": "Nokopēt, ielīmēt un pārbaudīt pirmās un pēdējās 4 rakstzīmes",
+        "before": "Tu ielīmē adresi un salīdzini sākumu un beigas ar oriģinālu.",
+        "what": "Rakstzīmes sakrīt. Tavas 50 mācību monētas droši nonāk drauga makā.",
+        "why": "Kopēšana novērš drukas kļūdas, un pārbaude pamana aizstātu adresi.",
+        "how": "Nepareizai adresei gandrīz nekad nejauši nav tās pašas pirmās 4 un pēdējās 4 rakstzīmes kā pareizajai.",
+        "realLife": "Lielām summām vispirms nosūti nelielu testa maksājumu un palūdz draugam apstiprināt, ka tas atnāca."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Tu nosūtīji monētas uz nepareizu adresi. Ko var darīt?",
+    "a": "Lūgt biržai vai bankai atcelt",
+    "b": "Neko, ja vien šīs adreses īpašnieks pats tās neatdod",
+    "c": "Pagaidīt 24 stundas, un monētas atgriezīsies pašas",
+    "explanation": "Apstiprināts darījums ir neatgriezenisks. Monētas varētu atdot tikai saņēmēja adreses īpašnieks, un tikai tad, ja viņš to grib."
+  },
+  "q2": {
+    "prompt": "Kā visdrošāk ievadīt adresi?",
+    "a": "Ļoti rūpīgi to ierakstīt",
+    "b": "Nokopēt un ielīmēt, tad pārbaudīt pirmās un pēdējās 4 rakstzīmes",
+    "c": "Izmantot adresi, ko privātā ziņā atsūtīja izpalīdzīgs svešinieks",
+    "explanation": "Kopēšana novērš drukas kļūdas, un sākuma un beigu pārbaude pamana aizstātu adresi."
+  },
+  "misc": {
+    "refund": "Daudzi domā, ka maksājumu var atcelt. Blokķēdē to nevar neviens: apstiprināts darījums ir galīgs.",
+    "autoReturn": "Darījumi nebeidzas un neatgriežas. Ja adrese ir derīga, monētas tur paliek.",
+    "carefulTyping": "Pat rūpīgi rakstot gadās kļūdas, un pietiek ar vienu nepareizu rakstzīmi, lai visu zaudētu.",
+    "trustDm": "Svešinieka adrese ir vieta, kur aizietu tavas monētas. Izpalīdzīgi svešinieki privātās ziņās ir klasiska krāpšana."
+  },
+  "t1": "Nekad neraksti adresi ar roku.",
+  "t2": "Pēc ielīmēšanas salīdzini pirmās 4 un pēdējās 4 rakstzīmes.",
+  "t3": "Apstiprinātu darījumu nevar atsaukt."
+}

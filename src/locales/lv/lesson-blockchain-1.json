@@ -1,0 +1,78 @@
+{
+  "title": "Kā blokķēde veic uzskaiti",
+  "hook": "Tev ar draugiem ir kopīga burtnīca, kurā pierakstīts, kurš kuram parādā konfektes. Kādu dienu kāds slepeni izdzēš rindu. Kā tu to varētu pamanīt?",
+  "card1": "[[blockchain|Blokķēde]] ir kopīgs katra [[transaction|darījuma]] reģistrs. Tūkstošiem datoru ir viena un tā pati kopija, tāpēc neviens to nevar slepeni mainīt.",
+  "analogy1": "Iedomājies klases burtnīcu, kuras precīza kopija ir katram skolēnam. Ja kāds izmaina savējo, tā vairs nesakrīt ar pārējām, un klase to ignorē.",
+  "card2": "Darījumus apvieno [[block|blokā]]. Katrs jauns bloks ir saistīts ar iepriekšējo kā ķēdes posmi. Veca bloka maiņa salauztu visus posmus pēc tā.",
+  "walk": {
+    "title": "Kas notiek, kad tu sūti monētu",
+    "f1": "Tu nospied „Sūtīt”. Maks paraksta darījumu ar tavu [[private-key|privāto atslēgu]], lai pierādītu, ka monētas ir tavas.",
+    "f2": "Darījums nonāk tīklā. Datori pārbauda, ka paraksts ir pareizs un ka monētas tev tiešām ir.",
+    "f3": "Pārbaudītie darījumi tiek ielikti jaunā blokā, ko pievieno ķēdes beigās.",
+    "f4": "Katrs dators atjaunina savu kopiju. Darījums ir ierakstīts uz visiem laikiem, un ikviens to var apskatīt."
+  },
+  "card3": "Lielākā daļa blokķēžu ir publiskas. Ikviens var redzēt, kuras [[address|adreses]] kad un uz kurām sūtīja monētas. Tava vārda tur nav, bet pēdas paliek uz visiem laikiem.",
+  "sim": {
+    "record": {
+      "prompt": "Draugs saka, ka nosūtīja tev 30 monētas. Viņš parāda ekrānuzņēmumu ar uzrakstu „Nosūtīts!”.",
+      "trust": {
+        "label": "Noticēt ekrānuzņēmumam",
+        "before": "Tu uzskati ekrānuzņēmumu par pierādījumu, ka monētas ir nosūtītas.",
+        "what": "Monētas tā arī neatnāca. Ekrānuzņēmums bija rediģēts.",
+        "why": "Ekrānuzņēmums ir tikai attēls, un attēlu var mainīt jebkurš.",
+        "how": "Pierādījums ir pati blokķēde, nevis tās attēls. Katru īstu darījumu var atrast bloku pārlūka vietnē.",
+        "realLife": "Nekad nepieņem ekrānuzņēmumu kā maksājuma pierādījumu. Pārbaudi savu maku vai bloku pārlūku."
+      },
+      "wait": {
+        "label": "Mazliet pagaidīt un cerēt",
+        "before": "Tu gaidi, vai kaut kas notiks.",
+        "what": "Nekas nemainījās. Tu joprojām nezini, vai viņš kaut ko nosūtīja.",
+        "why": "Gaidīšana nedod faktus. Ja darījums būtu īsts, ieraksts jau pastāvētu.",
+        "how": "Lielākā daļa blokķēžu apstiprina darījumu sekundēs vai minūtēs, un tā statusu var pārbaudīt uzreiz.",
+        "realLife": "Negaidi un neminē. Pārbaudi."
+      },
+      "check": {
+        "label": "Atrast darījumu savā makā",
+        "before": "Tu atver maku un meklē ienākošo darījumu.",
+        "what": "Ienākoša darījuma nav. Tu to uzzināji uzreiz, bez strīda.",
+        "why": "Maks nolasa kopīgo reģistru. Ja tā nav blokķēdē, tas nav noticis.",
+        "how": "Maki un bloku pārlūki rāda katru darījumu uz tavu adresi ar laiku un summu.",
+        "realLife": "Patiesību rāda tavs maks vai bloku pārlūks. Ekrānuzņēmumi un solījumi — nē."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kāpēc blokķēdē ir tik grūti mainīt vecu darījumu?",
+    "a": "Tūkstošiem datoru ir viena un tā pati kopija, un bloki ir savstarpēji saistīti",
+    "b": "To aizsargā spēcīga parole",
+    "c": "Tas nav grūti: administrators var izdzēst kļūdas",
+    "explanation": "Katrs bloks ir saistīts ar iepriekšējo, un kopijas ir tūkstošiem datoru. Lai mainītu pagātni, vajadzētu vienlaikus mainīt gandrīz visas kopijas."
+  },
+  "q2": {
+    "prompt": "Ko ikviens var redzēt publiskā blokķēdē?",
+    "a": "Neko, kripto ir pilnīgi privāta",
+    "b": "Tavu vārdu un mājas adresi",
+    "c": "Kuras adreses cik un uz kurām sūtīja, un kad",
+    "explanation": "Lielākā daļa blokķēžu ir publiski reģistri. Redzamas adreses, summas un laiki, tāpēc padomā, pirms dalies ar savu adresi."
+  },
+  "q3": {
+    "prompt": "Draugs parāda ekrānuzņēmumu, ka viņš tev samaksāja. Kas ir īstais pierādījums?",
+    "a": "Ekrānuzņēmums",
+    "b": "Darījums, kas redzams tavā makā vai bloku pārlūkā",
+    "c": "Drauga vārds",
+    "explanation": "Blokķēde ir kopīgais reģistrs. Ja darījums tur ir, tas notika. Ja nav — nenotika."
+  },
+  "misc": {
+    "passwordProtected": "„Blokķēdi aizsargā spēcīga parole.” Runa nav par paroli, bet par tūkstošiem vienādu kopiju un saistītiem blokiem.",
+    "adminDeletes": "„Administrators var izdzēst kļūdas.” Administratora nav. Apstiprinātu darījumu neviens nevar izdzēst.",
+    "fullyPrivate": "„Kripto ir pilnīgi privāta.” Lielākajā daļā blokķēžu darījumi ir publiski, un pēdas paliek uz visiem laikiem.",
+    "namesVisible": "„Mans vārds un adrese ir blokķēdē.” Vārdu tur nav, bet adreses un summas ir, un dažreiz tās var sasaistīt ar cilvēkiem.",
+    "screenshotProof": "„Ekrānuzņēmums to pierāda.” Attēlus ir viegli rediģēt. Pierādījums ir blokķēdē.",
+    "friendWord": "„Ja draugs tā saka, tā ir taisnība.” Pat godīgi draugi kļūdās. Reģistrs rāda, kas patiešām notika."
+  },
+  "t1": "[[blockchain|Blokķēde]] ir kopīgs reģistrs, ko uztur tūkstošiem datoru.",
+  "t2": "Bloki ir saistīti, tāpēc pagātni nevar slepeni mainīt.",
+  "t3": "Pārbaudi savu maku vai bloku pārlūku. Ekrānuzņēmums nav pierādījums.",
+  "talk1": "Kur vēl cilvēki veic kopīgu uzskaiti, kurai visi uzticas, piemēram, apmeklējuma žurnālu vai rezultātu tabulu?",
+  "talk2": "Vai tas ir labi vai slikti, ka ikviens var redzēt blokķēdes darījumus? Kāpēc?"
+}

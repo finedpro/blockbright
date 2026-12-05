@@ -1,0 +1,71 @@
+{
+  "title": "Vecums, noteikumi un īstas platformas",
+  "hook": "Tev ir 14 gadi, un tu gribi izmēģināt īstu kripto lietotni. Tā prasa dzimšanas datumu un personu apliecinoša dokumenta fotoattēlu. Draugs saka: „Vienkārši izmanto mammas kontu.”",
+  "card1": "Lielākā daļa īstu kriptoplatformu, ko sauc par [[exchange|kriptobiržām]], pieņem tikai pieaugušos (18+). Pirms vari kaut ko nopirkt, tās pārbauda, kas tu esi. To sauc par [[kyc|KYC]].",
+  "analogy1": "Identitātes pārbaude ir kā dokumenta uzrādīšana bankā vai pērkot telefona numuru. Mazliet apgrūtinoši, bet noziedzniekiem kļūst grūtāk slēpt zagtu naudu.",
+  "card2": "Izmantot kāda cita kontu ir pret platformas noteikumiem. Kontu var iesaldēt kopā ar naudu, un tā īpašnieks atbild par visu, kas ar to darīts.",
+  "card3": "Daudzās valstīs, arī Latvijā, kriptovalūtas peļņa var tikt aplikta ar nodokli. Tas ir vēl viens iemesls darīt visu atklāti, kopā ar pieaugušo, kurš zina noteikumus.",
+  "sim": {
+    "account": {
+      "prompt": "Draugs saka: „Tev vēl nav 18? Vienkārši atver kontu ar mammas dokumentu. Viņa pat nepamanīs.”",
+      "borrow": {
+        "label": "Izmantot mammas dokumentu, nepajautājot",
+        "before": "Tu reģistrējies ar mammas datiem.",
+        "what": "Platforma pamanīja neparastu darbību un iesaldēja kontu. Mamma saņēma par to e-pastu, un nauda iestrēga.",
+        "why": "Konts pieder personai, kuras dokuments izmantots. Izmantot kāda identitāti bez atļaujas ir pret noteikumiem un grauj uzticēšanos.",
+        "how": "Platformas seko pazīmēm, ka kontu lieto nevis īpašnieks, un var to iesaldēt.",
+        "realLife": "Nekad neizmanto kāda cita identitāti, pat ne ģimenes locekļa. Tas var radīt nopietnas problēmas jums abiem."
+      },
+      "noCheck": {
+        "label": "Atrast lietotni, kas neprasa vecumu",
+        "before": "Tu meklē platformu bez pārbaudēm.",
+        "what": "Tu tādu atradi, bet tai nebija licences, atbalsta, un atsauksmes bija briesmīgas. Mācību monētas, ko tur ieliki, vairs nevarēja izņemt.",
+        "why": "Platformas, kas izlaiž pārbaudes, bieži izlaiž arī citus noteikumus, piemēram, par tavas naudas drošību.",
+        "how": "Licencētām platformām ES jāievēro noteikumi, tostarp identitātes pārbaude. Tās, kas to nedara, ir riskantas.",
+        "realLife": "Identitātes pārbaudes trūkums ir brīdinājuma signāls, nevis priekšrocība."
+      },
+      "talk": {
+        "label": "Aprunāties ar vecākiem un turpināt trenēties šeit",
+        "before": "Tu pastāsti vecākiem, ko gribi izmēģināt.",
+        "what": "Vecāki priecājās, ka pajautāji. Jūs vienojāties, ka tu turpināsi mācīties ar mācību monētām, un, kad būsi vecāks, jūs to izpētīsiet kopā.",
+        "why": "Pieaugušais var palīdzēt saprast noteikumus, un tu tos nepārkāp.",
+        "how": "Mācoties vispirms ar mācību monētām, tu jau zināsi slazdus, kad sāksi pa īstam.",
+        "realLife": "Kad pienāks laiks, sāc kopā ar pieaugušo, licencētā platformā un tikai ar nelielu summu."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kāpēc īstas kriptobiržas prasa tavu dokumentu?",
+    "a": "Lai pārbaudītu, kas tu esi, un apgrūtinātu noziedzniekus",
+    "b": "Tikai lai pārdotu tavus datus",
+    "c": "Tām tas nav jādara: ja pieklājīgi palūdz, tas nav obligāti",
+    "explanation": "Daudzās valstīs, arī ES, licencētām platformām jāpārbauda identitāte, lai cīnītos pret naudas atmazgāšanu un krāpšanu."
+  },
+  "q2": {
+    "prompt": "Tev ir mazāk par 18 gadiem, un tu gribi lietot īstu kriptobiržu. Kura ir labā izvēle?",
+    "a": "Izmantot vecāka dokumentu un būt uzmanīgam",
+    "b": "Aprunāties ar vecākiem, mācīties ar mācību monētām un pagaidīt, kamēr drīkstēsi",
+    "c": "Atrast lietotni bez vecuma pārbaudes",
+    "explanation": "Lielākā daļa kriptobiržu ir pieaugušajiem. Vispirms mācīties ar mācību monētām kopā ar uzticamu pieaugušo ir drošais ceļš."
+  },
+  "q3": {
+    "prompt": "Vai kriptovalūtas peļņa var tikt aplikta ar nodokli?",
+    "a": "Nē, kripto nodokļi neattiecas",
+    "b": "Tikai tad, kad monētas mainīsi atpakaļ pret eiro",
+    "c": "Jā, daudzās valstīs, arī Latvijā",
+    "explanation": "Nodokļu noteikumi dažādās valstīs atšķiras, bet kripto peļņa bieži tiek aplikta ar nodokli. Tas ir vēl viens iemesls darīt to atklāti kopā ar pieaugušo."
+  },
+  "misc": {
+    "sellData": "„Viņi tikai grib pārdot manus datus.” Daudzās valstīs identitātes pārbaudes prasa likums, lai cīnītos pret noziegumiem un krāpšanu.",
+    "optional": "„Identitātes pārbaudes nav obligātas.” Licencētām platformām jāpārbauda identitāte. Tās, kas to nedara, ir brīdinājuma signāls.",
+    "parentId": "„Izmantot vecāka dokumentu ir labi, ja esmu uzmanīgs.” Tas ir pret noteikumiem, kontu var iesaldēt, un tā īpašnieks var būt atbildīgs.",
+    "noCheckApp": "„Lietotne bez vecuma pārbaudes ir laba izvēle.” Nav pārbaudes parasti nozīmē, ka nav arī aizsardzības tev.",
+    "taxFree": "„Kripto nav apliekama ar nodokli.” Daudzās valstīs, arī Latvijā, kripto peļņa var tikt aplikta ar nodokli.",
+    "onlyCash": "„Nodokļi ir svarīgi tikai tad, kad mainu atpakaļ pret eiro.” Noteikumi dažādās valstīs atšķiras, un arī vienas monētas maiņa pret citu var tikt ņemta vērā."
+  },
+  "t1": "Lielākā daļa īstu kriptobiržu ir pieaugušajiem (18+) un pārbauda tavu identitāti.",
+  "t2": "Nekad neizmanto kāda cita kontu vai dokumentu, pat ne ģimenes locekļa.",
+  "t3": "Kripto peļņa var tikt aplikta ar nodokli. Kad pienāks laiks, sāc kopā ar pieaugušo un licencētā platformā.",
+  "talk1": "Kādus noteikumus mūsu ģimene grib naudas lietotnēm un maksājumiem internetā?",
+  "talk2": "Kad būsi pietiekami vecs, kā tu gribētu spert pirmo soli un kam tu jautātu?"
+}

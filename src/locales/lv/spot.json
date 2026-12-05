@@ -1,0 +1,86 @@
+{
+  "title": "Krāpšanas detektors",
+  "intro": "Ziņas, kas izskatās īstas, pa vienai. Krāpšana vai droši?",
+  "start": "Sākt",
+  "scam": "Krāpšana",
+  "safe": "Izskatās droši",
+  "right": "Labi pamanīts!",
+  "wrong": "Šoreiz ne.",
+  "itWasScam": "Tā bija krāpšana.",
+  "itWasSafe": "Tas bija droši.",
+  "next": "Nākamā ziņa",
+  "count": "{current}. ziņa no {total}",
+  "done": "Tu pareizi atpazini {score} no {total} ziņām.",
+  "again": "Spēlēt vēlreiz",
+  "best": "Labākais rezultāts: {score} no {total}",
+  "cardText": "Krāpšana vai nē? Pārbaudi savu aci",
+  "channel": {
+    "sms": "SMS",
+    "email": "E-pasts",
+    "game": "Spēles tērzēšana",
+    "dm": "Privāta ziņa",
+    "social": "Ieraksts grupā"
+  },
+  "m": {
+    "parcel": {
+      "from": "Piegādes dienests",
+      "text": "Tava paka gaida. Samaksā 1,99 € muitas nodevu šeit 24 stundu laikā: parcel-delivery-help.info",
+      "why": "Negaidīts maksājums, termiņš un dīvaina saite. Īsti piegādes dienesti par maksājumiem informē savā lietotnē vai vietnē."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "Saņem 5000 bezmaksas monētas, tikai šodien! Piesakies ar savu spēles kontu vietnē free-skins-gift.net",
+      "why": "Bezmaksas dāvanas un pieteikšanās citā vietnē — tā tiek zagti konti. Piesakies tikai pašā spēlē vai tās oficiālajā vietnē."
+    },
+    "library": {
+      "from": "Emma (no tavas klases)",
+      "text": "Vai joprojām tiekamies bibliotēkā pulksten 16:00?",
+      "why": "Parasta ziņa no pazīstama cilvēka: bez saitēm, bez naudas un bez steigas."
+    },
+    "update": {
+      "from": "Tava maka lietotne",
+      "text": "Mēs izlaidām atjauninājumu. Atjaunini lietotni no sava telefona oficiālā lietotņu veikala.",
+      "why": "Nav saites, nekas nav jāievada, un tevi sūta uz oficiālo veikalu. Tomēr dodies uz turieni pats, nevis pa saiti."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "Es nedēļā pārvērtu 100 € par 5000 €. Atsūti man 50 €, un es parādīšu, kā.",
+      "why": "Svešinieks sola milzīgu peļņu un grib, lai tu maksā pirmais. Klasika."
+    },
+    "mum": {
+      "from": "Mamma (jauns numurs)",
+      "text": "Sveiks, mans telefons ir salūzis, šis ir mans jaunais numurs. Vari ātri atsūtīt 50 €? Nezvani, es nevaru runāt.",
+      "why": "„Jauns numurs”, steidzama nauda un „nezvani”. Pirms kaut ko dari, piezvani uz īsto numuru, kas tev jau ir."
+    },
+    "sportsDay": {
+      "from": "Klases grupa",
+      "text": "Atgādinājums: sporta diena ir piektdien. Paņemiet ūdens pudeli un ērtus apavus!",
+      "why": "Tikai informācija. Bez saitēm, bez naudas, nekur nav jāpiesakās."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Konstatēta neparasta pieteikšanās. Apstiprini savu maku, ievadot 12 vārdu atkopšanas frāzi 24 stundu laikā, citādi tas tiks bloķēts.",
+      "why": "Neviens īsts pakalpojums nekad neprasa tavu atkopšanas frāzi. Termiņš ir, lai tevi nobiedētu."
+    },
+    "gg": {
+      "from": "Komandas biedrs",
+      "text": "gg! vēl vienu spēli?",
+      "why": "Tikai draudzīga ziņa spēlē. Tev neko neprasa."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "Apsveicam, tu esi laimējis jaunu telefonu! Samaksā tikai 5 € par piegādi, lai to saņemtu.",
+      "why": "Nevar laimēt izlozē, kurā neesi piedalījies. „Samaksā mazliet, lai saņemtu balvu” ir krāpšana."
+    },
+    "card": {
+      "from": "Tava banka",
+      "text": "Apstiprināts kartes maksājums 12,50 € apmērā kafejnīcā. Ja tas nebiji tu, zvani uz numuru kartes otrā pusē.",
+      "why": "Nav saites un nav prasīti kodi. Tev iesaka izmantot numuru, kas jau ir uz tavas kartes."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "Viegla nauda! Saņem maksājumus savā bankas kontā, pārsūti tos tālāk un patur 10 %.",
+      "why": "Tā noziedznieki izlaiž zagtu naudu caur jauniešu kontiem. Tas ir nelikumīgi, un tavu kontu var slēgt."
+    }
+  }
+}

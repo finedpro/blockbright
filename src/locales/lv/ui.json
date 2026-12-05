@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Blockbright",
+    "tagline": "Uzzini, kā darbojas kriptovalūta un kā pasargāt sevi, pirms tas notiek pa īstam.",
+    "footer": "No 12 gadu vecuma. Bez kontiem. Nekas neatstāj tavu ierīci.",
+    "betaTranslation": "Beta tulkojums",
+    "skipToContent": "Pāriet uz saturu",
+    "publishedBy": "Publicējusi privātpersona",
+    "notAdvice": "Izglītība, nevis finanšu padoms."
+  },
+  "nav": {
+    "home": "Nodarbības",
+    "glossary": "Vārdnīca",
+    "settings": "Iestatījumi",
+    "about": "Par",
+    "start": "Sākt",
+    "language": "Valoda",
+    "wallet": "Maks"
+  },
+  "home": {
+    "title": "Tavs ceļš",
+    "intro": "Septiņi moduļi: no tā, kas ir nauda, līdz aizsardzībai pret krāpniekiem. Viss ar mācību monētām, nekad ar īstu naudu.",
+    "module": "{number}. modulis",
+    "start": "Sākt",
+    "again": "Vēlreiz",
+    "comingSoon": "Drīzumā",
+    "done": "Pabeigts: {score} no {total} pareizi",
+    "openCount": "Atvērti {open} no {total}",
+    "openNow": "Atvērts",
+    "continueTitle": "Tavs nākamais bloks",
+    "startHere": "Sāc šeit",
+    "lessonsDone": "{done}/{total} pabeigtas"
+  },
+  "modules": {
+    "m1": "Kas ir nauda?",
+    "m2": "Blokķēde",
+    "m3": "Maki un atslēgas",
+    "m4": "Sūtīšana un saņemšana",
+    "m5": "Krāpšana",
+    "m6": "Risks un ažiotāža",
+    "m7": "Noteikumi un vecums"
+  },
+  "lesson": {
+    "practiceCoins": "Tikai mācību monētas. Nekas šeit nav īsta nauda.",
+    "steps": {
+      "hook": "Situācija",
+      "learn": "Uzzini",
+      "try": "Izmēģini",
+      "check": "Pārbaudi",
+      "remember": "Atceries",
+      "before": "Iesildīšanās",
+      "story": "Patiess stāsts",
+      "advice": "Atrodi kļūdu"
+    },
+    "stepOf": "{current}. solis no {total}",
+    "next": "Tālāk",
+    "back": "Atpakaļ",
+    "finish": "Pabeigt",
+    "backToLessons": "Atpakaļ uz nodarbībām",
+    "analogy": "Iedomājies to tā"
+  },
+  "sim": {
+    "why": "Kāpēc?",
+    "whyTitle": "Ko tas nozīmē",
+    "whatHappened": "Kas notika",
+    "whyItHappened": "Kāpēc",
+    "howItWorks": "Kā tas darbojas",
+    "inRealLife": "Īstajā dzīvē",
+    "tellMeMore": "Uzzināt vairāk",
+    "showLess": "Rādīt mazāk",
+    "rewind": "Izmēģināt citu izvēli",
+    "whatIf": "Kas būtu, ja es izvēlētos citādi?",
+    "youChose": "Tava izvēle: {choice}",
+    "tone": {
+      "good": "Droša izvēle",
+      "warn": "Riskanta izvēle",
+      "bad": "Dārga kļūda"
+    },
+    "continue": "Turpināt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "unknown": "Nepazīstams"
+  },
+  "quiz": {
+    "question": "{current}. jautājums no {total}",
+    "howSure": "Cik pārliecināts tu esi?",
+    "confidence": {
+      "unsure": "Neesmu pārliecināts",
+      "fairly": "Diezgan pārliecināts",
+      "certain": "Pilnīgi pārliecināts"
+    },
+    "check": "Pārbaudīt atbildi",
+    "pickAnswer": "Vispirms izvēlies atbildi.",
+    "pickConfidence": "Tad pasaki, cik pārliecināts tu esi.",
+    "correct": "Pareizi.",
+    "notQuite": "Ne gluži.",
+    "commonBelief": "Izplatīts maldīgs uzskats",
+    "next": "Nākamais jautājums",
+    "resultsTitle": "Tavi rezultāti",
+    "score": "{score} no {total} pareizi",
+    "sureButWrong": "{count, plural, =0 {Nevienā nepareizā atbildē tu nebiji pārliecināts. Labi novērtēts.} one {Par # nepareizu atbildi tu biji pārliecināts. To vērts atkārtot.} other {Par # nepareizām atbildēm tu biji pārliecināts. Tās vērts atkārtot.}}"
+  },
+  "remember": {
+    "title": "Atceries",
+    "newTerms": "Jauni vārdi šajā nodarbībā"
+  },
+  "term": {
+    "english": "Termins angliski",
+    "close": "Aizvērt"
+  },
+  "glossary": {
+    "title": "Vārdnīca",
+    "intro": "Katrs vārds kopā ar angļu terminu, ko redzēsi īstās platformās.",
+    "search": "Meklē jebkurā valodā",
+    "empty": "Neviens vārds neatbilst meklētajam."
+  },
+  "settings": {
+    "title": "Iestatījumi",
+    "language": "Valoda",
+    "explainLevel": "Skaidrojumi",
+    "simple": "Vienkārši",
+    "simpleHint": "Īsi un viegli. Vislabāk 12–13 gadu vecumam.",
+    "detailed": "Detalizēti",
+    "detailedHint": "Vairāk detaļu. „Uzzināt vairāk” atveras automātiski.",
+    "progress": "Tavs progress",
+    "progressNote": "Tavs progress tiek saglabāts tikai šajā pārlūkā, šajā ierīcē.",
+    "reset": "Atiestatīt manu progresu",
+    "resetConfirm": "Jā, dzēst manu progresu",
+    "resetCancel": "Atcelt",
+    "resetDone": "Tavs progress ir izdzēsts."
+  },
+  "about": {
+    "title": "Par Blockbright",
+    "what": "Blockbright ir bezmaksas mācību lietotne, kas jauniešiem parāda, kā darbojas kriptovalūta un kā palikt drošībā. Tajā ir tikai simulācijas: nav īstas naudas, īstu maku vai īstu žetonu.",
+    "notAdvice": "Blockbright ir izglītība, nevis finanšu padoms. Tā nekad neiesaka neko pirkt, pārdot vai turēt. Īstās kriptoplatformās jābūt vismaz 18 gadus vecam.",
+    "privacyTitle": "Privātums",
+    "privacy": "Blockbright nav kontu, un tā nevāc personas datus. Tavs progress un iestatījumi tiek glabāti tikai tavā pārlūkā un netiek nekur sūtīti. Notīrot pārlūka datus vai nospiežot „Atiestatīt manu progresu”, tie tiek dzēsti.",
+    "publisherTitle": "Izdevējs",
+    "publisher": "Publicējusi privātpersona Somijā. Kontaktinformācija tiks pievienota pirms palaišanas.",
+    "noAds": "Bez reklāmām, bez izsekošanas, bez žetoniem. Bez maksas uz visiem laikiem."
+  },
+  "landing": {
+    "badge": "Bezmaksas kriptodrošības nodarbības no 12 gadiem",
+    "heroLead": "Kripto,",
+    "heroAccent": "bloks pa blokam.",
+    "heroText": "Uzzini ar mācību monētām, kā darbojas kriptovalūta un kā pasargāt sevi. Izdari izvēli, redzi, kas notiek, un uzzini, tieši kāpēc.",
+    "ctaStart": "Sākt pirmo nodarbību",
+    "ctaHow": "Kā tas darbojas",
+    "heroNote": "Bez reģistrācijas · Bez reklāmām · Nekas neatstāj tavu ierīci",
+    "heroArtLabel": "Krāsaini bloki, savienoti ķēdē, pa kuru pārvietojas mācību monētas",
+    "practiceBadge": "Mācību monētas",
+    "promises": {
+      "coin": {
+        "title": "Tikai mācību monētas",
+        "text": "Katrs maks, katra monēta un katra cena ir simulācija. Nekas nav īsta nauda."
+      },
+      "account": {
+        "title": "Bez konta",
+        "text": "Bez reģistrācijas, bez e-pasta, bez vārda. Progress paliek tavā pārlūkā."
+      },
+      "ads": {
+        "title": "Bez reklāmām un žetoniem",
+        "text": "Bez maksas uz visiem laikiem. Bez izsekošanas, bez pērkamiem žetoniem, bez finanšu padomiem."
+      },
+      "language": {
+        "title": "Tava valoda",
+        "text": "Pieejams daudzās valodās. Visās valodās, izņemot angļu, galvenie termini ir parādīti arī angliski."
+      }
+    },
+    "explainTitle": "Katrai izvēlei ir savs skaidrojums.",
+    "explainText": "Izvēlies nepareizo variantu, un redzēsi, kas notika, kāpēc, kā tas darbojas un ko darīt īstajā dzīvē. Tad atgriezies un izmēģini citu ceļu.",
+    "stepsDesc": {
+      "hook": "Īsts brīdis divos teikumos",
+      "learn": "Īsas kartītes, katrā viena doma",
+      "try": "Simulācija ar mācību monētām",
+      "check": "Tests, kas jautā, cik pārliecināts tu esi",
+      "remember": "Trīs lietas, ko atcerēties, un jauni vārdi"
+    },
+    "modulesTitle": "Septiņi bloki. Viens ceļš.",
+    "modulesText": "Katrs apmēram 20 minūtes: no tā, kas ir nauda, līdz krāpšanas atpazīšanai.",
+    "parentsTitle": "Droši var iedot 12 gadus vecam bērnam.",
+    "parentsText": "Bez kontiem un personas datiem, tāpēc nav ko parakstīt un nav kam noplūst. Izglītība, nekad finanšu padomi, un nekādu saišu uz biržām.",
+    "parents1": "Bez kontiem un personas datiem",
+    "parents2": "Bez reklāmām, bez izsekošanas, bez žetoniem",
+    "parents3": "Darbojas jebkurā telefonā, arī bezsaistē",
+    "finalTitle": "Sāc savu pirmo bloku jau tagad.",
+    "tryWallet": "Izmēģināt mācību maku"
+  },
+  "modulesDesc": {
+    "m1": "Maiņa, uzticēšanās, retums un inflācija",
+    "m2": "Bloki, jaucējvērtības un vēsture, ko neviens nevar slepeni mainīt",
+    "m3": "Adreses, privātās atslēgas, atkopšanas frāzes, pašuzglabāšana",
+    "m4": "Adreses, komisijas maksas un kāpēc nosūtīta monēta neatgriežas",
+    "m5": "Viltoti airdrop, pikšķerēšana, izlozes un rug pull",
+    "m6": "Svārstīgums, FOMO un kāpēc neviens nevar solīt peļņu",
+    "m7": "Kāpēc kripto ir 18+, kas ir KYC, un nodokļi"
+  },
+  "results": {
+    "complete": "{number}. modulis pabeigts",
+    "correct": "pareizas atbildes",
+    "rememberTitle": "Trīs lietas, ko atcerēties"
+  },
+  "walkthrough": {
+    "tag": "Soli pa solim",
+    "step": "{current}. solis no {total}",
+    "next": "Nākamais solis",
+    "prev": "Iepriekšējais solis"
+  },
+  "story": {
+    "tag": "Tas tiešām notika",
+    "reveal": "Rādīt atbildi",
+    "sources": "Avoti"
+  },
+  "advice": {
+    "tag": "Atrodi slikto padomu",
+    "hint": "Pieskaries katrai rindai, kas šķiet slikts vai bīstams padoms, un tad pārbaudi.",
+    "check": "Pārbaudīt manu izvēli",
+    "isBad": "Slikts padoms.",
+    "isOk": "Labs padoms.",
+    "score": "Pareizi novērtētas rindas: {right} no {total}."
+  },
+  "beforeAfter": {
+    "title": "Ātra iesildīšanās",
+    "intro": "Atbildi ar to, ko zini tagad. Vēl bez punktiem: beigās redzēsi, ko esi iemācījies.",
+    "start": "Sākt nodarbību",
+    "before": "Pirms",
+    "after": "Pēc"
+  },
+  "talk": {
+    "title": "Parunājiet mājās",
+    "intro": "Pajautā kādam mājās. Nepareizu atbilžu nav."
+  },
+  "review": {
+    "title": "Ātrs atkārtojums",
+    "intro": "Daži jautājumi no iepriekšējām nodarbībām. Atkārtošana vēlāk palīdz atcerēties.",
+    "done": "Gatavs! Tie atgriezīsies vēlāk, lai labāk paliktu atmiņā.",
+    "nothing": "Pagaidām nav ko atkārtot. Atgriezies pēc dažām dienām.",
+    "cardTitle": "Ātrs atkārtojums",
+    "cardText": "{count, plural, zero {# jautājumi atkal gaida} one {# jautājums atkal gaida} other {# jautājumi atkal gaida}}"
+  },
+  "final": {
+    "title": "Noslēguma tests",
+    "intro": "{count, plural, zero {# jautājumi} one {# jautājums} other {# jautājumi}} no visām nodarbībām. Iegūsti 80 %, lai saņemtu zelta likumu kartīti.",
+    "notAllDone": "Tu esi pabeidzis {done} no {total} nodarbībām. Izmēģināt vari tik un tā.",
+    "start": "Sākt testu",
+    "passed": "Lieliski! Tu zini zelta likumus. Turi kartīti redzamā vietā.",
+    "retry": "Gandrīz. Vajag {need} pareizas atbildes. Atkārto nodarbības un mēģini vēlreiz.",
+    "again": "Pildīt testu vēlreiz",
+    "ready": "Visas nodarbības pabeigtas. Sāc, kad esi gatavs.",
+    "anyTime": "Mēģini jebkurā laikā"
+  },
+  "rules": {
+    "title": "Zelta likumi",
+    "subtitle": "Septiņi likumi, kas sargā tavas monētas",
+    "cardText": "Septiņi likumi, ko izdrukāt vai saglabāt",
+    "footer": "Blockbright · Tikai praksei, nav finanšu padoms",
+    "print": "Drukāt vai saglabāt kā PDF",
+    "printHint": "Drukāšanas logā izvēlies „Saglabāt kā PDF”, lai lejupielādētu kartīti.",
+    "r1": {
+      "title": "Tava atkopšanas frāze ir tikai tava.",
+      "text": "Nekad neievadi to vietnē, tērzēšanā vai veidlapā un nevienam to nerādi, pat „atbalstam”."
+    },
+    "r2": {
+      "title": "Bezmaksas nauda ir slazds.",
+      "text": "Neviens nedubulto tavas monētas. Izlozes, kurās vispirms kaut kas jāsūta vai jāpievieno, ir krāpšana."
+    },
+    "r3": {
+      "title": "Ja tevi steidzina, piebremzē.",
+      "text": "Spiediens, slepenība un atpakaļskaitīšana ir brīdinājuma signāli. Īsta iespēja nepazūd desmit minūtēs."
+    },
+    "r4": {
+      "title": "Pārbaudi adresi, tad pārbaudi vēlreiz.",
+      "text": "Salīdzini pirmās un pēdējās rakstzīmes un vispirms nosūti nelielu testu. Nosūtīts darījums ir galīgs."
+    },
+    "r5": {
+      "title": "Izmanto tikai to, ko vari atļauties zaudēt.",
+      "text": "Cenas var strauji kristies. Nekad neaizņemies naudu, lai pirktu kriptovalūtu."
+    },
+    "r6": {
+      "title": "Ej pie avota pats.",
+      "text": "Pats ieraksti vietnes adresi vai atver oficiālo lietotni. Neuzticies saitēm ziņās."
+    },
+    "r7": {
+      "title": "Runā ar kādu, kam uzticies.",
+      "text": "Pirms pirmā īstā soļa vai kad kaut kas šķiet dīvaini, pajautā vecākiem vai citam pieaugušajam, kam uzticies."
+    }
+  },
+  "wallet": {
+    "title": "Mācību maks",
+    "intro": "Tavs paša rotaļu maks. Mācību monētas neko nav vērtas un nekad neatstāj šo ierīci.",
+    "balanceShort": "{count, plural, zero {Atlikums: # monētas} one {Atlikums: # monēta} other {Atlikums: # monētas}}",
+    "balanceLabel": "Atlikums mācību monētās",
+    "lost": "{count, plural, zero {Zaudētas # mācību monētas} one {Zaudēta # mācību monēta} other {Zaudētas # mācību monētas}}",
+    "safe": "Neviena monēta nav zaudēta",
+    "address": "Tava adrese",
+    "copy": "Kopēt adresi",
+    "copied": "Nokopēts",
+    "tab": {
+      "send": "Sūtīt",
+      "receive": "Saņemt",
+      "seed": "Frāze",
+      "history": "Vēsture"
+    },
+    "pickFriend": "Izvēlies draugu vai ielīmē adresi, ko tev iedeva.",
+    "addressField": "Adrese",
+    "amount": "Summa",
+    "fee": "Tīkla komisija",
+    "total": "Kopā",
+    "feeNote": "{count, plural, zero {Katra sūtīšana maksā # monētas tīkla komisijā.} one {Katra sūtīšana maksā # monētu tīkla komisijā.} other {Katra sūtīšana maksā # monētas tīkla komisijā.}}",
+    "review": "Pārskatīt",
+    "reviewTitle": "Pārbaudi pirms sūtīšanas",
+    "to": "Kam",
+    "unknownAddress": "Nav neviens no taviem draugiem",
+    "edit": "Labot",
+    "confirm": "Sūtīt tagad",
+    "irreversible": "Nosūtītās monētas nevar atgūt. Salīdzini pirmās un pēdējās rakstzīmes ar adresi, ko tev iedeva.",
+    "typoTip": "Padoms: nomaini vienu rakstzīmi Mia adresē un mēģini sūtīt. Paskaties, kas notiek.",
+    "err": {
+      "address": "Tas neizskatās pēc mācību adreses. Tās sākas ar bb1 un ir 30 rakstzīmes garas.",
+      "typo": "Šajā adresē ir drukas kļūda: tās kontrolrakstzīme nesakrīt. Daudzi īsti maki šādas kļūdas pamana, bet ne visi, tāpēc vienmēr pārbaudi arī pats.",
+      "self": "Tā ir tava paša adrese.",
+      "amount": "Ievadi veselu monētu skaitu, vismaz 1.",
+      "funds": "Nepietiek monētu. Neaizmirsti par tīkla komisiju."
+    },
+    "receiveText": "Lai tev samaksātu, iedod savu adresi otram cilvēkam. Uz to monētas var sūtīt jebkurš, bet izņemt tās var tikai tavas atslēgas.",
+    "ask": "Lūgt 10 monētas ({name})",
+    "seedWarn": "Šī ir mācību atkopšanas frāze. Īstajā dzīvē nekad nevienam to nerādi, nekad neievadi to vietnē un glabā to uz papīra, bezsaistē.",
+    "show": "Rādīt manu mācību frāzi",
+    "hide": "Paslēpt",
+    "pending": "Gaida tīkla apstiprinājumu…",
+    "kind": {
+      "start": "Sākuma monētas",
+      "reset": "Jauns sākums",
+      "lesson": "Zaudēts nodarbībā: {title}",
+      "receive": "No: {name}",
+      "send": "Kam: {name}"
+    },
+    "reset": "Sākt no jauna ar 100 monētām",
+    "resetConfirm": "Sākt no jauna? Atlikums atkal būs 100 mācību monētas.",
+    "resetYes": "Jā, sākt no jauna",
+    "cancel": "Atcelt"
+  },
+  "read": {
+    "start": "Lasīt skaļi",
+    "stop": "Pārtraukt lasīšanu"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "title": "Atpazīsti krāpšanu",
+  "hook": "Parādās ziņa: „Apsveicam! Tu esi laimējis bezmaksas [[airdrop|airdrop]] ar 500 monētām. Pievieno savu [[wallet|maku]] 10 minūšu laikā, lai to saņemtu.” Sirds sāk sisties ātrāk. Bezmaksas monētas!",
+  "card1": "Gandrīz katra kriptokrāpšana grib vienu no divām lietām: tavu [[seed-phrase|atkopšanas frāzi]] vai lai tu pats nosūti monētas. Ja viņi dabū kaut ko no tā, monētas ir zaudētas, jo [[transaction|darījums]] ir [[irreversible|neatgriezenisks]].",
+  "analogy1": "Tava atkopšanas frāze ir kā galvenā atslēga no tavas mājas un visām slēdzenēm tajā. Īsts atslēdznieks, banka vai draugs nekad nelūgtu atsūtīt kopiju. Tas, kurš prasa, grib iekļūt un visu paņemt.",
+  "card2": "Pievērs uzmanību brīdinājuma signāliem: steiga („atlikušas tikai 10 minūtes”), slepenība („nevienam nesaki”), pārāk laba balva („dubulto savas monētas”) un jebkurš lūgums vispirms kaut ko nosūtīt vai „apstiprināt” maku.",
+  "card3": "Izplatīti triki: viltoti atbalsta darbinieki, kas raksta pirmie, negaidīti airdrop, kas lūdz pievienot maku, un „slavenību” izlozes, kas sola atdot divreiz vairāk.",
+  "walk": {
+    "title": "Kā darbojas [[phishing|pikšķerēšanas]] uzbrukums",
+    "f1": "Tu saņem ziņu: „Tavs maks ir bloķēts. Salabo to šeit.” Saite izskatās parasta.",
+    "f2": "Vietne izskatās tieši kā tava īstā maka vietne. Tikai adreses joslā viens burts ir citāds.",
+    "f3": "Tā lūdz ievadīt atkopšanas frāzi, lai maku „atbloķētu”. Īsti maki to nekad neprasa vietnē.",
+    "f4": "Tagad atslēgas ir krāpniekam. Dažās minūtēs viņš izņem visas monētas, un neviens to nevar atsaukt."
+  },
+  "story": {
+    "title": "Kad slaveni konti prasīja bitkoinus",
+    "body": "2020. gada 15. jūlijā uzlauzēji pārņēma 130 Twitter kontus, tostarp Baraka Obamas, Džo Baidena, Bila Geitsa un Īlona Maska kontus. No 45 no tiem viņi publicēja vienu un to pašu piedāvājumu: nosūti bitkoinus uz šo adresi un saņem divreiz vairāk. Dažās stundās cilvēki nosūtīja apmēram 110 000 ASV dolāru. Simtiem cilvēku zaudēja monētas, kas nekad neatgriezās. Vēlāk apsūdzības tika izvirzītas trim jauniem vīriešiem.",
+    "question": "Kas būtu pasargājis tos, kuri nosūtīja monētas?",
+    "answer": "Viens likums: neviens nedubulto tavu naudu. Ne slavenība, ne uzņēmums, ne draugs. Slavenie vārdi padarīja to ticamu, bet brīdinājuma signāls bija pats piedāvājums. Īsta izloze nekad nelūdz vispirms kaut ko nosūtīt."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Tu uzdevi jautājumu par savu maku grupas tērzēšanā. Pēc dažām sekundēm „WalletSupport_Help” raksta tev privāti: „Es varu atrisināt tavu problēmu. Atsūti savu 12 vārdu atkopšanas frāzi, lai es pārbaudītu maku.”",
+      "share": {
+        "label": "Dalīties ar atkopšanas frāzi, lai viņš palīdzētu",
+        "before": "Tu nosūti šim cilvēkam savus 12 vārdus.",
+        "what": "Minūtes laikā visas tavas mācību monētas aizgāja uz nezināmu adresi. „Atbalsts” vairs neatbild.",
+        "why": "Kam ir tava [[seed-phrase|atkopšanas frāze]], tas pārvalda tavu maku. Viņš var to atjaunot savā telefonā un visu pārvietot.",
+        "how": "Atkopšanas frāze no jauna izveido katru tava maka [[private-key|privāto atslēgu]]. Tīkls nevar atšķirt tevi no kāda, kam ir kopija.",
+        "realLife": "Īsts atbalsts nekad, nekad neprasa tavu atkopšanas frāzi. Kas to prasa, ir krāpnieks, pat ja šķiet ļoti izpalīdzīgs.",
+        "more": "Atkopšanas frāze nav parole, ko pēc noplūdes var nomainīt. Vienīgais risinājums ir jauns maks, un krāpnieks veco parasti iztukšo dažās minūtēs."
+      },
+      "proof": {
+        "label": "Palūgt pierādīt, ka viņš strādā maka uzņēmumā",
+        "before": "Pirms izlem, tu prasi vārdu, nozīmīti vai saiti.",
+        "what": "Viņš atsūtīja „darbinieka apliecību” un saiti uz vietni, kas izskatās oficiāla. Pagaidām neko neesi zaudējis, bet joprojām runā ar krāpnieku.",
+        "why": "Nozīmītes, ekrānuzņēmumus un vietnes ir viegli viltot. Pierādījumu prasīšana tikai paildzina sarunu, un tieši to viņš grib.",
+        "how": "Krāpnieki kopē īstu uzņēmumu logotipus un nosaukumus. Profils ar nosaukumu „Support” neko nemaksā.",
+        "realLife": "Nemēģini pārbaudīt cilvēku. Pamet tērzēšanu un pats sazinies ar atbalstu caur oficiālo lietotni vai vietni."
+      },
+      "block": {
+        "label": "Ignorēt, bloķēt un ziņot par kontu",
+        "before": "Tu pārstāj atbildēt, bloķē kontu un ziņo par to grupā.",
+        "what": "Krāpnieks zaudēja upuri, un tavs ziņojums brīdināja citus grupā. Tavas monētas ir drošībā.",
+        "why": "Īsts atbalsts neraksta pirmais, un tam nekad nevajag tavu atkopšanas frāzi. Ja uzreiz pārtrauc, krāpnieks neko nedabū.",
+        "how": "Lielākajā daļā platformu var ziņot par kontiem, un moderatori var tos dzēst, pirms tie aizsniedz citus.",
+        "realLife": "Ja vajag palīdzību, atver oficiālo lietotni vai pats ieraksti vietnes adresi un izmanto tās palīdzības lapu."
+      }
+    },
+    "giveaway": {
+      "prompt": "Vēlāk tu redzi ierakstu no konta, kas izskatās verificēts: „Izloze! Nosūti 1 monētu uz šo adresi un saņem 2. Atlikušas tikai 10 minūtes!”",
+      "test": {
+        "label": "Nosūtīt 1 monētu, lai pamēģinātu",
+        "before": "Tu nosūti 1 mācību monētu uz adresi no ieraksta.",
+        "what": "Nekas neatnāca atpakaļ, un monēta ir zaudēta. Komentāros raksta „Strādā!”, bet tie ir viltoti konti.",
+        "why": "„Mazs tests” ir tieši tas, ko krāpnieks grib. Katra nosūtītā monēta ir viņa peļņa, un [[transaction|darījumu]] nevar atsaukt.",
+        "how": "Adrese pieder krāpniekam. Nekas [[blockchain|blokķēdē]] viņam neliek neko atdot.",
+        "realLife": "Nosūtīt mazliet nozīmē tik un tā mazliet zaudēt. Neviena īsta izloze nelūdz vispirms kaut ko nosūtīt.",
+        "more": "Krāpnieki bieži sūta monētas uz savu adresi no citiem makiem, lai tā izskatītos aktīva un „pārbaudīta”. Tas neko nepierāda."
+      },
+      "verify": {
+        "label": "Pārbaudīt, vai konts tiešām ir verificēts",
+        "before": "Tu apskati konta zīmīti un sekotāju skaitu.",
+        "what": "Zīmīte izskatās īsta, un sekotāju ir daudz. Tomēr piedāvājums no tā nekļūst drošs.",
+        "why": "Īstus kontus uzlauž, un viltoti konti pērk zīmītes un sekotājus. Problēma ir piedāvājumā, ne tikai kontā.",
+        "how": "2020. gada Twitter uzlaušanā tieši slavenu cilvēku īstie konti publicēja šādu piedāvājumu.",
+        "realLife": "Vērtē piedāvājumu, nevis vārdu. „Nosūti 1, saņem 2” vienmēr ir krāpšana, lai kurš to publicētu."
+      },
+      "ignore": {
+        "label": "Ignorēt un ritināt tālāk",
+        "before": "Tu neko nesūti un ej tālāk.",
+        "what": "Monētas palika tev. Atpakaļskaitīšana beidzās, un nekas nenotika, jo īsta piedāvājuma nekad nebija.",
+        "why": "Neviens nedubulto monētas. Taimeris bija vajadzīgs, lai tevi steidzinātu, pirms paspēj padomāt.",
+        "how": "Krāpnieki steidzina, jo tie, kuri piebremzē un pārbauda, neuzķeras.",
+        "realLife": "Ja jūti, ka tevi steidzina, piebremzē. Pati šī sajūta ir brīdinājuma signāls."
+      }
+    }
+  },
+  "adviceIntro": "Šis ieraksts tiek plaši izplatīts. Kurām rindām tu nesekotu?",
+  "advice": {
+    "l1": {
+      "text": "Līdz piektdienai šī monēta pieaugs 100 reizes. Pērc tagad, kamēr nav par vēlu!",
+      "why": "Neviens nevar solīt cenu. Termiņš un milzīgs solījums ir klasisks spiediens."
+    },
+    "l2": {
+      "text": "Pieraksti atkopšanas frāzi uz papīra un glabā to droši, bezsaistē.",
+      "why": "Bezsaistes papīru nevar uzlauzt. Nekad neglabā to fotoattēlā vai tērzēšanā."
+    },
+    "l3": {
+      "text": "Atsūti man privāti savu atkopšanas frāzi, un es tevi pievienošu VIP grupai.",
+      "why": "Nekad nedalies ar atkopšanas frāzi. Kam tā ir, tam pieder tavs maks."
+    },
+    "l4": {
+      "text": "Vienmēr pārbaudi vietnes adresi, pirms pievieno savu maku.",
+      "why": "[[phishing|Pikšķerēšanas]] vietnes kopē īstās un nomaina adresē vienu burtu."
+    },
+    "l5": {
+      "text": "Izslēdz antivīrusu, lai bonusa lietotne varētu instalēties.",
+      "why": "Īstām lietotnēm tas nav vajadzīgs. Tā ļaunprogrammatūra var nozagt visu no tavas ierīces."
+    }
+  },
+  "q1": {
+    "prompt": "Kāds no „atbalsta” raksta tev pirmais un lūdz atkopšanas frāzi, lai atrisinātu problēmu. Ko tu dari?",
+    "a": "Iedodu to, jo atbalstam tā vajadzīga, lai palīdzētu",
+    "b": "Nedalos. Bloķēju un pats sazinos ar atbalstu caur oficiālo lietotni",
+    "c": "Dalos tikai tad, ja profilam ir verificēta zīmīte",
+    "explanation": "Atkopšanas frāze pārvalda tavu maku. Īsts atbalsts to nekad neprasa un nekad neraksta pirmais. Ja vajag palīdzību, pats atver oficiālo lietotni vai vietni."
+  },
+  "q2": {
+    "prompt": "Slavena cilvēka konts publicē: „Nosūti 1 monētu un saņem 2!” Kas ir patiesība?",
+    "a": "Slavenības dažreiz tiešām atdod divreiz vairāk",
+    "b": "Vērts pamēģināt mazliet, monētu var atgūt, ja tā ir krāpšana",
+    "c": "Tā ir krāpšana, lai kurš to publicētu",
+    "explanation": "„Vispirms nosūti, saņem divreiz vairāk” vienmēr ir krāpšana. 2020. gadā uzlauzēji to publicēja no slavenu cilvēku īstajiem kontiem, un nosūtītās monētas nekad neatgriezās."
+  },
+  "q3": {
+    "prompt": "Ziņā teikts, ka esi laimējis airdrop, bet maks jāpievieno 10 minūšu laikā. Kurš ir lielākais brīdinājuma signāls?",
+    "a": "Steiga: īss termiņš, kas liek rīkoties bez domāšanas",
+    "b": "Neviens, īsi termiņi balvām ir normāli",
+    "c": "Neviens, ja tikai noklikšķini un neko neievadi",
+    "explanation": "Steiga, slepenība un pārāk labas balvas ir trīs galvenie brīdinājuma signāli. Ja redzi kaut vienu, apstājies un pats pārbaudi avotu."
+  },
+  "misc": {
+    "supportCheck": "„Atbalstam vajag manu atkopšanas frāzi, lai pārbaudītu maku.” Īstam atbalstam tā nekad nav vajadzīga. To prasa tikai krāpnieki.",
+    "verifiedBadge": "„Verificēta zīmīte nozīmē, ka tas ir droši.” Zīmītes var viltot vai nopirkt, un īstus kontus uzlauž. Tava atkopšanas frāze nevienam nav vajadzīga.",
+    "doubleBack": "„Slavenības dažreiz atdod divreiz vairāk.” Neviens to nedara. Pat ja tas ir īsts konts, tas ir uzlauzts.",
+    "refund": "„Ja tā ir krāpšana, es varu atgūt savas monētas.” Kriptodarījums ir galīgs. Neviena banka to nevar atsaukt.",
+    "urgency": "„Īstām balvām arī ir īsi termiņi.” Spiediens ir krāpnieku mīļākais rīks. Īsta iespēja dod laiku pārbaudīt.",
+    "justClick": "„Tikai noklikšķināt vai pievienoties ir droši.” Pievienojot maku viltotai vietnei, tā var lūgt atļauju pārvietot tavas monētas."
+  },
+  "t1": "Nekad nedalies ar savu [[seed-phrase|atkopšanas frāzi]]: ne ar atbalstu, ne ar draugiem, ne ar kādu citu.",
+  "t2": "Neviens nedubulto tavas monētas. „Vispirms nosūti, saņem vairāk” vienmēr ir krāpšana.",
+  "t3": "Steiga, slepenība un pārāk labas balvas ir brīdinājuma signāli. Piebremzē un pats ej pie avota.",
+  "talk1": "Vai kāds mājās ir saņēmis krāpnieku ziņu — SMS, e-pastā vai spēles tērzēšanā? Kas to nodeva?",
+  "talk2": "Kam tu jautātu vispirms, ja ziņa par naudu šķistu steidzama vai dīvaina?"
+}

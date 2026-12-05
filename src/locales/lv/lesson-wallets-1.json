@@ -1,0 +1,94 @@
+{
+  "title": "Atslēgas, nevis monētas",
+  "hook": "Tu lejupielādē maka lietotni. Tā parāda 12 nejaušus vārdus un saka: „Pieraksti tos. Ikviens, kam ir šie vārdi, var paņemt tavas monētas.” Pagaidi, ko?",
+  "card1": "[[wallet|Makā]] patiesībā nav monētu. Monētas ir ierakstītas [[blockchain|blokķēdē]]. Maks glabā atslēgas, kas ļauj tās pārvietot.",
+  "analogy1": "Tava privātā atslēga ir kā atslēga no stikla pastkastītes rosīgā ielā. Pastkastīti redz visi un var iemest tajā monētas, bet atvērt to var tikai atslēga.",
+  "card2": "Tava [[seed-phrase|atkopšanas frāze]] ir visu tavu atslēgu rezerves kopija. Ja pazaudē telefonu, 12 vai 24 vārdi atdod tev maku. Ja tos dabū kāds cits, viņš dabū tavas monētas.",
+  "card3": "Dažās lietotnēs atslēgas tavā vietā glabā uzņēmums, mazliet kā banka. Tas ir vienkāršāk, bet tev jāuzticas uzņēmumam. Savā makā atslēgas ir tev, un, ja tās pazaudē, neviens nevar palīdzēt.",
+  "adviceIntro": "Kāds forumā dalās ar padomiem, kā glabāt atkopšanas frāzi. Kuri ir slikti?",
+  "advice": {
+    "l1": {
+      "text": "Nofotografē to, lai nepazaudētu.",
+      "why": "Fotoattēli nonāk mākonī, tos var uzlauzt vai atrast. Izmanto papīru un glabā bezsaistē."
+    },
+    "l2": {
+      "text": "Pieraksti to uz papīra un glabā drošā vietā mājās.",
+      "why": "Papīru nevar uzlauzt. Daži glabā otru kopiju citā drošā vietā."
+    },
+    "l3": {
+      "text": "Nosūti to sev pa e-pastu, lai tā vienmēr būtu pie rokas.",
+      "why": "E-pasta kontus uzlauž. Viss, kas ir internetā, var noplūst."
+    },
+    "l4": {
+      "text": "Nekad neievadi to vietnē, pat ja tā izskatās oficiāla.",
+      "why": "To ievada tikai pašā maka lietotnē, kad atjauno maku."
+    },
+    "l5": {
+      "text": "Dalies ar to ar draugu, lai katrs glabātu pusi.",
+      "why": "Pusi frāzes ir daudz vieglāk uzminēt, un tagad tu esi atkarīgs no cita cilvēka."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Jaunā maka lietotne parāda tavu 12 vārdu atkopšanas frāzi un lūdz to saglabāt.",
+      "screenshot": {
+        "label": "Uzņemt ekrānuzņēmumu",
+        "before": "Tu saglabā vārdus kā attēlu telefonā.",
+        "what": "Pēc dažiem mēnešiem spēlē, ko biji instalējis, bija ļaunprātīgs kods, kas lasīja tavus fotoattēlus. Tavas mācību monētas tika nozagtas.",
+        "why": "Ekrānuzņēmumi nonāk galerijā un mākoņa kopijās, kam var piekļūt citas lietotnes un uzlauzēji.",
+        "how": "Dažas ļaunprātīgas lietotnes meklē atkopšanas frāzes fotoattēlos. Pietiek ar vienu attēlu.",
+        "realLife": "Nekad neglabā atkopšanas frāzi fotoattēlā, ekrānuzņēmumā, piezīmē vai ziņā."
+      },
+      "later": {
+        "label": "Izlaist un izdarīt vēlāk",
+        "before": "Tu pagaidām izlaid rezerves kopiju.",
+        "what": "Pēc nedēļas telefons saplīsa. Bez vārdiem maku nevar atjaunot, un mācību monētas ir zaudētas.",
+        "why": "Atkopšanas frāze ir vienīgā rezerves kopija. Neviens uzņēmums nevar to tavā vietā atiestatīt.",
+        "how": "Savam makam nav pogas „Aizmirsi paroli?”. Atslēgas ir tikai tavā ierīcē un atkopšanas frāzē.",
+        "realLife": "Pieraksti atkopšanas frāzi uzreiz, pirms makā ieliec monētas."
+      },
+      "paper": {
+        "label": "Pierakstīt uz papīra un droši glabāt mājās",
+        "before": "Tu pārraksti 12 vārdus uz papīra pēc kārtas.",
+        "what": "Pēc nedēļas telefons saplīsa. Tu ievadīji 12 vārdus jaunā telefonā, un maks atgriezās.",
+        "why": "Papīrs ir bezsaistē, tāpēc to nevar uzlauzt, un tas ļauj atjaunot maku.",
+        "how": "Tie paši vārdi vienmēr izveido tās pašas atslēgas jebkurā saderīgā makā.",
+        "realLife": "Glabā papīru drošā un privātā vietā un pārbaudi, ka katrs vārds ir pārrakstīts pareizi."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kur patiesībā atrodas tavas monētas?",
+    "a": "Tavā telefonā",
+    "b": "Blokķēdē. Maks glabā atslēgas, lai tās pārvietotu",
+    "c": "Uzņēmumā, kas izveidoja maku",
+    "explanation": "Monētas dzīvo blokķēdē. Maks glabā privātās atslēgas, kas ļauj tās pārvietot."
+  },
+  "q2": {
+    "prompt": "Tu pazaudēji telefonu ar savu maku. Kas tev atdos monētas?",
+    "a": "Lietotnes atbalsts var to atiestatīt",
+    "b": "Atkopšanas frāze, ievadīta makā jaunā ierīcē",
+    "c": "Telefona parole",
+    "explanation": "Atkopšanas frāze ir visu atslēgu rezerves kopija. Glabā to droši un bezsaistē un ievadi tikai maka lietotnē, kad to atjauno."
+  },
+  "q3": {
+    "prompt": "Kā vislabāk glabāt atkopšanas frāzi?",
+    "a": "Fotoattēlā, kamēr telefons ir bloķēts",
+    "b": "Piezīmju lietotnē vai failā mākonī",
+    "c": "Uzrakstītu uz papīra, drošā un privātā vietā",
+    "explanation": "Bezsaistē glabātu papīru nevar uzlauzt. Nekad neglabā frāzi fotoattēlā, piezīmē vai ziņā."
+  },
+  "misc": {
+    "coinsInPhone": "„Monētas ir manā telefonā.” Telefons glabā tikai atslēgas. Monētas ir ierakstītas blokķēdē.",
+    "coinsAtCompany": "„Manas monētas glabā maka uzņēmums.” Savā makā tās neglabā neviens uzņēmums. Ieraksts ir blokķēdē.",
+    "supportReset": "„Atbalsts var atiestatīt manu maku.” Savu maku neviens nevar atiestatīt. To var atjaunot tikai atkopšanas frāze.",
+    "passwordRestores": "„Telefona parole to atgūs.” Šī parole atbloķē tikai šo telefonu. Maku atjauno atkopšanas frāze.",
+    "photoSafe": "„Fotoattēls ir drošs, ja telefons ir bloķēts.” Fotoattēli tiek kopēti mākonī un pieejami lietotnēm. Papīrs bezsaistē ir drošāks.",
+    "cloudNote": "„Piezīme vai fails mākonī ir labi.” Viss, kas ir internetā, var noplūst vai tikt uzlauzts."
+  },
+  "t1": "[[wallet|Maks]] glabā atslēgas. Monētas ir [[blockchain|blokķēdē]].",
+  "t2": "[[seed-phrase|Atkopšanas frāze]] ir visa rezerves kopija. Pieraksti to uz papīra un glabā bezsaistē.",
+  "t3": "Neviens tavā vietā nevar atiestatīt tavu maku. Ja atslēgas glabā uzņēmums, tev tam jāuzticas.",
+  "talk1": "Kur mūsu mājās ir droša un privāta vieta, kur glabāt kaut ko svarīgu uz papīra?",
+  "talk2": "Vai tu labāk glabātu atslēgas pats vai uzticētu tās uzņēmumam? Kādi ir plusi un mīnusi?"
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Tirdzniecības lietotnes, finanšu svira un azartspēles",
+  "hook": "Lietotne rāda: „Tirgojies ar x100 sviru! Pārvērt 10 € par 1000 €!” Spilgtas krāsas, konfeti un atpakaļskaitīšana.",
+  "card1": "[[leverage|Finanšu svira]] ir tirgošanās ar aizņemtu naudu. Ar x100 sviru cenas kustība par 1 % pret tevi izdzēš visu, ko ieliki.",
+  "analogy1": "Finanšu svira ir kā iešana pa virvi 100 reizes augstāk. Neliela līgošanās, kas pie zemes neko nenozīmē, kļūst par kritienu no jumta.",
+  "card2": "Dažas lietotnes ir veidotas kā spēles, ar konfeti, sērijām un paziņojumiem. Tas ir, lai tu turpinātu tirgoties, jo lietotne no tā pelna.",
+  "card3": "Kriptokazino un derību vietnēm bieži nav licences un vecuma pārbaudes. Azartspēles ar kripto joprojām ir azartspēles, un ilgtermiņā uzvar kazino.",
+  "adviceIntro": "Komentāri zem tirdzniecības video. Kuriem tu nesekotu?",
+  "advice": {
+    "l1": {
+      "text": "Ņem maksimālo sviru. Tā profesionāļi kļūst bagāti.",
+      "why": "Ar lielu sviru niecīga kustība pret tevi izdzēš visu."
+    },
+    "l2": {
+      "text": "Nekad netirgojies ar naudu, kas tev vajadzīga.",
+      "why": "Tirgojoties var zaudēt visu."
+    },
+    "l3": {
+      "text": "Zaudēji naudu? Atgūsti to ar lielāku likmi.",
+      "why": "Dzīšanās pakaļ zaudējumiem padara mazus zaudējumus lielus."
+    },
+    "l4": {
+      "text": "Izslēdz tirdzniecības lietotņu paziņojumus.",
+      "why": "Paziņojumi ir radīti, lai tevi atvilinātu atpakaļ lietotnē."
+    },
+    "l5": {
+      "text": "Kriptokazino ir lieliski, tur nepārbauda vecumu.",
+      "why": "Nav vecuma pārbaudes parasti nozīmē, ka nav licences un nav aizsardzības."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "Tirdzniecības lietotne piedāvā 50 monētu „bezmaksas bonusu”, ja tu tūlīt atver pozīciju ar x100 sviru.",
+      "go": {
+        "label": "Atvērt x100 pozīciju ar 20 monētām",
+        "before": "Tu izmanto 20 mācību monētas ar x100 sviru.",
+        "what": "Minūtes laikā cena pakustējās par 1 % nepareizajā virzienā. Tavas 20 monētas tika izdzēstas, un bonusam bija nosacījumi, ko nevar izpildīt.",
+        "why": "Ar x100 kustība par 1 % pret tevi ir 100 % zaudējums.",
+        "how": "Lietotne automātiski aizver tavu pozīciju, kad nauda beidzas. To sauc par likvidāciju.",
+        "realLife": "Svira un bonusi ir radīti, lai tu tirgotos vairāk. Daudzas valstis tos iesācējiem ierobežo."
+      },
+      "small": {
+        "label": "Pamēģināt x2 sviru ar 5 monētām",
+        "before": "Tu izmanto 5 mācību monētas ar x2 sviru.",
+        "what": "Cena nokrita un tad atkal pakāpās. Tu paliki tur, kur sāki, bet skatīties bija stresaini.",
+        "why": "Mazāka svira ir mazāk bīstama, bet tā joprojām ir aizņemta nauda, un svārstības ir divreiz lielākas.",
+        "how": "Ar x2 kustība par 50 % pret tevi izdzēš pozīciju.",
+        "realLife": "Kā iesācējam tev svira nemaz nav vajadzīga."
+      },
+      "skip": {
+        "label": "Atteikties un aizvērt lietotni",
+        "before": "Tu ignorē piedāvājumu.",
+        "what": "Visas monētas palika tev, un bonuss tevi neievilka.",
+        "why": "„Bezmaksas bonusi” ar nosacījumiem pastāv, lai tu riskētu.",
+        "how": "Lietotne pelna no komisijas par katru darījumu, vienalga, vai tu vinnē vai zaudē.",
+        "realLife": "Ja lietotne mudina tevi rīkoties tūlīt, sper soli atpakaļ."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Ko nozīmē x100 svira?",
+    "a": "Kustība par 1 % pret tevi var izdzēst visu, ko ieliki",
+    "b": "Tu vienmēr vinnē 100 reizes vairāk",
+    "c": "Lietotne tevi pasargā no zaudējumiem",
+    "explanation": "Svira pavairo zaudējumus tāpat kā peļņu. Ar x100 niecīga kustība pret tevi beidz pozīciju."
+  },
+  "q2": {
+    "prompt": "Kāpēc dažas tirdzniecības lietotnes izmanto konfeti, sērijas un paziņojumus?",
+    "a": "Lai mācīšanās būtu jautra",
+    "b": "Lai tu tirgotos vairāk",
+    "c": "Lai apbalvotu par labiem darījumiem",
+    "explanation": "Vairāk darījumu nozīmē vairāk komisiju lietotnei. Spēles dizains ir, lai tu atgrieztos."
+  },
+  "q3": {
+    "prompt": "Tu zaudēji monētas derībās. Kā rīkoties gudri?",
+    "a": "Likt vairāk, lai tās atgūtu",
+    "b": "Apstāties, pieņemt zaudējumu un aprunāties ar kādu",
+    "c": "Turpināt, veiksme pagriezīsies",
+    "explanation": "Dzīšanās pakaļ zaudējumiem parasti tos palielina. Apstāties un aprunāties ar kādu ir spēcīga izvēle."
+  },
+  "misc": {
+    "leverageWin": "„Svira nozīmē vinnēt vairāk.” Tu arī zaudē daudz ātrāk.",
+    "leverageSafe": "„Lietotne mani pasargā.” Lietotne vienkārši aizver tavu pozīciju, kad nauda beidzas.",
+    "appCares": "„Viņi grib, lai man būtu jautri.” Viņi grib, lai tu tirgotos vairāk, jo viņi no tā pelna.",
+    "appReward": "„Konfeti nozīmē, ka labi tirgojos.” Lietotnes svin darījumus, nevis labus lēmumus.",
+    "chaseLoss": "„Atgūšu visu ar lielāku likmi.” Dzīšanās pakaļ zaudējumiem parasti tos palielina.",
+    "waitLuck": "„Veiksme pagriezīsies.” Katra likme ir neatkarīga. Iespējas tev nav parādā uzvaru."
+  },
+  "t1": "[[leverage|Finanšu svira]] pavairo zaudējumus tikpat ātri kā peļņu.",
+  "t2": "Lietotnes, kas izskatās pēc spēlēm, ir veidotas, lai tu turpinātu tirgoties.",
+  "t3": "Azartspēles ar kripto joprojām ir azartspēles. Nekad nedzenies pakaļ zaudējumiem.",
+  "talk1": "Kuras lietotnes mūsu telefonos visvairāk cenšas, lai mēs atgrieztos? Kā tās to dara?",
+  "talk2": "Ar ko tu varētu parunāt, ja azartspēles vai tirgošanās kādreiz izietu no kontroles?"
+}

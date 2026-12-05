@@ -1,0 +1,71 @@
+{
+  "title": "Kad kaut kas noiet greizi",
+  "hook": "Kāds zaudēja monētas krāpniekiem un uzrakstīja par to internetā. Pēc dažām minūtēm viņš saņēma ziņu: „Esmu atgūšanas eksperts. Varu atgūt tavas monētas par nelielu samaksu.”",
+  "card1": "Ja tevi apkrāpj, rīkojies ātri: pārtrauc sūtīt, pastāsti pieaugušajam, saglabā ekrānuzņēmumus un adreses un ziņo platformai un policijai.",
+  "analogy1": "Atgūšanas krāpšana ir kā viltots atslēdznieks, kas parādās tūlīt pēc zādzības un piedāvā atgūt tavas mantas — ja vispirms samaksā.",
+  "card2": "Neviens nevar atsaukt [[transaction|darījumu]] blokķēdē. Tie, kas sola „atgūt” monētas par samaksu, gandrīz vienmēr ir krāpnieki, kas upurus apkrāpj otrreiz.",
+  "card3": "Kauns ir normāla sajūta, bet klusēšana palīdz krāpniekiem. Ziņošana brīdina citus, un policija apkopo šos ziņojumus.",
+  "sim": {
+    "recovery": {
+      "prompt": "Tu zaudēji mācību monētas viltotā izlozē. Tagad „CryptoRecoveryPro” tev raksta: „Es varu izsekot un atgūt tavas monētas. Samaksā 10 monētas par atgūšanas programmu.”",
+      "pay": {
+        "label": "Samaksāt 10 monētas, lai atgūtu pārējās",
+        "before": "Tu nosūti „ekspertam” 10 mācību monētas.",
+        "what": "Viņi prasīja vēl 20 „nodokļiem” un tad pazuda. Tu zaudēji vēl 10 monētas.",
+        "why": "Atgūšanas krāpnieki meklē cilvēkus, kas tikko zaudējuši naudu.",
+        "how": "Viņi seko ierakstiem un komentāriem, kuros cilvēki stāsta, ka ir apkrāpti.",
+        "realLife": "Īsta policija un īstas platformas nekad neprasa samaksu par lietas izskatīšanu."
+      },
+      "proof": {
+        "label": "Palūgt pierādīt, ka viņi ir īsti",
+        "before": "Pirms maksā, tu prasi pierādījumus.",
+        "what": "Viņi atsūtīja „apmierinātu klientu” ekrānuzņēmumus. Viltotus, bet pārliecinošus. Tu vēl neesi samaksājis.",
+        "why": "Viltotus pierādījumus ir viegli izgatavot. Runāšana ar viņiem tikai dod viņiem vairāk iespēju.",
+        "how": "Ekrānuzņēmumus un atsauksmes var izdomāt dažās minūtēs.",
+        "realLife": "Neiesaisties strīdā. Bloķē un ziņo."
+      },
+      "report": {
+        "label": "Bloķēt, pastāstīt vecākiem un ziņot",
+        "before": "Tu pārtrauc sarunu un lūdz palīdzību.",
+        "what": "Vecāki palīdzēja tev ziņot par pirmo krāpšanu platformai un policijai. Arī par „atgūšanas” kontu tika ziņots.",
+        "why": "Ziņošana ir tas, kas tiešām palīdz, un tā pasargā citus.",
+        "how": "Policija apkopo ziņojumus, lai atrastu likumsakarības un noķertu krāpniekus.",
+        "realLife": "Daudzās valstīs, arī Latvijā, par krāpšanu internetā var ziņot policijai tiešsaistē. Saglabā ekrānuzņēmumus un adreses kā pierādījumus."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kāds piedāvā atgūt tavas zaudētās monētas par samaksu. Kas tas visticamāk ir?",
+    "a": "Atgūšanas krāpšana",
+    "b": "Īsts pakalpojums, kas var atsaukt darījumu",
+    "c": "Ar tevi sazinās policija",
+    "explanation": "Neviens nevar atsaukt darījumu blokķēdē, un policija nekad neprasa no tevis naudu. Tā ir otrā krāpšana."
+  },
+  "q2": {
+    "prompt": "Tevi apkrāpa. Kas jādara vispirms?",
+    "a": "Turēt to noslēpumā",
+    "b": "Pārtraukt sūtīt, pastāstīt pieaugušajam un saglabāt pierādījumus",
+    "c": "Nosūtīt vēl mazliet, lai atbloķētu savu naudu",
+    "explanation": "Apstājies, pastāsti kādam, kam uzticies, saglabā pierādījumus un ziņo."
+  },
+  "q3": {
+    "prompt": "Kāpēc ziņot par krāpšanu, ja monētas nevar atgūt?",
+    "a": "Tas brīdina citus un palīdz policijai atrast krāpniekus",
+    "b": "Tam nav jēgas",
+    "c": "Lai tev būtu nepatikšanas",
+    "explanation": "Ziņojumi palīdz apturēt krāpniekus un pasargā citus. Upuriem nerodas nepatikšanas par ziņošanu."
+  },
+  "misc": {
+    "recoveryReal": "„Atgūšanas eksperti var atsaukt darījumus.” Neviens nevar atsaukt darījumu blokķēdē.",
+    "recoveryPolice": "„Tā ir policija.” Policija nekad neprasa samaksu par izmeklēšanu.",
+    "hideIt": "„Paturēšu to noslēpumā, lai neviens neuzzina.” Klusēšana palīdz krāpniekiem. Pastāstīt pieaugušajam nozīmē saņemt palīdzību.",
+    "sendMore": "„Nosūtīt vairāk, lai atbloķētu pārējo.” Krāpnieki vienmēr izdomā jaunas maksas.",
+    "noPoint": "„Ziņot nav jēgas.” Ziņojumi palīdz apturēt krāpniekus un pasargā citus.",
+    "reportBlame": "„Man būs nepatikšanas, ja ziņošu.” Upuriem nerodas nepatikšanas par ziņošanu par noziegumu."
+  },
+  "t1": "Ja tevi apkrāpj: apstājies, pastāsti pieaugušajam, saglabā pierādījumus, ziņo.",
+  "t2": "Neviens nevar atsaukt [[transaction|darījumu]] blokķēdē. „Atgūšana par samaksu” ir krāpšana.",
+  "t3": "Ziņošana palīdz citiem, pat ja monētas neatgriežas.",
+  "talk1": "Ja kādu no mums apkrāptu internetā, kam mēs pastāstītu vispirms un ko darītu?",
+  "talk2": "Kā tu domā, kāpēc cilvēkiem ir kauns pēc tam, kad viņus apkrāpj?"
+}

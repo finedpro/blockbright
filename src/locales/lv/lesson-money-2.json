@@ -1,0 +1,71 @@
+{
+  "title": "Ne visas monētas ir vienādas",
+  "hook": "Draugs saka: „Kriptovalūtu ir tūkstošiem. Bet būtībā tās visas ir bitkoins, vai ne?”",
+  "card1": "Bitkoins bija pirmā [[cryptocurrency|kriptovalūta]]. Kopš tā laika ir parādījušies tūkstošiem citu. Dažām ir sava [[blockchain|blokķēde]], citas ir [[token|žetoni]], kas izveidoti jau esošā blokķēdē.",
+  "analogy1": "Monētas un žetoni ir kā valsts valūta un dāvanu kartes. Valūta der visā valstī. Dāvanu karte izmanto to pašu sistēmu, bet ir tik vērta, cik vērts ir veikals, kas to izdevis.",
+  "card2": "[[stablecoin|Stabilā monēta]] cenšas vienmēr būt tikpat vērta kā parasta nauda, piemēram, 1 eiro vai 1 dolārs. Tā ir tik droša, cik drošs ir uzņēmums vai noteikumi, kas to notur stabilu.",
+  "card3": "Mēmu monētas veido izklaidei vai ažiotāžas dēļ, bieži dažās minūtēs. Lielākā daļa nekam nav noderīgas, un to cena ir atkarīga tikai no uzmanības.",
+  "sim": {
+    "newcoin": {
+      "prompt": "Klasesbiedrs parāda tev pavisam jaunu žetonu „SchoolCoin” un saka, ka tas ir „kā bitkoins, tikai tu esi starp pirmajiem”.",
+      "buy": {
+        "label": "Uzreiz nopirkt par 10 mācību monētām",
+        "before": "Tu samaini 10 mācību monētas pret SchoolCoin.",
+        "what": "Nākamajā dienā veidotājs visu pārdeva. SchoolCoin neko nav vērts, un tavas 10 mācību monētas ir zaudētas.",
+        "why": "Ikviens var izveidot jaunu žetonu dažās minūtēs. „Kā bitkoins” ir sauklis, nevis fakts.",
+        "how": "Izveidot žetonu esošā blokķēdē var ar dažiem klikšķiem. Tāpēc to ir tūkstošiem.",
+        "realLife": "Būt starp pirmajiem ir svarīgi tikai tad, ja monēta ir nopietna. Lielākā daļa jaunu žetonu neizdodas."
+      },
+      "compare": {
+        "label": "Pajautāt, ar ko tas atšķiras no bitkoina",
+        "before": "Tu jautā, kas SchoolCoin ir īpašs.",
+        "what": "Viņš nevar paskaidrot neko, izņemot to, ka „tas pieaugs”. Tu neko nezaudēji.",
+        "why": "Monētai vajag iemeslu pastāvēt. Ja neviens nevar pateikt, kam tā vajadzīga, paliek tikai ažiotāža.",
+        "how": "Bitkoinam ir savs tīkls, ko uztur tūkstošiem datoru. Jaunam žetonam bieži ir viens veidotājs, kuram pieder liela daļa.",
+        "realLife": "Ja visas atbildes ir tikai par cenu, esi uzmanīgs."
+      },
+      "research": {
+        "label": "Pārbaudīt, kas to izveidoja, kam tas vajadzīgs un kas to lieto",
+        "before": "Tu izpēti žetonu, pirms izlem.",
+        "what": "Tu uzzini, ka to vakar izveidoja anonīms konts, kuram pieder lielākā daļa. Tu atsakies un patur savas monētas.",
+        "why": "Dažas minūtes pārbaudes atklāja brīdinājuma signālus, ko slēpa ažiotāža.",
+        "how": "Bloku pārlūki rāda, kad žetons izveidots un cik maku tam ir.",
+        "realLife": "Pirms uzticies jaunai monētai, jautā: kas to izveidoja, kam tā vajadzīga un kas to lieto?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas ir stabilā monēta?",
+    "a": "Monēta, kas cenšas būt tikpat vērta kā parasta nauda",
+    "b": "Monēta, kas nekad nevar zaudēt vērtību",
+    "c": "Cits bitkoina nosaukums",
+    "explanation": "Stabilā monēta cenšas noturēties, piemēram, 1 eiro vai 1 dolāra līmenī. Tā ir tik droša, cik droši ir tie, kas to notur stabilu."
+  },
+  "q2": {
+    "prompt": "Pavisam jauns žetons ir „kā bitkoins, tikai tu esi starp pirmajiem”. Kas ir patiesība?",
+    "a": "Būt starp pirmajiem nozīmē kļūt bagātam",
+    "b": "Ikviens var izveidot žetonu minūtēs, tāpēc vispirms to pārbaudi",
+    "c": "Žetons lielā blokķēdē ir tikpat drošs kā bitkoins",
+    "explanation": "Izveidot žetonu ir viegli un lēti. Lielākā daļa jaunu žetonu neizdodas, tāpēc pārbaudi, kas to izveidoja un kāpēc."
+  },
+  "q3": {
+    "prompt": "Kas nosaka mēmu monētas cenu?",
+    "a": "Tas, kam to var izmantot",
+    "b": "Galvenokārt uzmanība un ažiotāža",
+    "c": "Tās veidotāja solījums",
+    "explanation": "Lielākā daļa mēmu monētu nekam nav noderīgas. To cena kāpj un krīt līdz ar uzmanību."
+  },
+  "misc": {
+    "stableIsSafe": "„Stabila nozīmē, ka tā nevar sabrukt.” Stabilā monēta ir tik droša, cik droši ir tie, kas to notur stabilu. Dažas ir sabrukušas.",
+    "stableIsBitcoin": "„Stabilā monēta ir bitkoins.” Bitkoina cena stipri mainās. Stabilās monētas cenšas nemainīties.",
+    "earlyRich": "„Būt starp pirmajiem nozīmē kļūt bagātam.” Tas atmaksājas tikai tad, ja monēta ir nopietna. Lielākā daļa jaunu žetonu beigās neko nav vērti.",
+    "sameAsBitcoin": "„Tas ir lielā blokķēdē, tātad drošs.” Blokķēde var būt droša, bet žetons tajā — neko nevērts.",
+    "memeValue": "„Mēmu monētas kaut kam noder.” Lielākā daļa nekam neder. Cena ir tikai uzmanība.",
+    "memeGuaranteed": "„Veidotājs garantē cenu.” Neviens nevar garantēt cenu."
+  },
+  "t1": "Ir tūkstošiem monētu un [[token|žetonu]]. Lielākajai daļai nav nekāda sakara ar bitkoinu.",
+  "t2": "[[stablecoin|Stabilā monēta]] cenšas noturēties pie 1 eiro vai 1 dolāra, bet ir tik droša, cik droši ir tie, kas to notur stabilu.",
+  "t3": "Pirms uzticies jaunai monētai, jautā, kas to izveidoja, kam tā vajadzīga un kas to lieto.",
+  "talk1": "Kā tu domā, kāpēc katru dienu tiek izveidots tik daudz jaunu monētu?",
+  "talk2": "Kuras dāvanu kartes vai lojalitātes punktus mēs lietojam mājās? Kā tie līdzinās žetoniem?"
+}

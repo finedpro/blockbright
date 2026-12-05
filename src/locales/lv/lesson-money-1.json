@@ -1,0 +1,77 @@
+{
+  "title": "Kas padara naudu par naudu?",
+  "hook": "Tava klase nolemj skolas tirdziņā izmantot pudeļu korķīšus kā naudu. Pēkšņi par vienu korķīti var nopirkt cepumu. Bet kāpēc kāds vispār pieņemtu korķīti?",
+  "card1": "Nauda darbojas, jo cilvēki tai uzticas un ir vienojušies to lietot. Labu naudu ir viegli nēsāt, viegli sadalīt, grūti viltot, un cilvēki tic, ka rīt tā joprojām būs kaut ko vērta.",
+  "analogy1": "Nauda ir kā punkti spēlē. Punktiem ir nozīme tikai tik ilgi, kamēr visi spēlē pēc tiem pašiem noteikumiem. Ja spēlētāji pārstāj tiem ticēt, punkti vairs neko nav vērti.",
+  "card2": "[[cryptocurrency|Kriptovalūta]] ir digitāla nauda, ko nepārvalda ne banka, ne valsts. Tā vietā datoru tīkls [[blockchain|blokķēdē]] pieraksta, kam kas pieder.",
+  "card3": "Kriptovalūtas cena ir vienkārši summa, ko cilvēki ir gatavi par to maksāt tieši tagad. Tā visu laiku mainās, dažreiz stipri vienas dienas laikā. To sauc par [[volatility|svārstīgumu]].",
+  "story": {
+    "title": "Divas slavenākās picas kripto pasaulē",
+    "body": "2010. gada 22. maijā programmētājs no Floridas Lāslo Haņecs samaksāja par divām picām 10 000 bitkoinu. Tas bija pirmais zināmais gadījums, kad kāds par bitkoiniem nopirka īstu lietu. Tolaik šīs monētas bija vērtas apmēram 41 ASV dolāru. Gadiem vēlāk tie paši 10 000 bitkoinu bija vērti simtiem miljonu dolāru, dažreiz pat vairāk nekā miljardu.",
+    "question": "Vai tas bija slikts darījums?",
+    "answer": "Ne tajā brīdī. Neviens nezināja, kas notiks, un šis pirkums palīdzēja parādīt, ka bitkoins var darboties kā nauda. Īstā mācība: kriptovalūtu cenas var ļoti stipri mainīties abos virzienos, un neviens iepriekš nezina, kurā."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "Skolas tirdziņā klasesbiedrs piedāvā tev 20 savas jaunās „ClassCoin” monētas par tavu telefona lādētāju. Viņš saka, ka nākamnedēļ ClassCoin būs daudz vērtas.",
+      "accept": {
+        "label": "Samainīt lādētāju pret 20 ClassCoin",
+        "before": "Tu atdod lādētāju un saņem 20 ClassCoin.",
+        "what": "Nākamnedēļ ClassCoin gandrīz nevienam nav vajadzīgas. Par tām neko nevar nopirkt, un lādētāja tev vairs nav.",
+        "why": "Lieta ir vērta tikai tik daudz, cik citi ir gatavi par to dot. Solījums, ka tā „būs daudz vērta”, nav vērtība.",
+        "how": "Naudai vajag cilvēkus, kas to pieņem. Ja ClassCoin neviens cits nelieto, nav ar ko tās samainīt.",
+        "realLife": "Katru gadu parādās tūkstošiem jaunu monētu, un daudzas beigās ir gandrīz neko nevērtas. Pirms uzticies monētai, noskaidro, kas to tiešām lieto."
+      },
+      "ask": {
+        "label": "Pajautāt, kas vēl pieņem ClassCoin",
+        "before": "Tu jautā, kur tās var iztērēt.",
+        "what": "Viņš atbild: „Drīz visi.” Pagaidām tās lieto tikai divi viņa draugi. Tu neko nezaudēji, bet arī īstu atbildi nesaņēmi.",
+        "why": "Labs jautājums! Bet „drīz” ir minējums. Naudas vērtība ir atkarīga no tā, kas to pieņem šodien.",
+        "how": "Naudu ar maz lietotājiem ir grūti iztērēt, un tās cena var stipri lēkāt.",
+        "realLife": "Uzdot jautājumus ir gudri. Ja faktu vietā atbild ar solījumiem, esi uzmanīgs."
+      },
+      "keep": {
+        "label": "Paturēt lādētāju vai lūgt parastu naudu",
+        "before": "Tu atsakies vai palūdz samaksāt eiro.",
+        "what": "Tev paliek noderīga lieta, vai arī tu saņem naudu, ko tirdziņā tiešām var iztērēt.",
+        "why": "Eiro pieņem visā tirdziņā. ClassCoin pagaidām nepieņem nekur.",
+        "how": "Nauda darbojas uzticēšanās un plašas lietošanas dēļ. Tu izvēlējies naudu, kurai cilvēki jau uzticas.",
+        "realLife": "Pirms maini kaut ko īstu pret jaunu monētu, pajautā sev: kas to pieņem, un vai es rīt varēšu atgūt savu vērtību?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas naudai piešķir vērtību?",
+    "a": "Cilvēki tai uzticas un ir vienojušies to lietot",
+    "b": "Tā ir no kaut kā reta, piemēram, zelta",
+    "c": "Tas, kurš to izveidoja, saka, ka tā ir vērtīga",
+    "explanation": "Nauda darbojas, ja daudzi cilvēki tai uzticas un to pieņem. Eiro, korķīši un bitkoins — visi ir no tā atkarīgi."
+  },
+  "q2": {
+    "prompt": "Kas nodrošina tādas kriptovalūtas kā bitkoins darbību?",
+    "a": "Banka Šveicē",
+    "b": "Datoru tīkls, kuriem visiem ir viens un tas pats reģistrs",
+    "c": "Neviens, tāpēc ikviens var mainīt reģistru",
+    "explanation": "Kriptovalūta darbojas datoru tīklā. Visiem ir viena un tā paša reģistra — blokķēdes — kopija, un visi ievēro tos pašus noteikumus."
+  },
+  "q3": {
+    "prompt": "Vakar monētas cena pieauga par 40 %. Ko tu zini par rītdienu?",
+    "a": "Tā turpinās augt",
+    "b": "Neko droši. Tā var stipri pieaugt vai kristies",
+    "c": "Tagad tā vairs nevar stipri kristies",
+    "explanation": "Kriptovalūtu cenas ir svārstīgas: tās var stipri kāpt vai kristies, ļoti ātri. Rītdienas cenu nezina neviens."
+  },
+  "misc": {
+    "goldOnly": "„Naudai jābūt nodrošinātai ar zeltu.” Lielākā daļa mūsdienu naudas tāda nav. Tā darbojas, jo cilvēki tai uzticas un to pieņem.",
+    "creatorSays": "„Ja veidotājs saka, ka tā ir vērtīga, tā tas ir.” Vērtību nosaka tas, ko citi dod pretī, nevis veidotāja solījumi.",
+    "bankRuns": "„Bitkoinu pārvalda banka.” To nepārvalda ne banka, ne valsts. Reģistru uztur datoru tīkls visā pasaulē.",
+    "anyoneChanges": "„Nav priekšnieka, tāpēc ikviens var mainīt reģistru.” Tīkls ievēro stingrus noteikumus, un vecus ierakstus mainīt ir ārkārtīgi grūti.",
+    "trendContinues": "„Ja tā aug, tā turpinās augt.” Pagātnes kustības neko nesola nākotnei. Cena var apgriezties dažās minūtēs.",
+    "safeAfterRise": "„Pēc liela kāpuma tas ir droši.” Lielam kāpumam bieži seko liels kritums. Tas arī ir svārstīgums."
+  },
+  "t1": "Nauda darbojas, jo cilvēki tai uzticas un to pieņem.",
+  "t2": "[[cryptocurrency|Kriptovalūta]] ir digitāla nauda, ko uztur datoru tīkls, nevis banka.",
+  "t3": "Kriptovalūtu cenas var mainīties stipri un ātri. Rītdienas cenu nezina neviens.",
+  "talk1": "Ko mūsu ģimenes cilvēki izmantoja kā naudu, kad bija jauni? Kā ir mainījies veids, kā maksājam?",
+  "talk2": "Vai tu uzticētos monētai, ko lieto tikai daži cilvēki? Kāpēc?"
+}

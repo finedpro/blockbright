@@ -1,0 +1,100 @@
+{
+  "title": "Ažiotāža, FOMO un rug pull",
+  "hook": "Visa skola runā par jaunu monētu. Video saka, ka šonedēļ tā pieaugusi par 500 % un ka „vēl nav par vēlu”. Tev šķiet, ka kaut ko palaid garām.",
+  "card1": "Šai sajūtai ir nosaukums: FOMO, bailes kaut ko palaist garām. Ažiotāža ir radīta, lai tu to justu, jo cilvēki, kas steidzas, neapstājas pārbaudīt.",
+  "analogy1": "Ažiotāža ir kā pūlis, kas skrien uz veikalu. Arī tu sāc skriet, nezinot kāpēc. Dažreiz tur ir izpārdošana. Dažreiz priekšā skrien tie, kas pārdod.",
+  "card2": "Kriptovalūtu cenām ir liels [[volatility|svārstīgums]]. Monēta var nedēļā dubultoties un nākamajā zaudēt 90 %. Bieži pirmie pārdod tie, kas to reklamēja.",
+  "card3": "[[rug-pull|Rug pull]] gadījumā monētas veidotāji uzpūš ažiotāžu, paņem pircēju naudu un ar to pazūd. Cena nokrīt gandrīz līdz nullei, bieži dažās minūtēs.",
+  "story": {
+    "title": "Monēta, kas nosaukta seriāla vārdā",
+    "body": "2021. gada oktobra beigās parādījās jauna monēta SQUID, atsauce uz populāro seriālu „Kalmāra spēle”, lai gan seriāla veidotājiem ar to nebija nekāda sakara. Līdz 1. novembrim tās cena pieauga no apmēram viena centa līdz gandrīz 2800 ASV dolāriem. Bet pircēji atklāja, ka nevar to pārdot. Tad anonīmie veidotāji pazuda ar apmēram 3,38 miljoniem dolāru, un cena dažās minūtēs sabruka gandrīz līdz nullei.",
+    "question": "Kādus brīdinājuma signālus pircēji varēja pamanīt?",
+    "answer": "Veidotāji bija anonīmi, monēta izmantoja slavenu nosaukumu bez atļaujas, cena auga neiespējamā ātrumā, un daži pircēji ziņoja, ka nevar pārdot. Ja nevari izkāpt, tas nav ieguldījums. Tas ir slazds."
+  },
+  "adviceIntro": "Video par jaunu monētu ir miljoniem skatījumu. Kurām rindām tu nesekotu?",
+  "advice": {
+    "l1": {
+      "text": "Ieguldi visus savus ietaupījumus. Dzīvo tikai vienreiz!",
+      "why": "Nekad neieguldi vairāk, nekā vari atļauties pilnībā zaudēt. Cena var nokrist līdz nullei."
+    },
+    "l2": {
+      "text": "Aizņemies naudu no draugiem, lai nopirktu vairāk tieši tagad.",
+      "why": "Ja cena krītas, tu zaudē monētas un tik un tā esi parādā naudu."
+    },
+    "l3": {
+      "text": "Izmanto tikai naudu, kuras zaudēšana nesāpētu.",
+      "why": "Kriptovalūtu cenas var sabrukt. Izmantot tikai to, ko vari zaudēt, tevi pasargā."
+    },
+    "l4": {
+      "text": "Nekad nepārdod, pat ja sabrūk. Diamond hands!",
+      "why": "Šādi saukļi notur pircējus, kamēr reklamētāji pārdod. Izveido savu plānu."
+    },
+    "l5": {
+      "text": "Pārbaudi, kas izveidoja monētu un vai to tiešām var pārdot.",
+      "why": "Anonīmi veidotāji un monētas, ko nevar pārdot, ir klasiskas rug pull pazīmes."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "Draugs saka: „Šī monēta aug par 50 % dienā! Ieguldi savu dzimšanas dienas naudu tagad, pirms nav par vēlu!”",
+      "all": {
+        "label": "Ieguldīt visu dzimšanas dienas naudu",
+        "before": "Tu iztērē visu dzimšanas dienas naudu šai monētai.",
+        "what": "Pēc divām dienām veidotāji pārdeva savas monētas, un cena nokrita par 95 %. Dzimšanas dienas nauda ir gandrīz pazudusi.",
+        "why": "Kad cena aug tik ātri, tā bieži ir ažiotāža, un tie, kas to sāka, pārdod vēlākajiem.",
+        "how": "Cena aug tikai tik ilgi, kamēr nāk jauni pircēji. Kad tie vairs nenāk, tā var sabrukt.",
+        "realLife": "Nekad neieguldi naudu, ko nevari atļauties zaudēt, un nekad tāpēc, ka kāds saka „tagad vai nekad”."
+      },
+      "little": {
+        "label": "Ieguldīt tikai mazliet, lai pamēģinātu",
+        "before": "Tu ieguldi nelielu daļu savas naudas.",
+        "what": "Cena sabruka, un tava mazā summa ir gandrīz pazudusi. Tas sāp mazāk, bet tik un tā ir zaudēts.",
+        "why": "Tērēt mazāk ierobežo zaudējumu, bet sliktu monētu nepadara labu.",
+        "how": "Pat mazi pirkumi papildina naudu, ko paņem pirmie pārdevēji.",
+        "realLife": "Turēt summas mazas ir gudri. Vispirms pārbaudīt monētu ir vēl gudrāk."
+      },
+      "research": {
+        "label": "Pagaidīt un vispirms pārbaudīt monētu",
+        "before": "Tu meklē, kas izveidoja monētu un vai cilvēki to var pārdot.",
+        "what": "Tu atradi anonīmus veidotājus un stāstus par cilvēkiem, kas nevar pārdot. Nauda palika tev.",
+        "why": "Īstas iespējas nepazūd vienas dienas laikā. Laiks pārbaudei tevi pasargā no ažiotāžas.",
+        "how": "Ažiotāža darbojas, steidzinot cilvēkus. Piebremzējot slazds nenostrādā.",
+        "realLife": "Pajautā sev: kas to izveidoja, vai es to varu pārdot un kas notiek, ja tā nokrīt līdz nullei?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Monēta šonedēļ pieaugusi par 500 %, un visi par to runā. Kā rīkoties gudri?",
+    "a": "Pirkt tagad, pirms palaid garām iespēju",
+    "b": "Piebremzēt un pārbaudīt, kas to izveidoja un vai tu to varētu pārdot",
+    "c": "Pirkt, jo, ja visi par to runā, tai jābūt drošai",
+    "explanation": "FOMO un ažiotāža mudina rīkoties ātri. Tevi pasargā tas, ka piebremzē un pārbaudi."
+  },
+  "q2": {
+    "prompt": "Kas ir rug pull?",
+    "a": "Veidotāji uzpūš monētu, paņem pircēju naudu un pazūd",
+    "b": "Parasts neliels cenas kritums",
+    "c": "Kaut kas, kas notiek tikai ar sīkām monētām, par kurām neviens nav dzirdējis",
+    "explanation": "Rug pull gadījumā cilvēki aiz monētas paņem naudu un pazūd, atstājot pircējiem monētas, kas gandrīz neko nav vērtas."
+  },
+  "q3": {
+    "prompt": "Cik daudz vajadzētu ieguldīt riskantā monētā?",
+    "a": "Visu, lai iegūtu lielāko peļņu",
+    "b": "Aizņemties vēl mazliet, jo cena pieaugs",
+    "c": "Tikai tik, cik vari pilnībā zaudēt bez sāpēm",
+    "explanation": "Kriptovalūtu cenas var nokrist līdz nullei. Izmanto tikai naudu, ko vari atļauties zaudēt, un nekad neaizņemies, lai pirktu."
+  },
+  "misc": {
+    "fomoBuy": "„Ja nenopirkšu tagad, palaidīšu garām uz visiem laikiem.” Ažiotāža ir radīta, lai tu tā justos. Īstas iespējas dod laiku pārbaudīt.",
+    "popularSafe": "„Ja visi par to runā, tai jābūt drošai.” Populāra nenozīmē droša. Rug pull vajag pūļus.",
+    "normalDip": "„Rug pull ir tikai parasts kritums.” Tā ir krāpšana: veidotāji paņem naudu un pazūd.",
+    "onlyBigCoins": "„Tas skar tikai sīkas nezināmas monētas.” Par SQUID rakstīja ziņās, pirms tā sabruka.",
+    "allIn": "„Ieguldīt visu lielākajai peļņai.” Jo vairāk ieguldi, jo vairāk vari zaudēt.",
+    "borrow": "„Aizņemties ir labi, ja cena pieaugs.” To neviens nezina. Ja tā kritīs, parāds paliks."
+  },
+  "t1": "Ažiotāža un FOMO ir radīti, lai tevi steidzinātu. Piebremzē un pārbaudi.",
+  "t2": "Izmanto tikai naudu, ko vari pilnībā zaudēt. Nekad neaizņemies, lai pirktu.",
+  "t3": "Anonīmi veidotāji un monētas, ko nevar pārdot, ir [[rug-pull|rug pull]] pazīmes.",
+  "talk1": "Vai tu kādreiz esi kaut ko nopircis, jo tas bija visiem? Kā tas izdevās?",
+  "talk2": "Ja tev būtu 50 eiro, cik no tiem tu būtu gatavs pilnībā zaudēt?"
+}
