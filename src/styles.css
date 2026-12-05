@@ -29,8 +29,8 @@
   --band-muted: #cfc8ba;
   --band-card: #2a2722;
 
-  --font: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
-  --font-head: 'Sora Variable', Sora, 'Inter Variable', system-ui, sans-serif;
+  --font: 'Inter Variable', Inter, 'Noto Sans Arabic Variable', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --font-head: 'Sora Variable', Sora, 'Inter Variable', 'Noto Sans Arabic Variable', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --radius: 22px;
   color-scheme: light dark;
@@ -584,3 +584,9 @@ legend { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; li
 .term-glue .term-button, .term-glue .term-english { white-space: normal; }
 .wt-frame > div { min-inline-size: 0; }
 .walkthrough .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+/* Arabic: connected script needs no negative tracking and a little more line height. */
+:lang(ar) body { line-height: 1.7; }
+:lang(ar) h1, :lang(ar) h2, :lang(ar) h3, :lang(ar) .brand, :lang(ar) .hook { letter-spacing: 0; line-height: 1.4; }
+/* Arrows follow the reading direction. */
+[dir='rtl'] .icon-dir { transform: scaleX(-1); }

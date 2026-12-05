@@ -8,6 +8,7 @@ import { loadState } from './state/storage';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/sora';
 import '@fontsource/jetbrains-mono/500.css';
+import './fonts/arabic.css';
 import './styles.css';
 import { registerSW } from 'virtual:pwa-register';
 
