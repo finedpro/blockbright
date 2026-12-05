@@ -1,0 +1,77 @@
+{
+  "title": "Qu'est-ce qui fait de l'argent de l'argent ?",
+  "hook": "Ta classe décide d'utiliser des capsules de bouteille comme monnaie à la fête de l'école. Tout à coup, une capsule s'échange contre un cookie. Mais pourquoi quelqu'un accepterait-il une capsule ?",
+  "card1": "L'argent fonctionne parce que les gens lui font confiance et sont d'accord pour l'utiliser. Une bonne monnaie est facile à transporter, facile à diviser, difficile à falsifier, et les gens pensent qu'elle vaudra encore quelque chose demain.",
+  "analogy1": "L'argent, c'est comme les points dans un jeu. Les points ne comptent que tant que tout le monde joue avec les mêmes règles. Si les joueurs arrêtent d'y croire, les points ne valent plus rien.",
+  "card2": "Une [[cryptocurrency|cryptomonnaie]] est de l'argent numérique qu'aucune banque ni aucun État ne gère. À la place, un réseau d'ordinateurs note qui possède quoi sur une [[blockchain|blockchain]].",
+  "card3": "Le prix d'une crypto, c'est simplement ce que les gens sont prêts à payer pour elle en ce moment. Il change tout le temps, parfois beaucoup en une journée. C'est ce qu'on appelle la [[volatility|volatilité]].",
+  "story": {
+    "title": "Les deux pizzas les plus célèbres de la crypto",
+    "body": "Le 22 mai 2010, un programmeur de Floride, Laszlo Hanyecz, a payé deux pizzas 10 000 bitcoins. C'était la première fois connue que quelqu'un achetait une vraie chose en bitcoin. À l'époque, ces pièces valaient environ 41 dollars américains. Des années plus tard, ces mêmes 10 000 bitcoins valaient des centaines de millions de dollars, et parfois plus d'un milliard.",
+    "question": "Était-ce une mauvaise affaire ?",
+    "answer": "Pas à ce moment-là. Personne ne savait ce qui allait se passer, et cet achat a aidé à montrer que le bitcoin pouvait servir de monnaie. La vraie leçon : les prix de la crypto peuvent bouger énormément dans les deux sens, et personne ne peut savoir à l'avance dans lequel."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "À la fête de l'école, quelqu'un de ta classe te propose 20 de ses nouvelles « ClassCoins » contre ton chargeur de téléphone. Il dit que les ClassCoins vaudront beaucoup la semaine prochaine.",
+      "accept": {
+        "label": "Échanger le chargeur contre 20 ClassCoins",
+        "before": "Tu donnes ton chargeur et tu reçois 20 ClassCoins.",
+        "what": "La semaine suivante, presque personne ne veut de ClassCoins. Tu ne peux rien acheter avec, et ton chargeur est parti.",
+        "why": "Une chose ne vaut que ce que les autres sont prêts à te donner pour elle. Une promesse qu'elle « vaudra beaucoup », ce n'est pas de la valeur.",
+        "how": "L'argent a besoin de gens qui l'acceptent. Si personne d'autre n'utilise les ClassCoins, il n'y a personne avec qui les échanger.",
+        "realLife": "Des milliers de nouvelles pièces apparaissent chaque année, et beaucoup finissent par ne presque rien valoir. Demande qui utilise vraiment une pièce avant de lui faire confiance."
+      },
+      "ask": {
+        "label": "Demander qui d'autre accepte les ClassCoins",
+        "before": "Tu demandes où tu pourrais les dépenser.",
+        "what": "Il répond « tout le monde, bientôt ». Pour l'instant, seuls deux amis les utilisent. Tu n'as rien perdu, mais tu n'as pas eu de vraie réponse.",
+        "why": "Bonne question ! Mais « bientôt », c'est une supposition. Ce que vaut une monnaie dépend de qui l'accepte aujourd'hui.",
+        "how": "Une monnaie avec peu d'utilisateurs est difficile à dépenser, et son prix peut varier énormément.",
+        "realLife": "Poser des questions, c'est malin. Quand la réponse est une promesse au lieu de faits, méfie-toi."
+      },
+      "keep": {
+        "label": "Garder le chargeur, ou demander de l'argent normal",
+        "before": "Tu dis non, ou tu demandes à être payé en euros.",
+        "what": "Tu gardes quelque chose d'utile, ou tu reçois de l'argent que tu peux vraiment dépenser à la fête.",
+        "why": "Les euros sont acceptés partout à la fête. Les ClassCoins, nulle part encore.",
+        "how": "La confiance et un large usage, voilà ce qui fait marcher une monnaie. Tu as choisi l'argent auquel les gens font déjà confiance.",
+        "realLife": "Avant d'échanger quelque chose de réel contre une nouvelle pièce, demande-toi : qui l'accepte, et pourrais-je récupérer ma valeur demain ?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Qu'est-ce qui donne sa valeur à l'argent ?",
+    "a": "Les gens lui font confiance et sont d'accord pour l'utiliser",
+    "b": "Il est fait de quelque chose de rare, comme l'or",
+    "c": "La personne qui l'a créé dit qu'il a de la valeur",
+    "explanation": "L'argent fonctionne quand beaucoup de gens lui font confiance et l'acceptent. Les euros, les capsules et le bitcoin en dépendent tous."
+  },
+  "q2": {
+    "prompt": "Qui fait fonctionner une cryptomonnaie comme le bitcoin ?",
+    "a": "Une banque en Suisse",
+    "b": "Un réseau d'ordinateurs qui ont tous le même registre",
+    "c": "Personne, donc n'importe qui peut modifier le registre",
+    "explanation": "Une cryptomonnaie fonctionne grâce à un réseau d'ordinateurs. Ils ont tous une copie du même registre, la blockchain, et suivent les mêmes règles."
+  },
+  "q3": {
+    "prompt": "Le prix d'une pièce a monté de 40 % hier. Que sais-tu de demain ?",
+    "a": "Il va continuer à monter",
+    "b": "Rien de sûr. Il peut beaucoup monter ou baisser",
+    "c": "Il ne peut plus beaucoup baisser maintenant",
+    "explanation": "Les prix de la crypto sont volatils : ils peuvent beaucoup monter ou baisser, très vite. Personne ne connaît le prix de demain."
+  },
+  "misc": {
+    "goldOnly": "« L'argent doit être garanti par de l'or. » La plupart de l'argent aujourd'hui ne l'est pas. Il fonctionne parce que les gens lui font confiance et l'acceptent.",
+    "creatorSays": "« Si le créateur dit que ça a de la valeur, c'est vrai. » La valeur vient de ce que les autres donnent en échange, pas des promesses du créateur.",
+    "bankRuns": "« C'est une banque qui fait fonctionner le bitcoin. » Aucune banque ni aucun État ne le gère. Un réseau d'ordinateurs dans le monde entier tient le registre.",
+    "anyoneChanges": "« Pas de chef, donc n'importe qui peut modifier le registre. » Le réseau suit des règles strictes, et modifier d'anciennes entrées est extrêmement difficile.",
+    "trendContinues": "« Si ça monte, ça va continuer à monter. » Les mouvements passés ne promettent rien pour l'avenir. Les prix peuvent se retourner en quelques minutes.",
+    "safeAfterRise": "« Après une grosse hausse, c'est sans risque. » Les grosses hausses sont souvent suivies de grosses chutes. C'est ça, la volatilité."
+  },
+  "t1": "L'argent fonctionne parce que les gens lui font confiance et l'acceptent.",
+  "t2": "Une [[cryptocurrency|cryptomonnaie]] est de l'argent numérique tenu par un réseau d'ordinateurs, pas par une banque.",
+  "t3": "Les prix de la crypto peuvent beaucoup changer, très vite. Personne ne connaît le prix de demain.",
+  "talk1": "Qu'utilisaient comme argent les gens de notre famille quand ils étaient jeunes ? Comment la façon de payer a-t-elle changé ?",
+  "talk2": "Ferais-tu confiance à une pièce que seules quelques personnes utilisent ? Pourquoi ?"
+}

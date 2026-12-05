@@ -1,0 +1,71 @@
+{
+  "title": "Frais et attente",
+  "hook": "Tu envoies des pièces et ton portefeuille affiche « En attente ». Dix minutes plus tard, c'est toujours en attente. Quelque chose s'est mal passé ?",
+  "card1": "Chaque [[transaction|transaction]] paie des [[fee|frais]] aux ordinateurs qui l'ajoutent à un [[block|bloc]]. Les frais vont au réseau, pas à la personne que tu paies.",
+  "analogy1": "Une blockchain chargée, c'est comme un bus avec un nombre de places limité. Quand beaucoup de gens veulent monter, ceux qui proposent plus montent en premier. Les petits frais peuvent attendre le bus suivant.",
+  "card2": "Chaque nouveau bloc ajouté après celui qui contient ta transaction est une [[confirmation|confirmation]]. Plus il y a de confirmations, plus elle est difficile à modifier. Les magasins attendent souvent quelques confirmations avant de considérer un paiement comme fait.",
+  "card3": "Les frais changent selon l'activité du réseau. Avant d'envoyer, regarde les frais affichés par ton portefeuille. Certains réseaux sont bon marché, d'autres peuvent être chers.",
+  "sim": {
+    "busy": {
+      "prompt": "Tu veux envoyer 5 pièces d'entraînement à un ami, mais le réseau est très chargé. Ton portefeuille propose trois niveaux de frais.",
+      "lowest": {
+        "label": "Choisir les frais les plus bas possibles",
+        "before": "Tu paies les plus petits frais et tu attends.",
+        "what": "Ta transaction a attendu des heures avant de passer. Ton ami a dû attendre aussi.",
+        "why": "Des frais bas te mettent en bout de file quand le réseau est chargé.",
+        "how": "Les ordinateurs qui construisent les blocs prennent en général les transactions qui paient le plus.",
+        "realLife": "Si ce n'est pas urgent, des frais bas, ça va. Si c'est urgent, paie les frais normaux."
+      },
+      "normal": {
+        "label": "Choisir les frais normaux (recommandés)",
+        "before": "Tu paies les frais que ton portefeuille propose.",
+        "what": "Ta transaction a été confirmée en quelques minutes, et tu as payé des frais raisonnables.",
+        "why": "Les portefeuilles proposent des frais selon l'activité du réseau en ce moment.",
+        "how": "Ta transaction est entrée dans l'un des blocs suivants, car ses frais étaient au niveau des autres.",
+        "realLife": "Les frais recommandés sont en général le bon choix."
+      },
+      "again": {
+        "label": "Elle est bloquée, alors la renvoyer avec plus de frais",
+        "before": "Tu envoies 5 autres pièces alors que la première transaction est encore en attente.",
+        "what": "Les deux transactions sont finalement passées. Ton ami a reçu 10 pièces au lieu de 5, et tu as payé deux fois les frais.",
+        "why": "Une transaction en attente n'est généralement pas perdue. Renvoyer peut vouloir dire payer deux fois.",
+        "how": "Certains portefeuilles savent accélérer ou annuler correctement une transaction en attente. En envoyer une nouvelle, ce n'est pas pareil.",
+        "realLife": "Si quelque chose est en attente, patiente et vérifie sur un explorateur de blocs avant de faire autre chose."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Qui reçoit les frais de réseau ?",
+    "a": "La personne à qui tu envoies des pièces",
+    "b": "Le réseau qui traite la transaction",
+    "c": "Toujours l'appli de portefeuille",
+    "explanation": "Les frais de réseau vont aux ordinateurs qui ajoutent les blocs. Certaines applis ajoutent leurs propres frais par-dessus, et elles doivent te les montrer."
+  },
+  "q2": {
+    "prompt": "Ta transaction est en attente depuis longtemps. Quelle est la meilleure première chose à faire ?",
+    "a": "La renvoyer",
+    "b": "Attendre et la vérifier sur un explorateur de blocs",
+    "c": "Considérer qu'elle est perdue et demander à ton ami de la renvoyer",
+    "explanation": "En attente veut en général juste dire dans la file. Vérifie avant de faire quelque chose qui pourrait te faire payer deux fois."
+  },
+  "q3": {
+    "prompt": "Qu'est-ce qu'une confirmation ?",
+    "a": "Un nouveau bloc ajouté après celui qui contient ta transaction",
+    "b": "Un e-mail de ton appli de portefeuille",
+    "c": "Ton ami qui dit qu'il a reçu les pièces",
+    "explanation": "Chaque nouveau bloc au-dessus rend ta transaction plus difficile à modifier. C'est pour ça que les magasins attendent des confirmations."
+  },
+  "misc": {
+    "feeToReceiver": "« Les frais vont à la personne que je paie. » Ils vont au réseau qui traite la transaction.",
+    "feeToApp": "« L'appli de portefeuille garde les frais. » Les frais de réseau vont aux ordinateurs qui ajoutent les blocs. Si une appli ajoute ses propres frais, elle doit les montrer.",
+    "sendAgain": "« Il suffit de la renvoyer. » La première est sans doute encore en route. Tu pourrais payer deux fois.",
+    "pendingLost": "« En attente veut dire perdue. » En général, elle attend juste dans la file.",
+    "confirmEmail": "« Une confirmation, c'est un e-mail. » C'est un nouveau bloc dans la chaîne.",
+    "confirmFriend": "« C'est mon ami qui confirme. » Seul le réseau confirme une transaction."
+  },
+  "t1": "Chaque [[transaction|transaction]] paie des [[fee|frais]] au réseau.",
+  "t2": "Quand le réseau est chargé, tu paies plus ou tu attends plus longtemps.",
+  "t3": "En attente ne veut pas dire perdue. Vérifie avant de renvoyer.",
+  "talk1": "Où d'autre les gens paient-ils plus pour aller plus vite, comme pour une livraison express ?",
+  "talk2": "Tu préférerais payer plus ou attendre plus longtemps ? Quand est-ce que ça compte ?"
+}

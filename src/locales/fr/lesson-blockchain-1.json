@@ -1,0 +1,78 @@
+{
+  "title": "Comment une blockchain tient les comptes",
+  "hook": "Avec tes amis, vous tenez un cahier commun de qui doit des bonbons à qui. Un jour, quelqu'un efface une ligne en cachette. Comment pourrais-tu t'en rendre compte ?",
+  "card1": "Une [[blockchain|blockchain]] est un registre partagé de chaque [[transaction|transaction]]. Des milliers d'ordinateurs en ont la même copie, donc personne ne peut la modifier en douce.",
+  "analogy1": "Imagine un cahier de classe dont chaque élève a une copie exacte. Si quelqu'un modifie sa copie, elle ne correspond plus à celle des autres, et la classe l'ignore.",
+  "card2": "Les transactions sont regroupées dans un [[block|bloc]]. Chaque nouveau bloc est relié au précédent, comme les maillons d'une chaîne. Modifier un ancien bloc casserait tous les maillons suivants.",
+  "walk": {
+    "title": "Ce qui se passe quand tu envoies une pièce",
+    "f1": "Tu appuies sur Envoyer. Ton portefeuille signe la transaction avec ta [[private-key|clé privée]] pour prouver que les pièces sont à toi.",
+    "f2": "La transaction part sur le réseau. Des ordinateurs vérifient que la signature est correcte et que tu as vraiment les pièces.",
+    "f3": "Les transactions vérifiées sont mises dans un nouveau bloc, qui est ajouté au bout de la chaîne.",
+    "f4": "Chaque ordinateur met sa copie à jour. La transaction est enregistrée pour de bon, et n'importe qui peut la consulter."
+  },
+  "card3": "La plupart des blockchains sont publiques. Tout le monde peut voir quelles [[address|adresses]] ont envoyé des pièces à quelles autres, et quand. Ton nom n'y est pas écrit, mais la trace reste pour toujours.",
+  "sim": {
+    "record": {
+      "prompt": "Un ami dit qu'il t'a envoyé 30 pièces. Il te montre une capture d'écran où il est écrit « Envoyé ! ».",
+      "trust": {
+        "label": "Croire la capture d'écran",
+        "before": "Tu considères la capture comme une preuve que les pièces ont été envoyées.",
+        "what": "Aucune pièce n'est jamais arrivée. La capture avait été retouchée.",
+        "why": "Une capture d'écran n'est qu'une image, et n'importe qui peut modifier une image.",
+        "how": "La preuve, c'est la blockchain elle-même, pas une image d'elle. Chaque vraie transaction peut être consultée sur un site d'exploration de blocs.",
+        "realLife": "N'accepte jamais une capture d'écran comme preuve de paiement. Vérifie ton propre portefeuille ou un explorateur de blocs."
+      },
+      "wait": {
+        "label": "Attendre un peu et espérer",
+        "before": "Tu attends de voir s'il se passe quelque chose.",
+        "what": "Rien n'a changé. Tu ne sais toujours pas s'il a envoyé quelque chose.",
+        "why": "Attendre ne te donne pas de faits. Si la transaction était réelle, l'enregistrement existerait déjà.",
+        "how": "La plupart des blockchains confirment une transaction en quelques secondes ou minutes, et tu peux vérifier son état tout de suite.",
+        "realLife": "N'attends pas en devinant. Vérifie."
+      },
+      "check": {
+        "label": "Chercher la transaction dans ton propre portefeuille",
+        "before": "Tu ouvres ton portefeuille et tu cherches la transaction entrante.",
+        "what": "Il n'y a aucune transaction entrante. Tu l'as su tout de suite, sans dispute.",
+        "why": "Ton portefeuille lit le registre partagé. Si ce n'est pas sur la blockchain, ça ne s'est pas passé.",
+        "how": "Les portefeuilles et les explorateurs de blocs montrent chaque transaction vers ton adresse, avec l'heure et le montant.",
+        "realLife": "Ton portefeuille ou un explorateur de blocs montre la vérité. Les captures d'écran et les promesses, non."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Pourquoi est-il si difficile de modifier une ancienne transaction sur une blockchain ?",
+    "a": "Des milliers d'ordinateurs ont la même copie, et les blocs sont reliés entre eux",
+    "b": "Un mot de passe fort la protège",
+    "c": "Ce n'est pas difficile : un admin peut effacer les erreurs",
+    "explanation": "Chaque bloc est relié au précédent, et des milliers d'ordinateurs en ont des copies. Changer le passé voudrait dire les changer presque tous en même temps."
+  },
+  "q2": {
+    "prompt": "Que peut voir n'importe qui sur une blockchain publique ?",
+    "a": "Rien, la crypto est totalement privée",
+    "b": "Ton nom et ton adresse postale",
+    "c": "Quelles adresses ont envoyé combien à quelles autres, et quand",
+    "explanation": "La plupart des blockchains sont des registres publics. On y voit les adresses, les montants et les heures, alors réfléchis avant de partager ton adresse."
+  },
+  "q3": {
+    "prompt": "Un ami te montre une capture d'écran qui dit qu'il t'a payé. Quelle est la vraie preuve ?",
+    "a": "La capture d'écran",
+    "b": "La transaction qui apparaît dans ton portefeuille ou sur un explorateur de blocs",
+    "c": "La parole de ton ami",
+    "explanation": "La blockchain est le registre partagé. Si la transaction y est, elle a eu lieu. Sinon, non."
+  },
+  "misc": {
+    "passwordProtected": "« Un mot de passe fort protège la blockchain. » Ce n'est pas un mot de passe : ce sont des milliers de copies identiques et des blocs reliés.",
+    "adminDeletes": "« Un admin peut effacer les erreurs. » Il n'y a pas d'admin. Une fois une transaction confirmée, personne ne peut l'effacer.",
+    "fullyPrivate": "« La crypto est totalement privée. » Sur la plupart des blockchains, les transactions sont publiques, et la trace reste pour toujours.",
+    "namesVisible": "« Mon nom et mon adresse sont sur la blockchain. » Les noms n'y sont pas, mais les adresses et les montants si, et on peut parfois les relier à des personnes.",
+    "screenshotProof": "« Une capture d'écran le prouve. » Les images sont faciles à retoucher. La preuve est sur la blockchain.",
+    "friendWord": "« Si un ami le dit, c'est vrai. » Même les amis honnêtes se trompent. Le registre montre ce qui s'est vraiment passé."
+  },
+  "t1": "Une [[blockchain|blockchain]] est un registre partagé tenu par des milliers d'ordinateurs.",
+  "t2": "Les blocs sont reliés, donc on ne peut pas changer le passé en douce.",
+  "t3": "Vérifie ton portefeuille ou un explorateur de blocs. Une capture d'écran n'est pas une preuve.",
+  "talk1": "Où d'autre les gens tiennent-ils un registre commun auquel tout le monde fait confiance, comme le cahier d'appel ou un tableau des scores ?",
+  "talk2": "Est-ce bien ou pas que tout le monde puisse voir les transactions de la blockchain ? Pourquoi ?"
+}

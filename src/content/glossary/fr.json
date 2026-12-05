@@ -1,0 +1,23 @@
+{
+  "address": {"term": "adresse", "definition": "Un code public qui identifie un portefeuille. Les autres en ont besoin pour t'envoyer des pièces."},
+  "wallet": {"term": "portefeuille", "definition": "Une appli ou un appareil qui garde les clés de tes pièces et te permet de les envoyer et de les recevoir."},
+  "private-key": {"term": "clé privée", "definition": "Un code secret qui prouve que tu possèdes les pièces d'une adresse. Celui qui l'a peut les déplacer."},
+  "seed-phrase": {"term": "phrase de récupération", "definition": "12 ou 24 mots qui permettent de restaurer un portefeuille et toutes ses clés. Ne la partage jamais avec personne."},
+  "transaction": {"term": "transaction", "definition": "Un transfert de pièces d'une adresse à une autre, enregistré sur la blockchain."},
+  "fee": {"term": "frais", "definition": "Un petit paiement au réseau pour traiter une transaction."},
+  "irreversible": {"term": "irréversible", "definition": "Impossible à annuler. Une transaction crypto confirmée ne peut être ni annulée ni remboursée."},
+  "blockchain": {"term": "blockchain", "definition": "Un registre partagé des transactions, tenu par de nombreux ordinateurs, que personne ne peut modifier en douce."},
+  "airdrop": {"term": "airdrop", "definition": "Une distribution gratuite de pièces ou de jetons à de nombreux portefeuilles. Il en existe de vrais, mais les faux airdrops sont une ruse courante pour te faire connecter ton portefeuille."},
+  "phishing": {"term": "hameçonnage", "definition": "Une ruse où des escrocs se font passer pour quelqu'un de confiance, souvent avec un faux message ou un faux site, pour voler tes mots de passe ou ta phrase de récupération."},
+  "cryptocurrency": {"term": "cryptomonnaie", "definition": "De l'argent numérique qui fonctionne sur un réseau d'ordinateurs au lieu d'une banque. Le bitcoin a été la première."},
+  "block": {"term": "bloc", "definition": "Un lot de transactions ajoutées ensemble à la blockchain. Chaque bloc est relié au précédent."},
+  "exchange": {"term": "plateforme d'échange", "definition": "Une plateforme où l'on achète et vend des cryptomonnaies, souvent contre des euros ou des dollars. La plupart sont réservées aux adultes."},
+  "volatility": {"term": "volatilité", "definition": "À quel point et à quelle vitesse un prix monte et descend. Les prix de la crypto sont très volatils."},
+  "rug-pull": {"term": "rug pull", "definition": "Une arnaque où les créateurs d'une pièce récupèrent l'argent des acheteurs puis disparaissent, laissant la pièce presque sans valeur."},
+  "kyc": {"term": "KYC (vérification d'identité)", "definition": "Le contrôle d'identité qu'une plateforme agréée fait avant que tu puisses l'utiliser, en général avec une pièce d'identité."},
+  "token": {"term": "jeton", "definition": "Une pièce créée sur une blockchain existante au lieu d'avoir la sienne. N'importe qui peut en créer un en quelques minutes."},
+  "stablecoin": {"term": "stablecoin", "definition": "Une pièce qui essaie de valoir toujours autant que l'argent normal, par exemple 1 euro ou 1 dollar."},
+  "confirmation": {"term": "confirmation", "definition": "Chaque nouveau bloc ajouté après celui qui contient ta transaction. Plus il y a de confirmations, plus elle est difficile à modifier."},
+  "two-factor": {"term": "authentification à deux facteurs (2FA)", "definition": "Une deuxième étape à la connexion, comme un code d'une appli, en plus de ton mot de passe."},
+  "leverage": {"term": "effet de levier", "definition": "Trader avec de l'argent emprunté. Ça rend les gains comme les pertes bien plus grands."}
+}

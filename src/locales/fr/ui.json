@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Blockbright",
+    "tagline": "Apprends comment fonctionne la crypto et comment rester en sécurité, avant que ce soit pour de vrai.",
+    "footer": "Pour les 12 ans et plus. Pas de compte. Rien ne quitte ton appareil.",
+    "betaTranslation": "Traduction bêta",
+    "skipToContent": "Aller au contenu",
+    "publishedBy": "Publié par un particulier",
+    "notAdvice": "De l'éducation, pas du conseil financier."
+  },
+  "nav": {
+    "home": "Leçons",
+    "glossary": "Glossaire",
+    "settings": "Réglages",
+    "about": "À propos",
+    "start": "Commencer",
+    "language": "Langue",
+    "wallet": "Portefeuille"
+  },
+  "home": {
+    "title": "Ton parcours",
+    "intro": "Sept modules, de ce qu'est l'argent jusqu'à se protéger des arnaques. Tout se fait avec des pièces d'entraînement, jamais avec de l'argent réel.",
+    "module": "Module {number}",
+    "start": "Commencer",
+    "again": "Recommencer",
+    "comingSoon": "Bientôt",
+    "done": "Terminé : {score} sur {total} justes",
+    "openCount": "{open} sur {total} ouverts",
+    "openNow": "Ouvert",
+    "continueTitle": "Ton prochain bloc",
+    "startHere": "Commence ici",
+    "lessonsDone": "{done}/{total} terminées"
+  },
+  "modules": {
+    "m1": "C'est quoi l'argent ?",
+    "m2": "La blockchain",
+    "m3": "Portefeuilles et clés",
+    "m4": "Envoyer et recevoir",
+    "m5": "Arnaques",
+    "m6": "Risque et hype",
+    "m7": "Règles et âge"
+  },
+  "lesson": {
+    "practiceCoins": "Uniquement des pièces d'entraînement. Rien ici n'est de l'argent réel.",
+    "steps": {
+      "hook": "Situation",
+      "learn": "Apprendre",
+      "try": "Essayer",
+      "check": "Vérifier",
+      "remember": "Retenir",
+      "before": "Échauffement",
+      "story": "Histoire vraie",
+      "advice": "Repère l'erreur"
+    },
+    "stepOf": "Étape {current} sur {total}",
+    "next": "Suivant",
+    "back": "Retour",
+    "finish": "Terminer",
+    "backToLessons": "Retour aux leçons",
+    "analogy": "Imagine-le comme ça"
+  },
+  "sim": {
+    "why": "Pourquoi ?",
+    "whyTitle": "Ce que ça fait",
+    "whatHappened": "Ce qui s'est passé",
+    "whyItHappened": "Pourquoi",
+    "howItWorks": "Comment ça marche",
+    "inRealLife": "Dans la vraie vie",
+    "tellMeMore": "En savoir plus",
+    "showLess": "Afficher moins",
+    "rewind": "Essayer un autre choix",
+    "whatIf": "Et si j'avais choisi autrement ?",
+    "youChose": "Ton choix : {choice}",
+    "tone": {
+      "good": "Choix sûr",
+      "warn": "Choix risqué",
+      "bad": "Erreur coûteuse"
+    },
+    "continue": "Continuer",
+    "you": "Toi",
+    "friend": "Ami",
+    "unknown": "Inconnu"
+  },
+  "quiz": {
+    "question": "Question {current} sur {total}",
+    "howSure": "Tu es sûr à quel point ?",
+    "confidence": {
+      "unsure": "Pas sûr",
+      "fairly": "Plutôt sûr",
+      "certain": "Certain"
+    },
+    "check": "Vérifier la réponse",
+    "pickAnswer": "Choisis d'abord une réponse.",
+    "pickConfidence": "Puis dis-nous à quel point tu es sûr.",
+    "correct": "Juste.",
+    "notQuite": "Pas tout à fait.",
+    "commonBelief": "Idée reçue",
+    "next": "Question suivante",
+    "resultsTitle": "Tes résultats",
+    "score": "{score} sur {total} justes",
+    "sureButWrong": "{count, plural, =0 {Aucune réponse n'était sûre mais fausse. Bien jugé.} one {1 réponse était sûre mais fausse. C'est celle à revoir.} other {# réponses étaient sûres mais fausses. Ce sont celles à revoir.}}"
+  },
+  "remember": {
+    "title": "Retenir",
+    "newTerms": "Nouveaux mots dans cette leçon"
+  },
+  "term": {
+    "english": "Terme anglais",
+    "close": "Fermer"
+  },
+  "glossary": {
+    "title": "Glossaire",
+    "intro": "Chaque mot, avec le terme anglais que tu croiseras sur les vraies plateformes.",
+    "search": "Chercher dans n'importe quelle langue",
+    "empty": "Aucun mot ne correspond à ta recherche."
+  },
+  "settings": {
+    "title": "Réglages",
+    "language": "Langue",
+    "explainLevel": "Explications",
+    "simple": "Simples",
+    "simpleHint": "Courtes et faciles. Idéal pour les 12-13 ans.",
+    "detailed": "Détaillées",
+    "detailedHint": "Plus de profondeur. Ouvre « En savoir plus » automatiquement.",
+    "progress": "Ta progression",
+    "progressNote": "Ta progression est enregistrée uniquement dans ce navigateur, sur cet appareil.",
+    "reset": "Réinitialiser ma progression",
+    "resetConfirm": "Oui, effacer ma progression",
+    "resetCancel": "Annuler",
+    "resetDone": "Ta progression a été effacée."
+  },
+  "about": {
+    "title": "À propos de Blockbright",
+    "what": "Blockbright est une appli d'apprentissage gratuite qui montre aux jeunes comment fonctionne la crypto et comment rester en sécurité. Elle n'utilise que des simulations : pas d'argent réel, pas de vrais portefeuilles, pas de vrais jetons.",
+    "notAdvice": "Blockbright, c'est de l'éducation, pas du conseil financier. Elle ne te dit jamais d'acheter, de vendre ou de garder quoi que ce soit. Les vraies plateformes crypto exigent d'avoir au moins 18 ans.",
+    "privacyTitle": "Vie privée",
+    "privacy": "Blockbright n'a pas de comptes et ne collecte aucune donnée personnelle. Ta progression et tes réglages sont enregistrés uniquement dans ton propre navigateur, et rien n'est envoyé nulle part. Effacer les données du navigateur ou appuyer sur « Réinitialiser ma progression » les supprime.",
+    "publisherTitle": "Éditeur",
+    "publisher": "Publié par un particulier en Finlande. Les coordonnées seront ajoutées avant le lancement.",
+    "noAds": "Pas de pub, pas de pistage, pas de jetons. Gratuit pour toujours."
+  },
+  "landing": {
+    "badge": "Leçons gratuites de sécurité crypto dès 12 ans",
+    "heroLead": "La crypto,",
+    "heroAccent": "bloc par bloc.",
+    "heroText": "Apprends avec des pièces d'entraînement comment fonctionne la crypto et comment rester en sécurité. Fais un choix, vois ce qui se passe et découvre exactement pourquoi.",
+    "ctaStart": "Commencer la première leçon",
+    "ctaHow": "Comment ça marche",
+    "heroNote": "Sans inscription · Sans pub · Rien ne quitte ton appareil",
+    "heroArtLabel": "Des blocs colorés reliés en chaîne, sur laquelle circulent des pièces d'entraînement",
+    "practiceBadge": "Pièces d'entraînement",
+    "promises": {
+      "coin": {
+        "title": "Uniquement des pièces d'entraînement",
+        "text": "Chaque portefeuille, chaque pièce et chaque prix est une simulation. Rien n'est de l'argent réel."
+      },
+      "account": {
+        "title": "Pas de compte",
+        "text": "Pas d'inscription, pas d'e-mail, pas de nom. La progression reste dans ton propre navigateur."
+      },
+      "ads": {
+        "title": "Pas de pub, pas de jetons",
+        "text": "Gratuit pour toujours. Pas de pistage, pas de jeton à acheter, pas de conseil financier."
+      },
+      "language": {
+        "title": "Ta langue",
+        "text": "Disponible dans de nombreuses langues. Dans toutes les langues sauf l'anglais, les mots importants sont aussi affichés en anglais."
+      }
+    },
+    "explainTitle": "Chaque choix a sa propre explication.",
+    "explainText": "Choisis la mauvaise option et tu vois ce qui s'est passé, pourquoi, comment ça marche et quoi faire dans la vraie vie. Ensuite, tu reviens en arrière et tu essaies un autre chemin.",
+    "stepsDesc": {
+      "hook": "Un vrai moment, en deux phrases",
+      "learn": "Des cartes courtes, une idée chacune",
+      "try": "Une simulation avec des pièces d'entraînement",
+      "check": "Un quiz qui te demande à quel point tu es sûr",
+      "remember": "Trois choses à retenir et de nouveaux mots"
+    },
+    "modulesTitle": "Sept blocs. Un parcours.",
+    "modulesText": "Environ 20 minutes chacun, de ce qu'est l'argent jusqu'à repérer une arnaque.",
+    "parentsTitle": "Pensé pour être confié à un enfant de 12 ans.",
+    "parentsText": "Pas de comptes et pas de données personnelles, donc rien à signer et rien qui puisse fuiter. De l'éducation, jamais du conseil financier, et aucun lien vers des plateformes d'échange.",
+    "parents1": "Pas de comptes et pas de données personnelles",
+    "parents2": "Pas de pub, pas de pistage, pas de jetons",
+    "parents3": "Fonctionne sur tous les téléphones, même hors ligne",
+    "finalTitle": "Commence ton premier bloc maintenant.",
+    "tryWallet": "Essayer le portefeuille d'entraînement"
+  },
+  "modulesDesc": {
+    "m1": "Troc, confiance, rareté et inflation",
+    "m2": "Blocs, hachages et une histoire que personne ne peut modifier en douce",
+    "m3": "Adresses, clés privées, phrases de récupération, auto-conservation",
+    "m4": "Adresses, frais et pourquoi une pièce envoyée ne revient jamais",
+    "m5": "Faux airdrops, hameçonnage, concours et rug pulls",
+    "m6": "Volatilité, FOMO et pourquoi personne ne peut promettre de gains",
+    "m7": "Pourquoi la crypto c'est 18+, ce qu'est le KYC, et les impôts"
+  },
+  "results": {
+    "complete": "Module {number} terminé",
+    "correct": "bonnes réponses",
+    "rememberTitle": "Trois choses à retenir"
+  },
+  "walkthrough": {
+    "tag": "Étape par étape",
+    "step": "Étape {current} sur {total}",
+    "next": "Étape suivante",
+    "prev": "Étape précédente"
+  },
+  "story": {
+    "tag": "C'est vraiment arrivé",
+    "reveal": "Voir la réponse",
+    "sources": "Sources"
+  },
+  "advice": {
+    "tag": "Repère le mauvais conseil",
+    "hint": "Touche chaque ligne qui te semble être un conseil mauvais ou dangereux, puis vérifie.",
+    "check": "Vérifier mes choix",
+    "isBad": "Mauvais conseil.",
+    "isOk": "Bon conseil.",
+    "score": "Tu as bien jugé {right} lignes sur {total}."
+  },
+  "beforeAfter": {
+    "title": "Petit échauffement",
+    "intro": "Réponds avec ce que tu sais maintenant. Pas encore de score : à la fin, tu verras tout ce que tu as appris.",
+    "start": "Commencer la leçon",
+    "before": "Avant",
+    "after": "Après"
+  },
+  "talk": {
+    "title": "En parler à la maison",
+    "intro": "Demande à quelqu'un chez toi. Il n'y a pas de mauvaise réponse."
+  },
+  "review": {
+    "title": "Petite révision",
+    "intro": "Quelques questions des leçons précédentes. Les revoir plus tard t'aide à t'en souvenir.",
+    "done": "C'est fait ! Elles reviendront plus tard pour bien rester.",
+    "nothing": "Rien à réviser pour l'instant. Reviens dans quelques jours.",
+    "cardTitle": "Petite révision",
+    "cardText": "{count, plural, one {# question est de nouveau prête} other {# questions sont de nouveau prêtes}}"
+  },
+  "final": {
+    "title": "Test final",
+    "intro": "{count, plural, one {# question} other {# questions}} de toutes les leçons. Obtiens 80 % pour gagner ta carte des règles d'or.",
+    "notAllDone": "Tu as terminé {done} leçons sur {total}. Tu peux quand même essayer.",
+    "start": "Commencer le test",
+    "passed": "Bravo ! Tu connais les règles d'or. Garde la carte là où tu la verras.",
+    "retry": "Presque. Il te faut {need} bonnes réponses. Revois les leçons et réessaie.",
+    "again": "Refaire le test",
+    "ready": "Toutes les leçons sont faites. Prêt quand tu veux.",
+    "anyTime": "Essaie quand tu veux"
+  },
+  "rules": {
+    "title": "Règles d'or",
+    "subtitle": "Sept règles qui protègent tes pièces",
+    "cardText": "Sept règles à imprimer ou à garder",
+    "footer": "Blockbright · Entraînement uniquement, pas de conseil financier",
+    "print": "Imprimer ou enregistrer en PDF",
+    "printHint": "Dans la fenêtre d'impression, choisis « Enregistrer au format PDF » pour télécharger la carte.",
+    "r1": {
+      "title": "Ta phrase de récupération n'appartient qu'à toi.",
+      "text": "Ne la tape jamais sur un site, dans un chat ou un formulaire, et ne la montre à personne, pas même au « support »."
+    },
+    "r2": {
+      "title": "L'argent gratuit est un piège.",
+      "text": "Personne ne double tes pièces. Les concours où il faut d'abord envoyer ou se connecter sont des arnaques."
+    },
+    "r3": {
+      "title": "Ralentis quand on te met la pression.",
+      "text": "La pression, le secret et les comptes à rebours sont des signaux d'alerte. Une vraie occasion ne disparaît pas en dix minutes."
+    },
+    "r4": {
+      "title": "Vérifie l'adresse, puis vérifie encore.",
+      "text": "Compare les premiers et les derniers caractères et envoie d'abord un petit test. Une transaction envoyée est définitive."
+    },
+    "r5": {
+      "title": "N'utilise que ce que tu peux te permettre de perdre.",
+      "text": "Les prix peuvent chuter vite. N'emprunte jamais d'argent pour acheter de la crypto."
+    },
+    "r6": {
+      "title": "Va toi-même à la source.",
+      "text": "Tape toi-même l'adresse du site ou ouvre l'appli officielle. Ne te fie pas aux liens dans les messages."
+    },
+    "r7": {
+      "title": "Parle à quelqu'un de confiance.",
+      "text": "Avant ton premier vrai pas, ou quand quelque chose te semble bizarre, demande à un parent ou à un autre adulte de confiance."
+    }
+  },
+  "wallet": {
+    "title": "Portefeuille d'entraînement",
+    "intro": "Ton propre faux portefeuille. Les pièces d'entraînement n'ont aucune valeur et ne quittent jamais cet appareil.",
+    "balanceShort": "{count, plural, one {Solde : # pièce} other {Solde : # pièces}}",
+    "balanceLabel": "Solde en pièces d'entraînement",
+    "lost": "{count, plural, one {# pièce d'entraînement perdue} other {# pièces d'entraînement perdues}}",
+    "safe": "Aucune pièce perdue",
+    "address": "Ton adresse",
+    "copy": "Copier l'adresse",
+    "copied": "Copiée",
+    "tab": {
+      "send": "Envoyer",
+      "receive": "Recevoir",
+      "seed": "Phrase",
+      "history": "Historique"
+    },
+    "pickFriend": "Choisis un ami, ou colle une adresse qu'on t'a donnée.",
+    "addressField": "Adresse",
+    "amount": "Montant",
+    "fee": "Frais de réseau",
+    "total": "Total",
+    "feeNote": "{count, plural, one {Chaque envoi coûte # pièce de frais de réseau.} other {Chaque envoi coûte # pièces de frais de réseau.}}",
+    "review": "Vérifier",
+    "reviewTitle": "Vérifie avant d'envoyer",
+    "to": "À",
+    "unknownAddress": "Pas un de tes amis",
+    "edit": "Modifier",
+    "confirm": "Envoyer maintenant",
+    "irreversible": "Les pièces envoyées ne peuvent pas être récupérées. Compare les premiers et les derniers caractères avec l'adresse qu'on t'a donnée.",
+    "typoTip": "Astuce : change un caractère de l'adresse de Mia et essaie d'envoyer. Regarde ce qui se passe.",
+    "err": {
+      "address": "Ça ne ressemble pas à une adresse d'entraînement. Elles commencent par bb1 et font 30 caractères.",
+      "typo": "Cette adresse contient une faute de frappe : son caractère de contrôle ne correspond pas. Beaucoup de vrais portefeuilles repèrent ce genre d'erreur, mais pas tous, alors vérifie toujours toi-même aussi.",
+      "self": "C'est ta propre adresse.",
+      "amount": "Indique un nombre entier de pièces, au moins 1.",
+      "funds": "Pas assez de pièces. N'oublie pas les frais de réseau."
+    },
+    "receiveText": "Pour être payé, donne ton adresse à l'autre personne. Tout le monde peut y envoyer des pièces, mais seules tes clés peuvent les en sortir.",
+    "ask": "Demander 10 pièces à {name}",
+    "seedWarn": "C'est une phrase de récupération d'entraînement. Dans la vraie vie : ne la montre jamais à personne, ne la tape jamais sur un site et garde-la sur papier, hors ligne.",
+    "show": "Afficher ma phrase d'entraînement",
+    "hide": "La masquer",
+    "pending": "En attente de confirmation par le réseau…",
+    "kind": {
+      "start": "Pièces de départ",
+      "reset": "Nouveau départ",
+      "lesson": "Perdu dans une leçon : {title}",
+      "receive": "De {name}",
+      "send": "Envoyé à {name}"
+    },
+    "reset": "Recommencer avec 100 pièces",
+    "resetConfirm": "Recommencer ? Ton solde revient à 100 pièces d'entraînement.",
+    "resetYes": "Oui, recommencer",
+    "cancel": "Annuler"
+  },
+  "read": {
+    "start": "Lire à voix haute",
+    "stop": "Arrêter la lecture"
+  }
+}

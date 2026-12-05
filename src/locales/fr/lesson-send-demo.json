@@ -1,0 +1,61 @@
+{
+  "title": "Entraînement : envoyer des pièces",
+  "hook": "Ton ami te demande d'envoyer 50 pièces d'entraînement sur son portefeuille. Il colle son [[address|adresse]] dans un chat.",
+  "card1": "Une [[address|adresse]], c'est comme un numéro de compte pour un [[wallet|portefeuille]]. Tout le monde peut y envoyer des pièces, mais seule la personne qui a la [[private-key|clé privée]] peut les en sortir.",
+  "card2": "Les adresses sont longues et difficiles à lire. Les escrocs en profitent : ils changent un caractère, ou remplacent l'adresse que tu as copiée par la leur.",
+  "card3": "Envoyer des pièces crée une [[transaction|transaction]]. Tu paies aussi de petits [[fee|frais]] au réseau pour la traiter.",
+  "card4": "Une fois qu'une transaction est confirmée, elle est [[irreversible|irréversible]]. Aucune banque ne peut l'annuler ou te rendre les pièces.",
+  "sim": {
+    "paste": {
+      "prompt": "L'adresse de ton ami est arrivée dans le chat. Que fais-tu avant d'appuyer sur Envoyer ?",
+      "type": {
+        "label": "Taper l'adresse à la main",
+        "before": "Tu recopies l'adresse toi-même, caractère par caractère.",
+        "what": "Tu as tapé un caractère de travers. Tes 50 pièces d'entraînement sont parties vers une autre adresse et sont perdues pour de bon.",
+        "why": "Presque n'importe quelle suite de caractères de la bonne longueur peut être une adresse valide, donc le réseau l'a acceptée et a livré les pièces.",
+        "how": "Aucune banque au milieu ne vérifie les noms ou n'arrête les erreurs. Le réseau vérifie seulement que l'adresse a un format valide.",
+        "realLife": "Ne tape jamais une adresse à la main. Copie-colle-la, puis compare les 4 premiers et les 4 derniers caractères avec l'original.",
+        "more": "La mauvaise adresse appartient peut-être à quelqu'un, ou à personne. Dans les deux cas, sans la [[private-key|clé privée]] de cette adresse, personne ne peut te renvoyer les pièces."
+      },
+      "send": {
+        "label": "Copier-coller et envoyer tout de suite",
+        "before": "Tu colles l'adresse et tu envoies sans vérifier.",
+        "what": "Les pièces sont arrivées cette fois. Mais tu as sauté la vérification qui te protège des logiciels malveillants qui échangent les adresses.",
+        "why": "Certains logiciels malveillants surveillent ce que tu copies et remplacent une adresse de portefeuille par celle de l'attaquant.",
+        "how": "Une adresse échangée ressemble à l'originale au premier coup d'œil, seule la comparaison des caractères la trahit.",
+        "realLife": "Après avoir collé, compare toujours les 4 premiers et les 4 derniers caractères avec l'adresse envoyée par ton ami."
+      },
+      "check": {
+        "label": "Copier-coller, puis vérifier les 4 premiers et derniers caractères",
+        "before": "Tu colles l'adresse et compares son début et sa fin avec l'original.",
+        "what": "Les caractères correspondent. Tes 50 pièces d'entraînement arrivent sans problème sur le portefeuille de ton ami.",
+        "why": "Le copier-coller évite les fautes de frappe, et la vérification repère une adresse échangée.",
+        "how": "Une mauvaise adresse n'a presque jamais par hasard les mêmes 4 premiers et 4 derniers caractères que la bonne.",
+        "realLife": "Pour un gros montant, envoie d'abord un petit montant test et demande à ton ami de confirmer qu'il est arrivé."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Tu as envoyé des pièces à la mauvaise adresse. Que peux-tu faire ?",
+    "a": "Demander à une plateforme ou une banque d'annuler",
+    "b": "Rien, sauf si le propriétaire de cette adresse les renvoie",
+    "c": "Attendre 24 heures et les pièces reviennent toutes seules",
+    "explanation": "Une transaction confirmée est irréversible. Seul le propriétaire de l'adresse de réception pourrait renvoyer les pièces, et seulement s'il le veut."
+  },
+  "q2": {
+    "prompt": "Quelle est la façon la plus sûre de saisir une adresse ?",
+    "a": "La taper très soigneusement",
+    "b": "La copier-coller et vérifier les 4 premiers et derniers caractères",
+    "c": "Utiliser l'adresse qu'un inconnu serviable t'envoie en message privé",
+    "explanation": "Le copier-coller évite les fautes de frappe, et vérifier le début et la fin repère une adresse qui a été échangée."
+  },
+  "misc": {
+    "refund": "Beaucoup de gens croient qu'on peut annuler un paiement. Sur une blockchain, personne ne le peut : une transaction confirmée est définitive.",
+    "autoReturn": "Les transactions n'expirent pas et ne reviennent pas. Si l'adresse est valide, les pièces y restent.",
+    "carefulTyping": "Même en tapant avec soin, on se trompe parfois, et un seul mauvais caractère suffit pour tout perdre.",
+    "trustDm": "L'adresse d'un inconnu, c'est là que tes pièces iraient. Les inconnus serviables en message privé, c'est une arnaque classique."
+  },
+  "t1": "Ne tape jamais une adresse à la main.",
+  "t2": "Après avoir collé, compare les 4 premiers et les 4 derniers caractères.",
+  "t3": "Une transaction confirmée ne peut pas être annulée."
+}

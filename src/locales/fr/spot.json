@@ -1,0 +1,86 @@
+{
+  "title": "Détecteur d'arnaques",
+  "intro": "Des messages qui ont l'air vrais, un par un. Arnaque ou pas de danger ?",
+  "start": "Commencer",
+  "scam": "Arnaque",
+  "safe": "Ça a l'air sûr",
+  "right": "Bien vu !",
+  "wrong": "Pas cette fois.",
+  "itWasScam": "C'était une arnaque.",
+  "itWasSafe": "C'était sans danger.",
+  "next": "Message suivant",
+  "count": "Message {current} sur {total}",
+  "done": "Tu as bien repéré {score} messages sur {total}.",
+  "again": "Rejouer",
+  "best": "Meilleur score : {score} sur {total}",
+  "cardText": "Arnaque ou pas ? Teste ton œil",
+  "channel": {
+    "sms": "SMS",
+    "email": "E-mail",
+    "game": "Chat de jeu",
+    "dm": "Message privé",
+    "social": "Post de groupe"
+  },
+  "m": {
+    "parcel": {
+      "from": "Service de livraison",
+      "text": "Ton colis t'attend. Paie 1,99 € de frais de douane ici sous 24 h : parcel-delivery-help.info",
+      "why": "Des frais surprise, un délai et un lien bizarre. Les vrais transporteurs parlent des frais dans leur propre appli ou sur leur site."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "Récupère 5000 pièces gratuites, aujourd'hui seulement ! Connecte-toi avec ton compte de jeu sur free-skins-gift.net",
+      "why": "Des cadeaux gratuits plus une connexion sur un autre site : c'est comme ça qu'on vole des comptes. Connecte-toi seulement dans le jeu ou sur son site officiel."
+    },
+    "library": {
+      "from": "Emma (de ta classe)",
+      "text": "On se retrouve toujours à 16 h à la bibliothèque ?",
+      "why": "Un message normal de quelqu'un que tu connais, sans lien, sans argent et sans urgence."
+    },
+    "update": {
+      "from": "Ton appli de portefeuille",
+      "text": "Nous avons publié une mise à jour. Mets l'appli à jour depuis le store officiel de ton téléphone.",
+      "why": "Pas de lien, rien à taper, et il t'envoie toi-même au store officiel. Vas-y quand même par toi-même, pas via un lien."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "J'ai transformé 100 € en 5000 € en une semaine. Envoie-moi 50 € et je te montre comment.",
+      "why": "Un inconnu qui promet des gains énormes et veut que tu paies d'abord. Un classique."
+    },
+    "mum": {
+      "from": "Maman (nouveau numéro)",
+      "text": "Coucou, mon téléphone est cassé, c'est mon nouveau numéro. Tu peux m'envoyer 50 € vite ? N'appelle pas, je ne peux pas parler.",
+      "why": "Un « nouveau numéro », de l'argent en urgence et « n'appelle pas ». Appelle le vrai numéro que tu as déjà avant de faire quoi que ce soit."
+    },
+    "sportsDay": {
+      "from": "Groupe de la classe",
+      "text": "Rappel : la journée sportive, c'est vendredi. Prenez une gourde et de bonnes chaussures !",
+      "why": "Juste une information. Pas de lien, pas d'argent, rien à quoi se connecter."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Connexion inhabituelle détectée. Vérifie ton portefeuille en saisissant ta phrase de récupération de 12 mots sous 24 heures, sinon il sera bloqué.",
+      "why": "Aucun vrai service ne demande jamais ta phrase de récupération. Le délai est là pour te faire peur."
+    },
+    "gg": {
+      "from": "Coéquipier",
+      "text": "gg ! on refait une partie ?",
+      "why": "Juste un message de jeu sympa. On ne te demande rien."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "Bravo, tu as gagné un nouveau téléphone ! Paie seulement 5 € de frais de port pour le recevoir.",
+      "why": "Tu ne peux pas gagner un concours auquel tu n'as pas participé. « Paie un petit montant pour recevoir ton lot », c'est une arnaque."
+    },
+    "card": {
+      "from": "Ta banque",
+      "text": "Un paiement par carte de 12,50 € dans un café a été accepté. Si ce n'était pas toi, appelle le numéro au dos de ta carte.",
+      "why": "Pas de lien et pas de demande de codes. Il te dit d'utiliser le numéro que tu as déjà sur ta carte."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "De l'argent facile ! Reçois des paiements sur ton compte bancaire, renvoie-les et garde 10 %.",
+      "why": "C'est comme ça que des criminels font passer de l'argent volé par les comptes des jeunes. C'est illégal et ton compte peut être fermé."
+    }
+  }
+}

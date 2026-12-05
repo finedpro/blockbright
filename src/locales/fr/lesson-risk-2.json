@@ -1,0 +1,94 @@
+{
+  "title": "Applis de trading, effet de levier et jeux d'argent",
+  "hook": "Une appli affiche : « Trade avec un levier x100 ! Transforme 10 € en 1000 € ! » Couleurs vives, confettis et compte à rebours.",
+  "card1": "L'[[leverage|effet de levier]], c'est trader avec de l'argent emprunté. Avec x100, un mouvement de prix de 1 % contre toi efface tout ce que tu as mis.",
+  "analogy1": "L'effet de levier, c'est comme marcher sur un fil 100 fois plus haut. Une petite oscillation sans importance près du sol devient une chute du toit.",
+  "card2": "Certaines applis sont conçues comme des jeux, avec des confettis, des séries et des notifications. C'est fait pour que tu continues à trader, parce que ça rapporte de l'argent à l'appli.",
+  "card3": "Les casinos crypto et les sites de paris n'ont souvent ni licence ni contrôle d'âge. Jouer de l'argent avec de la crypto, c'est toujours jouer de l'argent, et à la longue, c'est la maison qui gagne.",
+  "adviceIntro": "Des commentaires sous une vidéo de trading. Lesquels ne suivrais-tu pas ?",
+  "advice": {
+    "l1": {
+      "text": "Prends le levier maximum. C'est comme ça que les pros deviennent riches.",
+      "why": "Avec un fort levier, un minuscule mouvement contre toi efface tout."
+    },
+    "l2": {
+      "text": "Ne trade jamais avec de l'argent dont tu as besoin.",
+      "why": "En tradant, on peut tout perdre."
+    },
+    "l3": {
+      "text": "Tu as perdu de l'argent ? Récupère-le avec une plus grosse mise.",
+      "why": "Courir après ses pertes, c'est comme ça que les petites pertes deviennent grosses."
+    },
+    "l4": {
+      "text": "Désactive les notifications des applis de trading.",
+      "why": "Les notifications sont faites pour te ramener dans l'appli."
+    },
+    "l5": {
+      "text": "Les casinos crypto, c'est génial, ils ne vérifient pas ton âge.",
+      "why": "Pas de contrôle d'âge veut généralement dire pas de licence et pas de protection."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "Une appli de trading t'offre un « bonus gratuit » de 50 pièces si tu ouvres tout de suite une position avec un levier x100.",
+      "go": {
+        "label": "Ouvrir une position x100 avec 20 pièces",
+        "before": "Tu utilises 20 pièces d'entraînement avec un levier x100.",
+        "what": "Le prix a bougé de 1 % dans le mauvais sens en une minute. Tes 20 pièces ont été effacées, et le bonus avait des conditions impossibles à remplir.",
+        "why": "Avec x100, un mouvement de 1 % contre toi, c'est une perte de 100 %.",
+        "how": "L'appli ferme automatiquement ta position quand ton argent est épuisé. On appelle ça une liquidation.",
+        "realLife": "Le levier et les bonus sont faits pour te faire trader plus. Beaucoup de pays les limitent pour les débutants."
+      },
+      "small": {
+        "label": "Essayer un levier x2 avec 5 pièces",
+        "before": "Tu utilises 5 pièces d'entraînement avec un levier x2.",
+        "what": "Le prix a baissé puis est remonté. Tu as fini là où tu avais commencé, mais c'était stressant à regarder.",
+        "why": "Un levier plus faible est moins dangereux, mais c'est toujours de l'argent emprunté et les variations sont deux fois plus grandes.",
+        "how": "Avec x2, un mouvement de 50 % contre toi efface la position.",
+        "realLife": "En tant que débutant, tu n'as pas du tout besoin de levier."
+      },
+      "skip": {
+        "label": "Laisser tomber et fermer l'appli",
+        "before": "Tu ignores l'offre.",
+        "what": "Tu as gardé toutes tes pièces et tu ne t'es pas laissé entraîner par le bonus.",
+        "why": "Les « bonus gratuits » sous conditions existent pour te faire prendre des risques.",
+        "how": "L'appli gagne de l'argent sur les frais de chaque opération, que tu gagnes ou que tu perdes.",
+        "realLife": "Si une appli te pousse à agir tout de suite, prends du recul."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Que veut dire un levier x100 ?",
+    "a": "Un mouvement de 1 % contre toi peut effacer tout ce que tu as mis",
+    "b": "Tu gagnes toujours 100 fois plus",
+    "c": "L'appli te protège des pertes",
+    "explanation": "Le levier multiplie les pertes autant que les gains. Avec x100, un minuscule mouvement contre toi met fin à la position."
+  },
+  "q2": {
+    "prompt": "Pourquoi certaines applis de trading utilisent-elles des confettis, des séries et des notifications ?",
+    "a": "Pour rendre l'apprentissage amusant",
+    "b": "Pour que tu trades plus",
+    "c": "Pour récompenser les bonnes opérations",
+    "explanation": "Plus de trading, c'est plus de frais pour l'appli. Le design façon jeu est là pour te faire revenir."
+  },
+  "q3": {
+    "prompt": "Tu as perdu des pièces sur un pari. Quel est le bon réflexe ?",
+    "a": "Miser plus pour les récupérer",
+    "b": "Arrêter, accepter la perte et en parler à quelqu'un",
+    "c": "Continuer, la chance va tourner",
+    "explanation": "Courir après ses pertes les rend généralement plus grosses. Arrêter et en parler à quelqu'un, c'est le choix fort."
+  },
+  "misc": {
+    "leverageWin": "« Le levier, c'est gagner plus. » Tu perds aussi bien plus vite.",
+    "leverageSafe": "« L'appli me protège. » L'appli ferme simplement ta position quand ton argent est épuisé.",
+    "appCares": "« Ils veulent que je m'amuse. » Ils veulent que tu trades plus, parce que ça leur rapporte de l'argent.",
+    "appReward": "« Des confettis, ça veut dire que j'ai bien tradé. » Les applis célèbrent les opérations, pas les bonnes décisions.",
+    "chaseLoss": "« Je vais tout récupérer avec une plus grosse mise. » Courir après ses pertes les rend généralement plus grosses.",
+    "waitLuck": "« La chance va tourner. » Chaque pari est indépendant. Les probabilités ne te doivent pas une victoire."
+  },
+  "t1": "L'[[leverage|effet de levier]] multiplie les pertes aussi vite que les gains.",
+  "t2": "Les applis qui ressemblent à des jeux sont faites pour que tu continues à trader.",
+  "t3": "Jouer de l'argent avec de la crypto, c'est toujours jouer de l'argent. Ne cours jamais après tes pertes.",
+  "talk1": "Quelles applis sur nos téléphones font le plus d'efforts pour nous faire revenir ? Comment s'y prennent-elles ?",
+  "talk2": "À qui pourrais-tu parler si les jeux d'argent ou le trading commençaient un jour à t'échapper ?"
+}

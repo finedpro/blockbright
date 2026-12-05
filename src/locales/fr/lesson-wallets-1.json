@@ -1,0 +1,94 @@
+{
+  "title": "Des clés, pas des pièces",
+  "hook": "Tu télécharges une appli de portefeuille. Elle t'affiche 12 mots au hasard et dit : « Note-les. Quiconque a ces mots peut prendre tes pièces. » Attends, quoi ?",
+  "card1": "Un [[wallet|portefeuille]] ne contient pas vraiment de pièces. Les pièces sont enregistrées sur la [[blockchain|blockchain]]. Le portefeuille garde les clés qui te permettent de les déplacer.",
+  "analogy1": "Ta clé privée, c'est comme la clé d'une boîte aux lettres en verre dans une rue animée. Tout le monde voit la boîte et peut y glisser des pièces, mais seule la clé l'ouvre.",
+  "card2": "Ta [[seed-phrase|phrase de récupération]] est une sauvegarde de toutes tes clés. Si tu perds ton téléphone, les 12 ou 24 mots te rendent ton portefeuille. Si quelqu'un d'autre les obtient, il obtient tes pièces.",
+  "card3": "Avec certaines applis, une entreprise garde les clés pour toi, un peu comme une banque. C'est plus simple, mais tu dois faire confiance à l'entreprise. Avec ton propre portefeuille, c'est toi qui as les clés, et personne ne peut t'aider si tu les perds.",
+  "adviceIntro": "Quelqu'un sur un forum partage des astuces pour garder une phrase de récupération en sécurité. Lesquelles sont mauvaises ?",
+  "advice": {
+    "l1": {
+      "text": "Prends-la en photo pour ne pas la perdre.",
+      "why": "Les photos sont sauvegardées dans le cloud et peuvent être piratées ou trouvées. Utilise du papier, gardé hors ligne."
+    },
+    "l2": {
+      "text": "Écris-la sur papier et range-la dans un endroit sûr chez toi.",
+      "why": "Le papier ne peut pas être piraté. Certains gardent une deuxième copie dans un autre endroit sûr."
+    },
+    "l3": {
+      "text": "Envoie-la-toi par e-mail pour l'avoir toujours.",
+      "why": "Les comptes e-mail se font pirater. Tout ce qui est en ligne peut fuiter."
+    },
+    "l4": {
+      "text": "Ne la tape jamais sur un site, même s'il a l'air officiel.",
+      "why": "Tu ne la tapes que dans ton appli de portefeuille elle-même, quand tu restaures le portefeuille."
+    },
+    "l5": {
+      "text": "Partage-la avec un ami pour que chacun en garde la moitié.",
+      "why": "Une demi-phrase est beaucoup plus facile à deviner, et maintenant tu dépends de quelqu'un d'autre."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Ta nouvelle appli de portefeuille affiche ta phrase de récupération de 12 mots et te demande de la sauvegarder.",
+      "screenshot": {
+        "label": "Faire une capture d'écran",
+        "before": "Tu enregistres les mots sous forme d'image sur ton téléphone.",
+        "what": "Des mois plus tard, un jeu que tu avais installé contenait du code malveillant qui lisait tes photos. Tes pièces d'entraînement ont été prises.",
+        "why": "Les captures d'écran finissent dans la galerie et dans les sauvegardes cloud, accessibles à d'autres applis et à des pirates.",
+        "how": "Certaines applis malveillantes cherchent des phrases de récupération dans les photos. Une seule image suffit.",
+        "realLife": "Ne garde jamais ta phrase de récupération en photo, en capture d'écran, en note ou en message."
+      },
+      "later": {
+        "label": "Passer et le faire plus tard",
+        "before": "Tu sautes la sauvegarde pour l'instant.",
+        "what": "Ton téléphone s'est cassé une semaine plus tard. Sans les mots, le portefeuille ne peut pas être restauré, et les pièces d'entraînement sont perdues.",
+        "why": "La phrase de récupération est la seule sauvegarde. Aucune entreprise ne peut la réinitialiser pour toi.",
+        "how": "Ton propre portefeuille n'a pas de bouton « mot de passe oublié ». Les clés n'existent que sur ton appareil et dans la phrase de récupération.",
+        "realLife": "Note la phrase de récupération tout de suite, avant d'y mettre des pièces."
+      },
+      "paper": {
+        "label": "L'écrire sur papier et la garder en sécurité chez toi",
+        "before": "Tu recopies les 12 mots sur papier, dans l'ordre.",
+        "what": "Ton téléphone s'est cassé une semaine plus tard. Tu as tapé les 12 mots dans un nouveau téléphone, et ton portefeuille est revenu.",
+        "why": "Le papier reste hors ligne, donc il ne peut pas être piraté, et il te permet de restaurer ton portefeuille.",
+        "how": "Les mêmes mots recréent toujours les mêmes clés, dans n'importe quel portefeuille compatible.",
+        "realLife": "Garde le papier dans un endroit sûr et privé, et vérifie que tu as bien recopié chaque mot."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Où sont vraiment tes pièces ?",
+    "a": "Dans ton téléphone",
+    "b": "Sur la blockchain. Le portefeuille garde les clés pour les déplacer",
+    "c": "Chez l'entreprise du portefeuille",
+    "explanation": "Les pièces vivent sur la blockchain. Ton portefeuille garde les clés privées qui te permettent de les déplacer."
+  },
+  "q2": {
+    "prompt": "Tu perds ton téléphone avec ton propre portefeuille dessus. Qu'est-ce qui te rend tes pièces ?",
+    "a": "Le support de l'appli peut le réinitialiser",
+    "b": "Ta phrase de récupération, tapée dans un portefeuille sur un nouvel appareil",
+    "c": "Le mot de passe de ton téléphone",
+    "explanation": "La phrase de récupération est la sauvegarde de toutes tes clés. Garde-la en sécurité et hors ligne, et ne la tape que dans ton appli de portefeuille quand tu le restaures."
+  },
+  "q3": {
+    "prompt": "Quelle est la meilleure façon de garder une phrase de récupération ?",
+    "a": "En photo, tant que le téléphone est verrouillé",
+    "b": "Dans une appli de notes ou un fichier dans le cloud",
+    "c": "Écrite sur papier, rangée dans un endroit sûr et privé",
+    "explanation": "Le papier gardé hors ligne ne peut pas être piraté. Ne garde jamais la phrase en photo, en note ou en message."
+  },
+  "misc": {
+    "coinsInPhone": "« Les pièces sont dans mon téléphone. » Le téléphone ne garde que des clés. Les pièces sont enregistrées sur la blockchain.",
+    "coinsAtCompany": "« L'entreprise du portefeuille garde mes pièces. » Avec ton propre portefeuille, aucune entreprise ne les garde. L'enregistrement est sur la blockchain.",
+    "supportReset": "« Le support peut réinitialiser mon portefeuille. » Personne ne peut réinitialiser ton propre portefeuille. Seule la phrase de récupération le restaure.",
+    "passwordRestores": "« Le mot de passe de mon téléphone le récupère. » Ce mot de passe déverrouille seulement ce téléphone. C'est la phrase de récupération qui restaure le portefeuille.",
+    "photoSafe": "« Une photo est sûre si mon téléphone est verrouillé. » Les photos sont sauvegardées et partagées avec des applis. Le papier hors ligne est plus sûr.",
+    "cloudNote": "« Une appli de notes ou un fichier cloud, ça va. » Tout ce qui est en ligne peut fuiter ou être piraté."
+  },
+  "t1": "Un [[wallet|portefeuille]] garde des clés. Les pièces sont sur la [[blockchain|blockchain]].",
+  "t2": "Ta [[seed-phrase|phrase de récupération]] est la sauvegarde de tout. Écris-la sur papier et garde-la hors ligne.",
+  "t3": "Personne ne peut réinitialiser ton propre portefeuille à ta place. Si une entreprise garde les clés, tu dois lui faire confiance.",
+  "talk1": "Où, à la maison, y aurait-il un endroit sûr et privé pour garder quelque chose d'important sur papier ?",
+  "talk2": "Tu préférerais garder tes clés toi-même ou laisser une entreprise les garder ? Quels sont les avantages et les inconvénients ?"
+}

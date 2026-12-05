@@ -1,0 +1,94 @@
+{
+  "title": "Des verrous sur tes comptes",
+  "hook": "Un code de connexion à 6 chiffres de ton appli crypto s'affiche sur ton téléphone. Tu ne l'as pas demandé. Une minute plus tard, le compte d'un ami t'écrit : « Oups, j'ai envoyé mon code sur ton numéro par erreur. Tu peux me le renvoyer ? »",
+  "card1": "Les applis qui gardent des pièces pour toi sont protégées par ton mot de passe et une deuxième étape, l'[[two-factor|authentification à deux facteurs]] (2FA) : un code venant d'une appli ou d'un SMS.",
+  "analogy1": "La 2FA, c'est comme une porte avec deux serrures. Un voleur qui vole une clé ne peut toujours pas entrer, sauf si tu lui donnes toi-même la deuxième.",
+  "card2": "Un code à usage unique, c'est justement la deuxième clé. Quiconque le demande, même depuis le compte d'un ami, essaie d'entrer dans ton compte. Ne partage jamais de code.",
+  "card3": "Utilise un mot de passe long et différent pour chaque compte, et garde-les dans un gestionnaire de mots de passe. Si un site fuite, les autres restent protégés.",
+  "adviceIntro": "Une vidéo donne des « conseils de sécurité ». Lesquels sont mauvais ?",
+  "advice": {
+    "l1": {
+      "text": "Utilise le même mot de passe fort partout, comme ça tu t'en souviens.",
+      "why": "Si un site fuite, tous les comptes avec ce mot de passe sont ouverts."
+    },
+    "l2": {
+      "text": "Active la 2FA avec une appli d'authentification.",
+      "why": "Un code d'appli est plus difficile à voler qu'un SMS."
+    },
+    "l3": {
+      "text": "Envoie ton code de connexion au support s'il te le demande.",
+      "why": "Le support n'a jamais besoin de tes codes. Celui qui le demande essaie de se connecter à ta place."
+    },
+    "l4": {
+      "text": "Garde des mots de passe longs et différents dans un gestionnaire de mots de passe.",
+      "why": "Il s'en souvient pour toi, donc tu n'as jamais besoin d'en réutiliser un."
+    },
+    "l5": {
+      "text": "Mets ton mot de passe dans ta bio pour ne pas l'oublier.",
+      "why": "Tout ce qui est public peut être vu par n'importe qui."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "Le compte de ton ami écrit : « Je t'ai envoyé mon code de connexion par erreur, renvoie-le-moi s'il te plaît ! »",
+      "send": {
+        "label": "Envoyer le code",
+        "before": "Tu envoies les 6 chiffres à ce compte.",
+        "what": "Le faux « ami » a utilisé le code pour se connecter à ton compte sur l'appli et a envoyé toutes tes pièces d'entraînement ailleurs.",
+        "why": "Le code était le tien : quelqu'un se connectait à ton compte et en avait besoin.",
+        "how": "Les codes sont envoyés sur ton téléphone justement parce que toi seul dois les avoir.",
+        "realLife": "Ne partage jamais un code de connexion, peu importe qui le demande."
+      },
+      "call": {
+        "label": "Appeler ton ami pour vérifier",
+        "before": "Tu appelles ton ami avant de faire quoi que ce soit.",
+        "what": "Ton ami dit qu'il n'a rien envoyé : son compte a été piraté. Tu as gardé le code pour toi.",
+        "why": "Vérifier par un autre moyen, c'était malin. Mais tu n'as jamais besoin de partager un code, donc tu pouvais simplement l'ignorer.",
+        "how": "Les escrocs utilisent souvent des comptes piratés de gens que tu connais, parce que tu leur fais confiance.",
+        "realLife": "Préviens ton ami que son compte est piraté, et change aussi ton propre mot de passe."
+      },
+      "change": {
+        "label": "Ne pas le partager, et changer ton mot de passe",
+        "before": "Tu ignores la demande et tu changes ton mot de passe tout de suite.",
+        "what": "Quelqu'un avait ton mot de passe mais n'a pas pu passer la deuxième serrure. Maintenant ton mot de passe est nouveau et il est bloqué dehors.",
+        "why": "Un code inattendu veut dire que quelqu'un a tapé ton mot de passe et a essayé de se connecter.",
+        "how": "La 2FA l'a arrêté. Le nouveau mot de passe lui retire la clé qu'il avait déjà.",
+        "realLife": "Un code inattendu est un avertissement : change ton mot de passe tout de suite."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "C'est quoi la 2FA ?",
+    "a": "Une deuxième étape, comme un code, en plus de ton mot de passe",
+    "b": "Avoir deux mots de passe pour un seul compte",
+    "c": "Quelque chose que seules les banques utilisent",
+    "explanation": "La 2FA, c'est quelque chose que tu sais (ton mot de passe) plus quelque chose que tu as (ton téléphone ou une appli)."
+  },
+  "q2": {
+    "prompt": "Tu reçois un code de connexion que tu n'as pas demandé. Qu'est-ce que ça veut dire ?",
+    "a": "C'est juste un bug",
+    "b": "Quelqu'un essaie peut-être de se connecter avec ton mot de passe",
+    "c": "Un ami en a besoin",
+    "explanation": "En général, quelqu'un a tapé ton mot de passe. Ne partage pas le code, et change ton mot de passe."
+  },
+  "q3": {
+    "prompt": "Pourquoi utiliser un mot de passe différent pour chaque compte ?",
+    "a": "Si un site fuite, les autres restent protégés",
+    "b": "Ça n'a pas d'importance tant qu'il est fort",
+    "c": "Pour pouvoir les changer chaque semaine",
+    "explanation": "Un mot de passe qui a fuité est tout de suite essayé sur d'autres sites. Des mots de passe différents empêchent ça."
+  },
+  "misc": {
+    "twoPasswords": "« La 2FA, c'est deux mots de passe. » C'est ton mot de passe plus quelque chose que tu as, comme ton téléphone.",
+    "onlyBanks": "« Seules les banques utilisent la 2FA. » La plupart des applis la proposent. Active-la partout où tu peux.",
+    "codeGlitch": "« Les codes au hasard, ce sont des bugs. » En général, quelqu'un essaie de se connecter avec ton mot de passe.",
+    "codeShare": "« Un ami a besoin de mon code. » Personne n'a jamais besoin de ton code.",
+    "reuseOk": "« Un mot de passe fort suffit partout. » S'il fuite une fois, tous les comptes qui l'utilisent sont ouverts.",
+    "pwChange": "« L'important, c'est de changer souvent de mot de passe. » Des mots de passe longs et différents comptent plus que les changer souvent."
+  },
+  "t1": "Active la [[two-factor|2FA]], si possible avec une appli d'authentification.",
+  "t2": "Ne partage jamais un code de connexion, peu importe qui le demande.",
+  "t3": "Utilise des mots de passe longs et différents, gardés dans un gestionnaire de mots de passe.",
+  "talk1": "Quels comptes de notre famille ont la 2FA activée ?",
+  "talk2": "Que ferions-nous si l'un de nos comptes était piraté ?"
+}

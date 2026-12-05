@@ -1,0 +1,71 @@
+{
+  "title": "Pièges d'adresses",
+  "hook": "Tu veux renvoyer des pièces à ton ami. Dans l'historique de ton portefeuille, il y a une adresse qui commence et finit exactement comme la sienne. Tu la copies ?",
+  "card1": "Les escrocs envoient de minuscules montants depuis des [[address|adresses]] qui se ressemblent, pour qu'elles apparaissent dans ton historique. On appelle ça l'empoisonnement d'adresse. Si tu copies depuis ton historique, tu risques de copier la leur.",
+  "analogy1": "C'est comme un faux contact enregistré sous « Maman » avec presque le même numéro. Un chiffre de travers, et l'appel part chez un inconnu.",
+  "card2": "Prends toujours l'adresse à la source : le message de ton ami lui-même, l'écran Recevoir de son portefeuille, ou un contact que tu as enregistré et vérifié toi-même.",
+  "card3": "Quand le montant compte, vérifie plus que les quatre premiers et derniers caractères, car certains sosies correspondent aux deux bouts. Envoyer d'abord un petit test aide.",
+  "sim": {
+    "history": {
+      "prompt": "Ton historique montre deux adresses : celle que tu as payée à ton ami la semaine dernière, et une d'hier qui t'a envoyé un minuscule 0,001 pièce dont tu ne te souviens pas. Les deux commencent par « bb1qx7 » et finissent par « 9kd2 ».",
+      "newest": {
+        "label": "Copier la plus récente, elle est en haut",
+        "before": "Tu copies l'adresse du haut et envoies 20 pièces.",
+        "what": "Tu as envoyé 20 pièces d'entraînement à l'adresse sosie de l'escroc. Elles sont perdues.",
+        "why": "La minuscule transaction était un appât, pour mettre la fausse adresse en haut de ton historique.",
+        "how": "Les escrocs créent des adresses dont les premiers et derniers caractères correspondent. Le milieu est différent.",
+        "realLife": "Ne copie jamais une adresse depuis ton historique sans vérifier d'où elle vient."
+      },
+      "compare": {
+        "label": "Comparer les premiers et derniers caractères",
+        "before": "Tu vérifies les deux bouts de chaque adresse.",
+        "what": "Les deux correspondent. Tu ne sais toujours pas laquelle est la vraie.",
+        "why": "Les adresses sosies sont faites pour passer exactement cette vérification.",
+        "how": "Faire correspondre quelques caractères à chaque bout, c'est facile pour l'ordinateur d'un escroc.",
+        "realLife": "Quand les deux bouts correspondent, vérifie aussi le milieu, ou redemande l'adresse."
+      },
+      "ask": {
+        "label": "Demander à ton ami de renvoyer son adresse",
+        "before": "Tu demandes son adresse directement à ton ami.",
+        "what": "Ton ami l'a envoyée. Elle correspond à celle de la semaine dernière, pas à celle d'hier. Tu as envoyé les pièces sans risque.",
+        "why": "Avoir l'adresse à la source vaut mieux que n'importe quel souvenir ou historique.",
+        "how": "L'étrange transfert de 0,001 venait d'un inconnu, pas de ton ami.",
+        "realLife": "Enregistre des contacts vérifiés dans ton portefeuille et ignore les petits transferts inattendus."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Qu'est-ce que l'empoisonnement d'adresse ?",
+    "a": "Des escrocs glissent une adresse sosie dans ton historique",
+    "b": "Un virus qui casse ton portefeuille",
+    "c": "Quand une blockchain est endommagée",
+    "explanation": "De minuscules transferts depuis des adresses sosies essaient de te pousser à copier la mauvaise plus tard."
+  },
+  "q2": {
+    "prompt": "Où est-il le plus sûr d'obtenir l'adresse d'un ami ?",
+    "a": "Dans l'historique de ton portefeuille",
+    "b": "Directement auprès de ton ami, ou dans un contact que tu as enregistré et vérifié",
+    "c": "Sur un moteur de recherche",
+    "explanation": "Prends-la à la source à chaque fois, ou dans un contact que tu as vérifié toi-même."
+  },
+  "q3": {
+    "prompt": "Tu reçois 0,001 pièce d'une adresse que tu ne connais pas. Que dois-tu faire ?",
+    "a": "La renvoyer",
+    "b": "L'ignorer et ne jamais copier cette adresse",
+    "c": "Remercier, c'est un cadeau",
+    "explanation": "Les petits transferts inattendus sont souvent des appâts. Ignore-les et ne réagis pas."
+  },
+  "misc": {
+    "poisonVirus": "« C'est un virus. » L'empoisonnement d'adresse n'a pas besoin de virus. Il te pousse juste à copier la mauvaise adresse.",
+    "poisonBlock": "« La blockchain est empoisonnée. » La blockchain va bien. Seul ton historique reçoit une fausse entrée.",
+    "historyCopy": "« Je peux copier depuis mon historique sans risque. » Les escrocs peuvent y glisser des adresses sosies.",
+    "searchAddr": "« Je peux trouver l'adresse en ligne. » Les résultats de recherche peuvent être truqués. Demande à ton ami.",
+    "sendBack": "« La renvoyer par politesse. » C'est ce qu'ils veulent : réagir remet leur adresse dans ton historique.",
+    "smallGift": "« C'est un petit cadeau. » Les petits transferts inattendus sont généralement des appâts."
+  },
+  "t1": "Des [[address|adresses]] sosies peuvent avoir les mêmes premiers et derniers caractères.",
+  "t2": "Prends l'adresse à la source, pas dans ton historique.",
+  "t3": "Ignore les petits transferts inattendus et enregistre des contacts vérifiés.",
+  "talk1": "Nous est-il déjà arrivé d'enregistrer un mauvais numéro ou un mauvais e-mail ? Comment l'avons-nous remarqué ?",
+  "talk2": "Comment pourrais-tu vérifier une adresse avec un ami d'une façon qu'un escroc ne pourrait pas imiter ?"
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Âge, règles et vraies plateformes",
+  "hook": "Tu as 14 ans et tu veux essayer une vraie appli crypto. Elle demande ta date de naissance et une photo de ta pièce d'identité. Un ami dit : « Utilise juste le compte de ta mère. »",
+  "card1": "La plupart des vraies plateformes crypto, qu'on appelle des [[exchange|plateformes d'échange]], n'acceptent que les adultes (18+). Avant que tu puisses acheter quoi que ce soit, elles vérifient qui tu es. C'est ce qu'on appelle le [[kyc|KYC]].",
+  "analogy1": "Un contrôle d'identité, c'est comme montrer ta pièce d'identité à la banque ou pour un forfait téléphonique. C'est un peu pénible, mais ça rend plus difficile pour les criminels de cacher de l'argent volé.",
+  "card2": "Utiliser le compte de quelqu'un d'autre enfreint les règles de la plateforme. Le compte peut être gelé avec l'argent dessus, et son titulaire est responsable de tout ce qui est fait avec.",
+  "card3": "Dans beaucoup de pays, dont la France, les gains en crypto peuvent être imposés. C'est une raison de plus de faire les choses ouvertement, avec un adulte qui connaît les règles.",
+  "sim": {
+    "account": {
+      "prompt": "Un ami dit : « Pas encore 18 ans ? Ouvre juste un compte avec la carte d'identité de ta mère. Elle ne remarquera rien. »",
+      "borrow": {
+        "label": "Utiliser la pièce d'identité de ta mère sans demander",
+        "before": "Tu t'inscris avec les informations de ta mère.",
+        "what": "La plateforme a remarqué une activité inhabituelle et a gelé le compte. Ta mère a reçu un e-mail à ce sujet, et l'argent est resté bloqué.",
+        "why": "Un compte appartient à la personne dont la pièce d'identité a été utilisée. Utiliser l'identité de quelqu'un sans permission enfreint les règles et trahit sa confiance.",
+        "how": "Les plateformes surveillent les signes indiquant que ce n'est pas le titulaire qui utilise le compte, et peuvent le geler.",
+        "realLife": "N'utilise jamais l'identité de quelqu'un d'autre, même pas de ta famille. Ça peut vous causer de vrais problèmes à tous les deux."
+      },
+      "noCheck": {
+        "label": "Trouver une appli qui ne demande pas ton âge",
+        "before": "Tu cherches une plateforme sans vérifications.",
+        "what": "Tu en as trouvé une, mais elle n'avait ni licence, ni support, et des avis terribles. Les pièces d'entraînement que tu y as mises ne pouvaient plus être retirées.",
+        "why": "Les plateformes qui sautent les vérifications sautent souvent d'autres règles aussi, comme garder ton argent en sécurité.",
+        "how": "Les plateformes agréées dans l'UE doivent respecter des règles, dont la vérification d'identité. Celles qui ne le font pas sont risquées.",
+        "realLife": "L'absence de contrôle d'identité est un signal d'alerte, pas un avantage."
+      },
+      "talk": {
+        "label": "En parler à un parent et continuer à t'entraîner ici",
+        "before": "Tu dis à un parent ce que tu veux essayer.",
+        "what": "Ton parent était content que tu demandes. Vous avez convenu que tu continues à apprendre avec des pièces d'entraînement et que vous regarderez ça ensemble quand tu seras plus grand.",
+        "why": "Un adulte peut t'aider à comprendre les règles, et tu évites de les enfreindre.",
+        "how": "Apprendre d'abord avec des pièces d'entraînement, c'est connaître déjà les pièges quand tu commences pour de vrai.",
+        "realLife": "Le moment venu, commence avec un adulte, sur une plateforme agréée et seulement avec une petite somme."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Pourquoi les vraies plateformes d'échange demandent-elles ta pièce d'identité ?",
+    "a": "Pour vérifier qui tu es et compliquer la tâche aux criminels",
+    "b": "Seulement pour vendre tes données",
+    "c": "Elles n'y sont pas obligées : c'est facultatif si on demande gentiment",
+    "explanation": "Dans beaucoup de pays, dont ceux de l'UE, les plateformes agréées doivent vérifier l'identité pour lutter contre le blanchiment d'argent et la fraude."
+  },
+  "q2": {
+    "prompt": "Tu as moins de 18 ans et tu veux utiliser une vraie plateforme d'échange. Quel est le bon choix ?",
+    "a": "Utiliser la pièce d'identité d'un parent et faire attention",
+    "b": "En parler à un parent, apprendre avec des pièces d'entraînement et attendre d'en avoir le droit",
+    "c": "Trouver une appli sans contrôle d'âge",
+    "explanation": "La plupart des plateformes d'échange sont pour les adultes. Apprendre d'abord avec des pièces d'entraînement et un adulte de confiance, c'est la voie sûre."
+  },
+  "q3": {
+    "prompt": "Les gains en crypto peuvent-ils être imposés ?",
+    "a": "Non, la crypto est exonérée d'impôts",
+    "b": "Seulement quand tu reconvertis les pièces en euros",
+    "c": "Oui, dans beaucoup de pays, dont la France",
+    "explanation": "Les règles fiscales varient selon les pays, mais les gains en crypto sont souvent imposés. C'est une raison de plus de le faire ouvertement avec un adulte."
+  },
+  "misc": {
+    "sellData": "« Ils veulent juste vendre mes données. » Les contrôles d'identité sont exigés par la loi dans beaucoup de pays, pour lutter contre la criminalité et la fraude.",
+    "optional": "« Les contrôles d'identité sont facultatifs. » Les plateformes agréées doivent vérifier l'identité. Celles qui ne le font pas sont un signal d'alerte.",
+    "parentId": "« Utiliser la pièce d'identité d'un parent, ça va si je fais attention. » Ça enfreint les règles, le compte peut être gelé et son titulaire tenu responsable.",
+    "noCheckApp": "« Une appli sans contrôle d'âge, c'est une bonne option. » Pas de contrôle veut généralement dire pas de protection pour toi non plus.",
+    "taxFree": "« La crypto est exonérée d'impôts. » Dans beaucoup de pays, dont la France, les gains en crypto peuvent être imposés.",
+    "onlyCash": "« Les impôts ne comptent que quand je reconvertis en euros. » Les règles varient selon les pays, et échanger une pièce contre une autre peut aussi compter."
+  },
+  "t1": "La plupart des vraies plateformes d'échange sont pour les adultes (18+) et vérifient ton identité.",
+  "t2": "N'utilise jamais le compte ou la pièce d'identité de quelqu'un d'autre, même pas de ta famille.",
+  "t3": "Les gains en crypto peuvent être imposés. Le moment venu, commence avec un adulte et une plateforme agréée.",
+  "talk1": "Quelles règles notre famille veut-elle pour les applis d'argent et les paiements en ligne ?",
+  "talk2": "Quand tu seras assez grand, comment aimerais-tu faire le premier pas, et à qui demanderais-tu ?"
+}

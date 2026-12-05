@@ -1,0 +1,71 @@
+{
+  "title": "Toutes les pièces ne se valent pas",
+  "hook": "Un ami dit : « Il y a des milliers de cryptomonnaies. Au fond, c'est toutes du bitcoin, non ? »",
+  "card1": "Le bitcoin a été la première [[cryptocurrency|cryptomonnaie]]. Depuis, des milliers d'autres sont apparues. Certaines ont leur propre [[blockchain|blockchain]] ; d'autres sont des [[token|jetons]] construits sur une blockchain existante.",
+  "analogy1": "Les pièces et les jetons, c'est comme la monnaie d'un pays et les cartes cadeaux. La monnaie marche partout dans le pays. Une carte cadeau utilise le même système, mais elle ne vaut que ce que vaut le magasin qui l'a émise.",
+  "card2": "Un [[stablecoin|stablecoin]] essaie de valoir toujours autant que l'argent normal, par exemple 1 euro ou 1 dollar. Il n'est sûr qu'autant que l'entreprise ou les règles qui le maintiennent stable.",
+  "card3": "Les memecoins sont créés pour s'amuser ou pour la hype, souvent en quelques minutes. La plupart ne servent à rien, et leur prix dépend seulement de l'attention qu'ils reçoivent.",
+  "sim": {
+    "newcoin": {
+      "prompt": "Quelqu'un de ta classe te montre un tout nouveau jeton appelé « SchoolCoin » et dit qu'il est « comme le bitcoin, mais en avance ».",
+      "buy": {
+        "label": "En acheter tout de suite pour 10 pièces d'entraînement",
+        "before": "Tu échanges 10 pièces d'entraînement contre des SchoolCoins.",
+        "what": "Le lendemain, le créateur a tout vendu. Le SchoolCoin ne vaut plus rien, et tes 10 pièces d'entraînement sont perdues.",
+        "why": "N'importe qui peut créer un nouveau jeton en quelques minutes. « Comme le bitcoin », c'est un slogan, pas un fait.",
+        "how": "Créer un jeton sur une blockchain existante prend quelques clics. C'est pour ça qu'il y en a des milliers.",
+        "realLife": "Être en avance ne compte que si la pièce est sérieuse. La plupart des nouveaux jetons échouent."
+      },
+      "compare": {
+        "label": "Demander en quoi il est différent du bitcoin",
+        "before": "Tu demandes ce qui rend le SchoolCoin spécial.",
+        "what": "Il n'arrive pas à l'expliquer, à part qu'il « va monter ». Tu n'as rien perdu.",
+        "why": "Une pièce a besoin d'une raison d'exister. Si personne ne peut dire à quoi elle sert, la seule raison, c'est la hype.",
+        "how": "Le bitcoin a son propre réseau, que des milliers d'ordinateurs font tourner. Un nouveau jeton a souvent un seul créateur qui en possède une grande partie.",
+        "realLife": "Si toutes les réponses parlent du prix, méfie-toi."
+      },
+      "research": {
+        "label": "Vérifier qui l'a créé, à quoi il sert et qui l'utilise",
+        "before": "Tu te renseignes sur le jeton avant de décider.",
+        "what": "Tu découvres qu'il a été créé hier par un compte anonyme qui en possède la plus grande partie. Tu laisses tomber et tu gardes tes pièces.",
+        "why": "Quelques minutes de vérification ont révélé les signaux d'alerte que la hype cachait.",
+        "how": "Les explorateurs de blocs montrent quand un jeton a été créé et combien de portefeuilles le détiennent.",
+        "realLife": "Avant de faire confiance à une nouvelle pièce, demande : qui l'a créée, à quoi elle sert et qui l'utilise ?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Qu'est-ce qu'un stablecoin ?",
+    "a": "Une pièce qui essaie de valoir autant que l'argent normal",
+    "b": "Une pièce qui ne peut jamais perdre de valeur",
+    "c": "Un autre nom pour le bitcoin",
+    "explanation": "Un stablecoin essaie de rester à, par exemple, 1 euro ou 1 dollar. Il n'est sûr qu'autant que ceux qui le maintiennent stable."
+  },
+  "q2": {
+    "prompt": "Un tout nouveau jeton est « comme le bitcoin, mais en avance ». Qu'est-ce qui est vrai ?",
+    "a": "Être en avance veut dire que tu vas devenir riche",
+    "b": "N'importe qui peut créer un jeton en quelques minutes, alors vérifie-le d'abord",
+    "c": "Un jeton sur une grande blockchain est aussi sûr que le bitcoin",
+    "explanation": "Créer un jeton est facile et bon marché. La plupart des nouveaux jetons échouent, alors vérifie qui l'a créé et pourquoi."
+  },
+  "q3": {
+    "prompt": "Qu'est-ce qui fixe le prix d'un memecoin ?",
+    "a": "Ce à quoi il peut servir",
+    "b": "Surtout l'attention et la hype",
+    "c": "La promesse de son créateur",
+    "explanation": "La plupart des memecoins ne servent à rien. Leur prix monte et descend avec l'attention."
+  },
+  "misc": {
+    "stableIsSafe": "« Stable veut dire qu'il ne peut jamais échouer. » Un stablecoin n'est sûr qu'autant que ceux qui le maintiennent stable. Certains se sont effondrés.",
+    "stableIsBitcoin": "« Un stablecoin, c'est du bitcoin. » Le prix du bitcoin bouge beaucoup. Les stablecoins essaient de ne pas bouger.",
+    "earlyRich": "« Être en avance, c'est devenir riche. » Ça ne paie que si la pièce est sérieuse. La plupart des nouveaux jetons finissent sans valeur.",
+    "sameAsBitcoin": "« Sur une grande blockchain, donc sûr. » La blockchain peut être sûre ; le jeton dessus peut quand même ne rien valoir.",
+    "memeValue": "« Les memecoins servent à quelque chose. » La plupart ne servent à rien. Le prix, c'est juste de l'attention.",
+    "memeGuaranteed": "« Le créateur garantit le prix. » Personne ne peut garantir un prix."
+  },
+  "t1": "Il existe des milliers de pièces et de [[token|jetons]]. La plupart n'ont rien à voir avec le bitcoin.",
+  "t2": "Un [[stablecoin|stablecoin]] essaie de rester à 1 euro ou 1 dollar, mais il n'est sûr qu'autant que ceux qui le maintiennent stable.",
+  "t3": "Avant de faire confiance à une nouvelle pièce, demande qui l'a créée, à quoi elle sert et qui l'utilise.",
+  "talk1": "À ton avis, pourquoi crée-t-on autant de nouvelles pièces chaque jour ?",
+  "talk2": "Quelles cartes cadeaux ou quels points de fidélité utilise-t-on à la maison ? En quoi ressemblent-ils à des jetons ?"
+}

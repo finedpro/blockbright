@@ -1,0 +1,78 @@
+{
+  "title": "Faux sites et fausses applis",
+  "hook": "Tu cherches ton appli de portefeuille. Le premier résultat dit « Téléchargement officiel du portefeuille » et porte une petite mention « Sponsorisé ». Tu appuies ?",
+  "card1": "Les escrocs paient des pubs et copient de vrais sites et de vraies applis. La copie a l'air juste, mais elle vole ce que tu tapes, ou te demande de te « connecter » et d'approuver quelque chose.",
+  "analogy1": "Un faux site, c'est comme une fausse boutique avec l'enseigne de la vraie. Tout se ressemble jusqu'à ce que tu paies à la caisse.",
+  "card2": "Quand un site te demande de connecter ton [[wallet|portefeuille]] et d'approuver une demande, lis-la. Une autorisation peut permettre au site de déplacer tes pièces plus tard, même après que tu l'as quitté.",
+  "walk": {
+    "title": "Comment une fausse appli de portefeuille vole des pièces",
+    "f1": "Tu cherches « appli portefeuille » et tu appuies sur la pub tout en haut.",
+    "f2": "Une copie du vrai site s'ouvre avec un gros bouton de téléchargement.",
+    "f3": "L'appli a l'air vraie et te demande de « restaurer » ton portefeuille avec ta [[seed-phrase|phrase de récupération]].",
+    "f4": "Les mots partent directement chez l'escroc, qui vide le portefeuille."
+  },
+  "card3": "N'installe des applis que depuis le store officiel de ton téléphone, et vérifie le nom du développeur et les avis. Tape toi-même les adresses des sites importants, ou utilise un favori enregistré.",
+  "sim": {
+    "search": {
+      "prompt": "Tu veux installer une appli de portefeuille. Ta recherche affiche un résultat sponsorisé « WaIIet - Official » (avec deux i majuscules), et le résultat normal en dessous.",
+      "ad": {
+        "label": "Appuyer sur le résultat sponsorisé et installer",
+        "before": "Tu installes l'appli depuis la pub.",
+        "what": "L'appli t'a demandé de restaurer ton portefeuille avec ta phrase de récupération. En quelques minutes, toutes tes pièces d'entraînement avaient disparu.",
+        "why": "N'importe qui peut acheter une pub, et le nom utilisait des i majuscules au lieu de l minuscules.",
+        "how": "Des lettres qui se ressemblent, comme I et l ou 0 et O, font paraître vrais de faux noms.",
+        "realLife": "N'installe pas de portefeuille depuis une pub. Va sur le store officiel et vérifie le développeur."
+      },
+      "check": {
+        "label": "Ouvrir la pub, mais regarder d'abord l'adresse web",
+        "before": "Tu vérifies la barre d'adresse avant de faire quoi que ce soit.",
+        "what": "L'adresse était « wallet-official-app.co ». Elle avait l'air bizarre, alors tu es parti. Rien de perdu.",
+        "why": "Vérifier l'adresse, c'est bien, mais les fausses adresses peuvent être très convaincantes.",
+        "how": "Les escrocs enregistrent des noms qui sonnent officiels, avec de petites différences.",
+        "realLife": "Encore plus sûr : ne commence jamais par une pub."
+      },
+      "store": {
+        "label": "Ouvrir le store de ton téléphone, chercher là et vérifier le développeur",
+        "before": "Tu cherches plutôt dans le store officiel.",
+        "what": "Tu as trouvé la vraie appli, avec des millions de téléchargements et le bon développeur. Tes pièces sont en sécurité.",
+        "why": "Les stores officiels contrôlent les applis, et le nom du développeur et les avis t'aident à repérer les fausses.",
+        "how": "De fausses applis arrivent parfois aussi dans les stores, c'est pour ça que le nom du développeur compte.",
+        "realLife": "En cas de doute, prends le lien sur le site officiel du portefeuille lui-même."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Une pub dans les résultats de recherche dit « Téléchargement officiel du portefeuille ». Qu'est-ce qui est vrai ?",
+    "a": "Les pubs tout en haut sont toujours officielles",
+    "b": "N'importe qui peut acheter une pub, alors va toi-même sur le store officiel",
+    "c": "Si le site a un cadenas, il est sûr",
+    "explanation": "Les escrocs achètent aussi des pubs. Commence par le store officiel ou un favori que tu as enregistré."
+  },
+  "q2": {
+    "prompt": "Un site te demande de connecter ton portefeuille et d'approuver une demande. Que dois-tu savoir ?",
+    "a": "Une autorisation peut permettre au site de déplacer tes pièces plus tard",
+    "b": "C'est comme se connecter, rien de plus",
+    "c": "Les autorisations s'arrêtent quand tu fermes le site",
+    "explanation": "Lis chaque demande. Les autorisations peuvent permettre à un site de déplacer tes pièces, et beaucoup restent valables jusqu'à ce que tu les retires."
+  },
+  "q3": {
+    "prompt": "Une appli de portefeuille te demande ta phrase de récupération juste après l'installation. Que fais-tu ?",
+    "a": "Je la tape, l'appli en a besoin",
+    "b": "Je n'en tape que la moitié",
+    "c": "Je m'arrête et je vérifie d'abord que l'appli est authentique",
+    "explanation": "Ne tape ta phrase de récupération que si tu es sûr que l'appli est authentique et que tu restaures ton propre portefeuille."
+  },
+  "misc": {
+    "adOfficial": "« Les pubs tout en haut sont officielles. » N'importe qui peut acheter une pub, y compris des escrocs.",
+    "lockSafe": "« Un cadenas veut dire que c'est sûr. » Le cadenas veut seulement dire que la connexion est chiffrée. Les faux sites l'ont aussi.",
+    "connectHarmless": "« Se connecter, c'est juste s'identifier. » Les autorisations peuvent permettre à un site de déplacer tes pièces.",
+    "approvalOnce": "« Les autorisations s'arrêtent quand je ferme le site. » Beaucoup restent valables jusqu'à ce que tu les retires.",
+    "restoreNeeded": "« L'appli a besoin de ma phrase de récupération pour fonctionner. » Un nouveau portefeuille crée la sienne. Ne tape la tienne que dans une appli dont tu es sûr qu'elle est authentique.",
+    "halfPhrase": "« Taper la moitié de la phrase, c'est sans risque. » La moitié rend le reste beaucoup plus facile à deviner."
+  },
+  "t1": "N'installe pas d'applis et n'ouvre pas de sites de portefeuille depuis des pubs.",
+  "t2": "Lis chaque demande avant de l'approuver dans ton [[wallet|portefeuille]].",
+  "t3": "Utilise le store officiel, vérifie le développeur et tape les adresses toi-même.",
+  "talk1": "Comment vérifions-nous qu'une appli est la vraie avant de l'installer ?",
+  "talk2": "Quels sites importants devrions-nous enregistrer dans nos favoris ?"
+}

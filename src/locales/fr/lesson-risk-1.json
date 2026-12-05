@@ -1,0 +1,100 @@
+{
+  "title": "Hype, FOMO et rug pulls",
+  "hook": "Tout le monde au collège parle d'une nouvelle pièce. Une vidéo dit qu'elle a pris 500 % cette semaine et qu'« il n'est pas trop tard ». Tu as l'impression de rater quelque chose.",
+  "card1": "Cette sensation a un nom : le FOMO, la peur de rater quelque chose. La hype est faite pour te la faire ressentir, parce que les gens pressés ne s'arrêtent pas pour vérifier.",
+  "analogy1": "La hype, c'est comme une foule qui court vers un magasin. Tu te mets à courir aussi sans savoir pourquoi. Parfois il y a des soldes. Parfois, ceux qui sont devant sont ceux qui vendent.",
+  "card2": "Les prix de la crypto ont une forte [[volatility|volatilité]]. Une pièce peut doubler en une semaine et perdre 90 % la suivante. Souvent, ceux qui en ont fait la promo vendent les premiers.",
+  "card3": "Lors d'un [[rug-pull|rug pull]], les créateurs d'une pièce font monter la hype, récupèrent l'argent des acheteurs, puis disparaissent avec. Le prix tombe presque à zéro, souvent en quelques minutes.",
+  "story": {
+    "title": "La pièce qui portait le nom d'une série",
+    "body": "Fin octobre 2021, une nouvelle pièce appelée SQUID a été lancée, en référence à la série à succès Squid Game, alors que les créateurs de la série n'avaient rien à voir avec elle. Son prix est passé d'environ un centime à près de 2 800 dollars américains au 1er novembre. Mais les acheteurs se sont rendu compte qu'ils ne pouvaient pas vendre. Puis les créateurs anonymes ont disparu avec environ 3,38 millions de dollars, et le prix s'est effondré presque à zéro en quelques minutes.",
+    "question": "Quels signaux d'alerte les acheteurs auraient-ils pu repérer ?",
+    "answer": "Les créateurs étaient anonymes, la pièce utilisait un nom célèbre sans en avoir le droit, le prix montait à une vitesse impossible, et des acheteurs disaient ne pas pouvoir vendre. Si tu ne peux pas sortir, ce n'est pas un investissement. C'est un piège."
+  },
+  "adviceIntro": "Une vidéo sur une nouvelle pièce fait des millions de vues. Quelles lignes ne suivrais-tu pas ?",
+  "advice": {
+    "l1": {
+      "text": "Mets toutes tes économies. On ne vit qu'une fois !",
+      "why": "Ne mets jamais plus que ce que tu peux te permettre de perdre entièrement. Les prix peuvent tomber à zéro."
+    },
+    "l2": {
+      "text": "Emprunte de l'argent à tes amis pour en acheter plus maintenant.",
+      "why": "Si le prix baisse, tu perds les pièces et tu dois quand même l'argent."
+    },
+    "l3": {
+      "text": "N'utilise que de l'argent que tu pourrais perdre sans que ça fasse mal.",
+      "why": "Les prix de la crypto peuvent s'effondrer. N'utiliser que ce que tu peux perdre te protège."
+    },
+    "l4": {
+      "text": "Ne vends jamais, même si ça s'effondre. Diamond hands !",
+      "why": "Ce genre de slogan garde les acheteurs dedans pendant que les promoteurs vendent. Fais ton propre plan."
+    },
+    "l5": {
+      "text": "Vérifie qui a créé la pièce et si tu peux vraiment la vendre.",
+      "why": "Des créateurs anonymes et des pièces qu'on ne peut pas vendre sont des signes classiques de rug pull."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "Un ami dit : « Cette pièce prend 50 % par jour ! Mets ton argent d'anniversaire maintenant, avant qu'il soit trop tard ! »",
+      "all": {
+        "label": "Mettre tout ton argent d'anniversaire",
+        "before": "Tu dépenses tout ton argent d'anniversaire dans la pièce.",
+        "what": "Deux jours plus tard, les créateurs ont vendu leurs pièces et le prix a chuté de 95 %. Ton argent d'anniversaire a presque entièrement disparu.",
+        "why": "Quand un prix monte aussi vite, c'est souvent de la hype, et ceux qui l'ont lancée vendent aux retardataires.",
+        "how": "Le prix ne monte que tant que de nouveaux acheteurs arrivent. Quand ils s'arrêtent, il peut s'effondrer.",
+        "realLife": "Ne mets jamais d'argent que tu ne peux pas te permettre de perdre, et jamais parce que quelqu'un dit « maintenant ou jamais »."
+      },
+      "little": {
+        "label": "Mettre un petit peu, juste pour essayer",
+        "before": "Tu mets une petite partie de ton argent.",
+        "what": "Le prix s'est effondré et ta petite somme a presque disparu. Ça fait moins mal, mais c'est quand même perdu.",
+        "why": "Dépenser moins limite les dégâts, mais ça ne rend pas une mauvaise pièce bonne.",
+        "how": "Même les petits achats ajoutent à l'argent que les premiers vendeurs retirent.",
+        "realLife": "Garder des petites sommes, c'est sage. Vérifier la pièce d'abord, c'est plus sage encore."
+      },
+      "research": {
+        "label": "Attendre et vérifier la pièce d'abord",
+        "before": "Tu cherches qui a créé la pièce et si les gens peuvent la vendre.",
+        "what": "Tu as trouvé des créateurs anonymes et des témoignages de gens qui ne peuvent pas vendre. Tu as gardé ton argent.",
+        "why": "Les vraies occasions ne disparaissent pas en un jour. Prendre le temps de vérifier te protège de la hype.",
+        "how": "La hype marche en pressant les gens. Ralentir casse le piège.",
+        "realLife": "Demande-toi : qui l'a créée, puis-je la vendre, et que se passe-t-il si elle tombe à zéro ?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Une pièce a pris 500 % cette semaine et tout le monde en parle. Quel est le bon réflexe ?",
+    "a": "Acheter maintenant avant de rater le coche",
+    "b": "Ralentir et vérifier qui l'a créée et si tu pourrais la vendre",
+    "c": "Acheter, parce que si tout le monde en parle, elle doit être sûre",
+    "explanation": "Le FOMO et la hype te poussent à agir vite. Ralentir pour vérifier, c'est ce qui te protège."
+  },
+  "q2": {
+    "prompt": "Qu'est-ce qu'un rug pull ?",
+    "a": "Des créateurs font monter une pièce, prennent l'argent des acheteurs et disparaissent",
+    "b": "Une petite baisse de prix normale",
+    "c": "Quelque chose qui n'arrive qu'à de minuscules pièces dont personne n'a entendu parler",
+    "explanation": "Lors d'un rug pull, les gens derrière une pièce encaissent et disparaissent, laissant aux acheteurs des pièces qui ne valent presque plus rien."
+  },
+  "q3": {
+    "prompt": "Combien devrais-tu mettre dans une pièce risquée ?",
+    "a": "Tout, pour le plus gros gain",
+    "b": "Emprunter un peu en plus, puisque le prix va monter",
+    "c": "Seulement ce que tu pourrais perdre entièrement sans que ça fasse mal",
+    "explanation": "Les prix de la crypto peuvent tomber à zéro. N'utilise que de l'argent que tu peux te permettre de perdre, et n'emprunte jamais pour acheter."
+  },
+  "misc": {
+    "fomoBuy": "« Si je n'achète pas maintenant, je rate tout pour toujours. » La hype est faite pour te faire ressentir ça. Les vraies occasions te laissent le temps de vérifier.",
+    "popularSafe": "« Si tout le monde en parle, ça doit être sûr. » Populaire ne veut pas dire sûr. Les rug pulls ont besoin de foules.",
+    "normalDip": "« Un rug pull, c'est juste une baisse normale. » C'est une arnaque : les créateurs prennent l'argent et disparaissent.",
+    "onlyBigCoins": "« Seules les minuscules pièces inconnues sont touchées. » SQUID faisait la une de l'actualité avant de s'effondrer.",
+    "allIn": "« Tout miser pour le plus gros gain. » Plus la mise est grosse, plus tu peux perdre.",
+    "borrow": "« Emprunter, c'est bon si le prix va monter. » Personne ne le sait. S'il baisse, tu dois quand même l'argent."
+  },
+  "t1": "La hype et le FOMO sont faits pour te presser. Ralentis et vérifie.",
+  "t2": "N'utilise que de l'argent que tu pourrais perdre entièrement. N'emprunte jamais pour acheter.",
+  "t3": "Des créateurs anonymes et des pièces impossibles à vendre sont les signes d'un [[rug-pull|rug pull]].",
+  "talk1": "As-tu déjà acheté quelque chose parce que tout le monde l'avait ? Comment ça s'est passé ?",
+  "talk2": "Si tu avais 50 euros, combien serais-tu prêt à perdre entièrement ?"
+}

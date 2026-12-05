@@ -1,0 +1,136 @@
+{
+  "title": "Repère l'arnaque",
+  "hook": "Un message s'affiche : « Bravo ! Tu as gagné un [[airdrop|airdrop]] gratuit de 500 pièces. Connecte ton [[wallet|portefeuille]] dans les 10 minutes pour le récupérer. » Ton cœur bat plus vite. Des pièces gratuites !",
+  "card1": "Presque toutes les arnaques crypto veulent l'une de deux choses : ta [[seed-phrase|phrase de récupération]], ou que tu envoies toi-même des pièces. S'ils obtiennent l'une ou l'autre, tes pièces sont perdues, car une [[transaction|transaction]] est [[irreversible|irréversible]].",
+  "analogy1": "Ta phrase de récupération, c'est comme le passe-partout de ta maison et de toutes les serrures à l'intérieur. Un vrai serrurier, une banque ou un ami ne te demanderait jamais de lui en envoyer une copie. Celui qui la demande veut entrer et tout prendre.",
+  "card2": "Repère les signaux d'alerte : l'urgence (« plus que 10 minutes »), le secret (« ne le dis à personne »), une récompense trop belle (« double tes pièces ») et toute demande d'envoyer d'abord ou de « vérifier » ton portefeuille.",
+  "card3": "Ruses courantes : de faux agents du support qui t'écrivent en premier, des airdrops surprise qui te demandent de connecter ton portefeuille, et des concours de « célébrités » qui promettent de te renvoyer le double.",
+  "walk": {
+    "title": "Comment fonctionne une attaque par [[phishing|hameçonnage]]",
+    "f1": "Tu reçois un message : « Ton portefeuille est bloqué. Règle le problème ici. » Le lien a l'air normal.",
+    "f2": "Le site ressemble exactement au vrai site de ton portefeuille. Seule la barre d'adresse a une lettre différente.",
+    "f3": "Il te demande de taper ta phrase de récupération pour « débloquer » le portefeuille. Les vrais portefeuilles ne la demandent jamais sur un site.",
+    "f4": "L'escroc a maintenant tes clés. En quelques minutes, chaque pièce est transférée, et personne ne peut l'annuler."
+  },
+  "story": {
+    "title": "Quand des comptes célèbres ont demandé des bitcoins",
+    "body": "Le 15 juillet 2020, des pirates ont pris le contrôle de 130 comptes Twitter, dont ceux de Barack Obama, Joe Biden, Bill Gates et Elon Musk. Depuis 45 d'entre eux, ils ont publié la même offre : envoie des bitcoins à cette adresse et reçois le double. En quelques heures, des gens ont envoyé environ 110 000 dollars américains. Des centaines de personnes ont perdu leurs pièces, qui ne sont jamais revenues. Trois jeunes hommes ont ensuite été inculpés.",
+    "question": "Qu'est-ce qui aurait protégé les gens qui ont envoyé des pièces ?",
+    "answer": "Une règle : personne ne double ton argent. Ni une célébrité, ni une entreprise, ni un ami. Les noms célèbres rendaient la chose crédible, mais c'est l'offre elle-même qui était le signal d'alerte. Un vrai concours ne te demande jamais d'envoyer d'abord."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Tu as posé une question sur ton portefeuille dans un chat de groupe. Quelques secondes plus tard, « WalletSupport_Help » t'envoie un message privé : « Je peux régler ton problème. Partage ta phrase de récupération de 12 mots pour que je vérifie ton portefeuille. »",
+      "share": {
+        "label": "Partager la phrase de récupération pour qu'il t'aide",
+        "before": "Tu envoies tes 12 mots à cette personne.",
+        "what": "En une minute, toutes tes pièces d'entraînement ont été transférées vers une adresse inconnue. Le « support » ne répond plus.",
+        "why": "Celui qui a ta [[seed-phrase|phrase de récupération]] contrôle ton portefeuille. Il peut le restaurer sur son propre téléphone et tout déplacer.",
+        "how": "La phrase de récupération recrée chaque [[private-key|clé privée]] de ton portefeuille. Le réseau ne peut pas te distinguer de quelqu'un qui en a une copie.",
+        "realLife": "Le vrai support ne demande jamais, jamais ta phrase de récupération. Celui qui la demande est un escroc, même s'il a l'air très serviable.",
+        "more": "Une phrase de récupération n'est pas un mot de passe qu'on peut changer après une fuite. La seule solution est un nouveau portefeuille, et un escroc vide en général l'ancien en quelques minutes."
+      },
+      "proof": {
+        "label": "Lui demander de prouver qu'il travaille pour l'entreprise du portefeuille",
+        "before": "Tu demandes un nom, un badge ou un lien avant de décider.",
+        "what": "Il a envoyé une « carte d'employé » et un lien vers un site qui a l'air officiel. Rien n'est encore perdu, mais tu parles toujours à un escroc.",
+        "why": "Badges, captures d'écran et sites sont faciles à imiter. Demander une preuve fait durer la conversation, et c'est exactement ce qu'il veut.",
+        "how": "Les escrocs copient les logos et les noms de vraies entreprises. Un profil nommé « Support » ne coûte rien à créer.",
+        "realLife": "N'essaie pas de vérifier la personne. Quitte le chat et contacte toi-même le support via l'appli ou le site officiel."
+      },
+      "block": {
+        "label": "Ignorer, bloquer et signaler le compte",
+        "before": "Tu arrêtes de répondre, tu bloques le compte et tu le signales dans le groupe.",
+        "what": "L'escroc a perdu une cible, et ton signalement prévient les autres du groupe. Tes pièces sont en sécurité.",
+        "why": "Le vrai support ne t'écrit pas en premier et n'a jamais besoin de ta phrase de récupération. Arrêter tout de suite ne donne rien à l'escroc.",
+        "how": "La plupart des plateformes permettent de signaler des comptes, et les modérateurs peuvent les supprimer avant qu'ils ne touchent d'autres personnes.",
+        "realLife": "Si tu as besoin d'aide, ouvre l'appli officielle ou tape toi-même l'adresse du site et utilise sa page d'aide."
+      }
+    },
+    "giveaway": {
+      "prompt": "Plus tard, tu vois une publication d'un compte qui a l'air certifié : « Concours ! Envoie 1 pièce à cette adresse et reçois-en 2. Plus que 10 minutes ! »",
+      "test": {
+        "label": "Envoyer 1 pièce pour tester",
+        "before": "Tu envoies 1 pièce d'entraînement à l'adresse de la publication.",
+        "what": "Rien n'est revenu, et ta pièce est perdue. Les commentaires disent « Ça marche ! », mais ils viennent de faux comptes.",
+        "why": "Un « petit test », c'est exactement ce que veut l'escroc. Chaque pièce envoyée est un gain pour lui, et la [[transaction|transaction]] ne peut pas être annulée.",
+        "how": "L'adresse appartient à l'escroc. Rien sur la [[blockchain|blockchain]] ne l'oblige à renvoyer quoi que ce soit.",
+        "realLife": "Envoyer un peu, c'est quand même perdre un peu. Aucun vrai concours ne te demande d'envoyer d'abord.",
+        "more": "Les escrocs envoient souvent des pièces vers leur propre adresse depuis d'autres portefeuilles, pour qu'elle paraisse active et « prouvée ». Ça ne prouve rien."
+      },
+      "verify": {
+        "label": "Vérifier si le compte est vraiment certifié",
+        "before": "Tu regardes le badge du compte et son nombre d'abonnés.",
+        "what": "Le badge a l'air vrai et le compte a beaucoup d'abonnés. Ça ne rend toujours pas l'offre sûre.",
+        "why": "De vrais comptes se font pirater, et de faux comptes achètent des badges et des abonnés. Le problème, c'est l'offre, pas seulement le compte.",
+        "how": "Lors du piratage de Twitter en 2020, ce sont les vrais comptes de personnes célèbres qui ont publié exactement ce genre d'offre.",
+        "realLife": "Juge l'offre, pas le nom. « Envoie 1, reçois 2 », c'est toujours une arnaque, peu importe qui la publie."
+      },
+      "ignore": {
+        "label": "Ignorer et continuer à scroller",
+        "before": "Tu n'envoies rien et tu passes à autre chose.",
+        "what": "Tu as gardé tes pièces. Le compte à rebours s'est terminé et rien ne s'est passé, parce qu'il n'y a jamais eu de vraie offre.",
+        "why": "Personne ne double des pièces. Le minuteur était là pour te presser avant que tu aies le temps de réfléchir.",
+        "how": "Les escrocs mettent la pression parce que ceux qui ralentissent et vérifient ne tombent pas dans le piège.",
+        "realLife": "Quand tu te sens pressé, ralentis. Cette sensation est en elle-même un signal d'alerte."
+      }
+    }
+  },
+  "adviceIntro": "Cette publication circule. Quelles lignes ne suivrais-tu pas ?",
+  "advice": {
+    "l1": {
+      "text": "Cette pièce va faire x100 d'ici vendredi. Achète maintenant avant qu'il soit trop tard !",
+      "why": "Personne ne peut promettre un prix. Une date limite plus une promesse énorme, c'est de la pression classique."
+    },
+    "l2": {
+      "text": "Écris ta phrase de récupération sur papier et garde-la en sécurité, hors ligne.",
+      "why": "Le papier hors ligne ne peut pas être piraté. Ne la garde jamais en photo ou dans un chat."
+    },
+    "l3": {
+      "text": "Envoie-moi ta phrase de récupération en privé et je t'ajoute à mon groupe VIP.",
+      "why": "Ne partage jamais ta phrase de récupération. Celui qui l'a possède ton portefeuille."
+    },
+    "l4": {
+      "text": "Vérifie toujours l'adresse du site avant de connecter ton portefeuille.",
+      "why": "Les sites d'[[phishing|hameçonnage]] copient les vrais et changent une lettre dans l'adresse."
+    },
+    "l5": {
+      "text": "Désactive ton antivirus pour que l'appli bonus puisse s'installer.",
+      "why": "Les vraies applis n'ont pas besoin de ça. Ça permet à des logiciels malveillants de voler ce qu'il y a sur ton appareil."
+    }
+  },
+  "q1": {
+    "prompt": "Quelqu'un du « support » t'écrit en premier et te demande ta phrase de récupération pour régler un problème. Que fais-tu ?",
+    "a": "Je la donne, parce que le support en a besoin pour aider",
+    "b": "Je ne la partage pas. Je le bloque et je contacte moi-même le support via l'appli officielle",
+    "c": "Je la partage seulement si son profil a un badge certifié",
+    "explanation": "Ta phrase de récupération contrôle ton portefeuille. Le vrai support ne la demande jamais et ne t'écrit jamais en premier. Si tu as besoin d'aide, va toi-même sur l'appli ou le site officiel."
+  },
+  "q2": {
+    "prompt": "Le compte d'une personne célèbre publie : « Envoie 1 pièce, reçois-en 2 ! » Qu'est-ce qui est vrai ?",
+    "a": "Les célébrités rendent parfois vraiment le double",
+    "b": "Ça vaut un petit essai, on peut récupérer la pièce si c'est faux",
+    "c": "C'est une arnaque, peu importe qui la publie",
+    "explanation": "« Envoie d'abord, reçois le double », c'est toujours une arnaque. En 2020, des pirates l'ont publiée depuis les vrais comptes de personnes célèbres, et les pièces envoyées ne sont jamais revenues."
+  },
+  "q3": {
+    "prompt": "Un message dit que tu as gagné un airdrop, mais tu dois connecter ton portefeuille dans les 10 minutes. Quel est le plus gros signal d'alerte ?",
+    "a": "L'urgence : un délai court qui te fait agir sans réfléchir",
+    "b": "Rien, les délais courts sont normaux pour les lots",
+    "c": "Rien, tant que tu cliques seulement sans rien taper",
+    "explanation": "L'urgence, le secret et les récompenses trop belles sont les trois grands signaux d'alerte. Quand tu en vois un, arrête-toi et vérifie la source toi-même."
+  },
+  "misc": {
+    "supportCheck": "« Le support a besoin de ma phrase de récupération pour vérifier mon portefeuille. » Le vrai support n'en a jamais besoin. Seuls les escrocs la demandent.",
+    "verifiedBadge": "« Un badge certifié veut dire que c'est sûr. » Les badges peuvent être imités ou achetés, et de vrais comptes se font pirater. Personne n'a besoin de ta phrase de récupération.",
+    "doubleBack": "« Les célébrités rendent parfois le double. » Personne ne le fait. Même si ça vient d'un vrai compte, ce compte a été piraté.",
+    "refund": "« Si c'est faux, je peux récupérer mes pièces. » Une transaction crypto est définitive. Aucune banque ne peut l'annuler.",
+    "urgency": "« Les vrais lots ont aussi des délais courts. » La pression est l'outil préféré des escrocs. Une vraie occasion te laisse le temps de vérifier.",
+    "justClick": "« Juste cliquer ou se connecter, c'est sans danger. » Connecter ton portefeuille à un faux site peut lui permettre de demander l'autorisation de déplacer tes pièces."
+  },
+  "t1": "Ne partage jamais ta [[seed-phrase|phrase de récupération]] : ni avec le support, ni avec des amis, ni avec personne.",
+  "t2": "Personne ne double tes pièces. « Envoie d'abord, reçois plus », c'est toujours une arnaque.",
+  "t3": "L'urgence, le secret et les récompenses trop belles sont des signaux d'alerte. Ralentis et va toi-même à la source.",
+  "talk1": "Quelqu'un à la maison a-t-il déjà reçu un message d'arnaque, par SMS, e-mail ou dans un chat de jeu ? Qu'est-ce qui l'a trahi ?",
+  "talk2": "À qui demanderais-tu en premier si un message parlant d'argent te semblait urgent ou bizarre ?"
+}

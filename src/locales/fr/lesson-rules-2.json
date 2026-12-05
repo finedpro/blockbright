@@ -1,0 +1,71 @@
+{
+  "title": "Quand quelque chose tourne mal",
+  "hook": "Quelqu'un a perdu des pièces à cause d'une arnaque et l'a raconté en ligne. Quelques minutes plus tard, il a reçu un message : « Je suis expert en récupération. Je peux récupérer tes pièces contre de petits frais. »",
+  "card1": "Si tu te fais arnaquer, agis vite : arrête d'envoyer, préviens un adulte, garde des captures d'écran et les adresses, et signale-le à la plateforme et à la police.",
+  "analogy1": "Une arnaque à la récupération, c'est comme un faux serrurier qui débarque juste après un cambriolage et propose de récupérer tes affaires, si tu paies d'abord.",
+  "card2": "Personne ne peut annuler une [[transaction|transaction]] sur une blockchain. Ceux qui promettent de « récupérer » des pièces contre des frais sont presque toujours des escrocs qui s'en prennent aux victimes une deuxième fois.",
+  "card3": "Avoir honte, c'est normal, mais se taire aide les escrocs. Signaler prévient les autres, et la police rassemble ces signalements.",
+  "sim": {
+    "recovery": {
+      "prompt": "Tu as perdu des pièces d'entraînement dans un faux concours. Maintenant, « CryptoRecoveryPro » t'écrit : « Je peux retrouver et te rendre tes pièces. Paie 10 pièces pour le logiciel de récupération. »",
+      "pay": {
+        "label": "Payer 10 pièces pour récupérer le reste",
+        "before": "Tu envoies 10 pièces d'entraînement à l'« expert ».",
+        "what": "Ils ont demandé 20 de plus pour des « taxes », puis ont disparu. Tu as perdu 10 pièces de plus.",
+        "why": "Les escrocs à la récupération cherchent des gens qui viennent de perdre de l'argent.",
+        "how": "Ils surveillent les publications et les commentaires où des gens racontent s'être fait arnaquer.",
+        "realLife": "La vraie police et les vraies plateformes ne te font jamais payer pour examiner un dossier."
+      },
+      "proof": {
+        "label": "Leur demander de prouver qu'ils sont réels",
+        "before": "Tu demandes une preuve avant de payer.",
+        "what": "Ils ont envoyé des captures d'écran de « clients satisfaits ». Fausses, mais convaincantes. Tu n'as pas encore payé.",
+        "why": "Les fausses preuves sont faciles à fabriquer. Leur parler ne fait que leur donner plus d'occasions.",
+        "how": "Captures d'écran et avis peuvent être inventés en quelques minutes.",
+        "realLife": "Ne discute pas. Bloque et signale."
+      },
+      "report": {
+        "label": "Les bloquer, en parler à un parent et signaler",
+        "before": "Tu arrêtes la conversation et tu demandes de l'aide.",
+        "what": "Ton parent t'a aidé à signaler la première arnaque à la plateforme et à la police. Le compte de « récupération » a aussi été signalé.",
+        "why": "Signaler, c'est ce qui aide vraiment, et ça protège les autres.",
+        "how": "La police rassemble les signalements pour repérer des schémas et arrêter les escrocs.",
+        "realLife": "Dans beaucoup de pays, dont la France, on peut signaler une escroquerie en ligne aux autorités. Garde les captures d'écran et les adresses comme preuves."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Quelqu'un propose de récupérer tes pièces perdues contre des frais. Qu'est-ce que c'est le plus probablement ?",
+    "a": "Une arnaque à la récupération",
+    "b": "Un vrai service qui peut annuler la transaction",
+    "c": "La police qui te contacte",
+    "explanation": "Personne ne peut annuler une transaction sur une blockchain, et la police ne te fait jamais payer. C'est une deuxième arnaque."
+  },
+  "q2": {
+    "prompt": "Tu t'es fait arnaquer. Que dois-tu faire en premier ?",
+    "a": "Le garder secret",
+    "b": "Arrêter d'envoyer, prévenir un adulte et garder les preuves",
+    "c": "Envoyer encore un peu pour débloquer ton argent",
+    "explanation": "Arrête-toi, parles-en à quelqu'un de confiance, garde les preuves et signale."
+  },
+  "q3": {
+    "prompt": "Pourquoi signaler une arnaque si les pièces ne peuvent pas être récupérées ?",
+    "a": "Ça prévient les autres et aide la police à trouver les escrocs",
+    "b": "Ça ne sert à rien",
+    "c": "Pour que tu aies des ennuis",
+    "explanation": "Les signalements aident à arrêter les escrocs et protègent les autres. Les victimes n'ont pas d'ennuis parce qu'elles signalent."
+  },
+  "misc": {
+    "recoveryReal": "« Les experts en récupération peuvent annuler les transactions. » Personne ne peut annuler une transaction sur une blockchain.",
+    "recoveryPolice": "« C'est la police. » La police ne fait jamais payer pour enquêter.",
+    "hideIt": "« Je garde ça secret pour que personne ne sache. » Le silence aide les escrocs. En parler à un adulte, c'est obtenir de l'aide.",
+    "sendMore": "« Envoyer plus pour débloquer le reste. » Les escrocs inventent toujours de nouveaux frais.",
+    "noPoint": "« Signaler ne sert à rien. » Les signalements aident à arrêter les escrocs et protègent les autres.",
+    "reportBlame": "« Je vais avoir des ennuis si je signale. » Les victimes n'ont pas d'ennuis parce qu'elles signalent un délit."
+  },
+  "t1": "Si tu te fais arnaquer : arrête-toi, préviens un adulte, garde les preuves, signale.",
+  "t2": "Personne ne peut annuler une [[transaction|transaction]] sur une blockchain. « Récupération contre des frais », c'est une arnaque.",
+  "t3": "Signaler aide les autres, même quand les pièces ne reviennent pas.",
+  "talk1": "Si l'un de nous se faisait arnaquer en ligne, à qui le dirions-nous en premier et que ferions-nous ?",
+  "talk2": "À ton avis, pourquoi les gens ont-ils honte après s'être fait arnaquer ?"
+}
