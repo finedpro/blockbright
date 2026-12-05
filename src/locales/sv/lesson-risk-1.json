@@ -1,0 +1,100 @@
+{
+  "title": "Hype, FOMO och rug pulls",
+  "hook": "Alla i skolan pratar om ett nytt mynt. En video säger att det gått upp 500 % den här veckan och att ”det inte är för sent”. Det känns som att du missar något.",
+  "card1": "Den känslan har ett namn: FOMO, rädslan att missa något. Hype är gjord för att få dig att känna den, eftersom stressade människor inte stannar upp och kollar.",
+  "analogy1": "Hype är som en folkmassa som springer mot en butik. Du börjar också springa utan att veta varför. Ibland är det rea. Ibland är de längst fram de som säljer.",
+  "card2": "Kryptopriser har hög [[volatility|volatilitet]]. Ett mynt kan dubblas på en vecka och tappa 90 % nästa. Ofta säljer de som gjorde reklam för det först.",
+  "card3": "Vid en [[rug-pull|rug pull]] hypar skaparna av ett mynt upp det, samlar in köparnas pengar och försvinner sedan med dem. Priset faller till nästan noll, ofta inom några minuter.",
+  "story": {
+    "title": "Myntet som döptes efter en tv-serie",
+    "body": "I slutet av oktober 2021 lanserades ett nytt mynt som hette SQUID, döpt efter succéserien Squid Game, fast seriens skapare inte hade något med det att göra. Priset rusade från ungefär en cent till runt 2 800 amerikanska dollar fram till den 1 november. Men köparna märkte att de inte kunde sälja. Sedan försvann de anonyma skaparna med ungefär 3,38 miljoner dollar, och priset rasade till nästan noll inom några minuter.",
+    "question": "Vilka varningstecken kunde köparna ha upptäckt?",
+    "answer": "Skaparna var anonyma, myntet använde ett känt namn det inte hade rätt till, priset steg omöjligt snabbt, och köpare rapporterade att de inte kunde sälja. Om du inte kan ta dig ut är det ingen investering. Det är en fälla."
+  },
+  "adviceIntro": "En video om ett nytt mynt får miljontals visningar. Vilka rader skulle du inte följa?",
+  "advice": {
+    "l1": {
+      "text": "Lägg in alla dina besparingar. Man lever bara en gång!",
+      "why": "Lägg aldrig in mer än du har råd att förlora helt. Priser kan falla till noll."
+    },
+    "l2": {
+      "text": "Låna pengar av kompisar och köp mer nu.",
+      "why": "Om priset faller förlorar du mynten och är fortfarande skyldig pengarna."
+    },
+    "l3": {
+      "text": "Använd bara pengar som det inte skulle göra ont att förlora.",
+      "why": "Kryptopriser kan krascha. Att bara använda det du har råd att förlora skyddar dig."
+    },
+    "l4": {
+      "text": "Sälj aldrig, inte ens om det kraschar. Diamond hands!",
+      "why": "Sådana slagord håller kvar köparna medan de som gör reklam säljer. Gör din egen plan."
+    },
+    "l5": {
+      "text": "Kolla vem som gjorde myntet och om du faktiskt kan sälja det.",
+      "why": "Anonyma skapare och mynt som inte går att sälja är klassiska tecken på en rug pull."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "En kompis säger: ”Det här myntet går upp 50 % om dagen! Lägg in dina födelsedagspengar nu, innan det är för sent!”",
+      "all": {
+        "label": "Lägg in alla födelsedagspengar",
+        "before": "Du lägger alla dina födelsedagspengar på myntet.",
+        "what": "Två dagar senare sålde skaparna sina mynt och priset föll 95 %. Dina födelsedagspengar är nästan helt borta.",
+        "why": "När ett pris stiger så snabbt är det ofta hype, och de som startade den säljer till dem som kommer sent.",
+        "how": "Priset går bara upp så länge nya köpare fortsätter komma. När de slutar kan det kollapsa.",
+        "realLife": "Lägg aldrig in pengar du inte har råd att förlora, och aldrig för att någon säger ”nu eller aldrig”."
+      },
+      "little": {
+        "label": "Lägg in lite, bara för att testa",
+        "before": "Du lägger in en liten del av dina pengar.",
+        "what": "Priset kraschade och din lilla summa är nästan borta. Det gjorde mindre ont, men förlorad är den ändå.",
+        "why": "Att lägga mindre begränsar skadan, men det gör inte ett dåligt mynt bra.",
+        "how": "Även små köp ökar pengarna som tidiga säljare tar ut.",
+        "realLife": "Små belopp är klokt. Att kolla myntet först är klokare."
+      },
+      "research": {
+        "label": "Vänta och kolla myntet först",
+        "before": "Du kollar vem som gjorde myntet och om folk kan sälja det.",
+        "what": "Du hittade anonyma skapare och rapporter om att folk inte kan sälja. Du behöll dina pengar.",
+        "why": "Riktiga chanser försvinner inte på en dag. Att ta tid att kolla skyddar dig mot hype.",
+        "how": "Hype fungerar genom att stressa folk. Att sakta ner bryter tricket.",
+        "realLife": "Fråga: vem gjorde det, kan jag sälja det, och vad händer om det går till noll?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Ett mynt har gått upp 500 % den här veckan och alla pratar om det. Vad är det smarta draget?",
+    "a": "Köp nu innan du missar det",
+    "b": "Sakta ner och kolla vem som gjorde det och om du skulle kunna sälja det",
+    "c": "Köp, för om alla pratar om det måste det vara säkert",
+    "explanation": "FOMO och hype pressar dig att agera snabbt. Att sakta ner och kolla är det som skyddar dig."
+  },
+  "q2": {
+    "prompt": "Vad är en rug pull?",
+    "a": "Skapare hypar ett mynt, tar köparnas pengar och försvinner",
+    "b": "En vanlig liten prisnedgång",
+    "c": "Något som bara händer pyttesmå mynt som ingen hört talas om",
+    "explanation": "Vid en rug pull tar personerna bakom ett mynt ut pengarna och försvinner, och köparna står kvar med mynt som är nästan värdelösa."
+  },
+  "q3": {
+    "prompt": "Hur mycket ska du lägga i ett riskabelt mynt?",
+    "a": "Allt, för den största vinsten",
+    "b": "Låna lite extra, priset kommer ju att gå upp",
+    "c": "Bara så mycket som det inte skulle göra ont att förlora helt",
+    "explanation": "Kryptopriser kan falla till noll. Använd bara pengar du har råd att förlora, och låna aldrig för att köpa."
+  },
+  "misc": {
+    "fomoBuy": "”Om jag inte köper nu missar jag det för alltid.” Hype är gjord för att få dig att känna så. Riktiga chanser ger dig tid att kolla.",
+    "popularSafe": "”Om alla pratar om det måste det vara säkert.” Populärt är inte samma sak som säkert. Rug pulls behöver folkmassor.",
+    "normalDip": "”En rug pull är bara en vanlig nedgång.” Det är ett bedrägeri: skaparna tar pengarna och försvinner.",
+    "onlyBigCoins": "”Bara små okända mynt drabbas.” SQUID syntes i alla nyheter innan det kollapsade.",
+    "allIn": "”Satsa allt för den största vinsten.” Ju större insats, desto mer kan du förlora.",
+    "borrow": "”Det är okej att låna om priset går upp.” Det vet ingen. Om det faller är du fortfarande skyldig pengarna."
+  },
+  "t1": "Hype och FOMO är gjorda för att stressa dig. Sakta ner och kolla.",
+  "t2": "Använd bara pengar du kan förlora helt. Låna aldrig för att köpa.",
+  "t3": "Anonyma skapare och mynt som inte går att sälja är tecken på en [[rug-pull|rug pull]].",
+  "talk1": "Har du någon gång köpt något för att alla andra hade det? Hur gick det?",
+  "talk2": "Om du hade 50 euro, hur mycket skulle det kännas okej att förlora helt?"
+}

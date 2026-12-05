@@ -1,0 +1,86 @@
+{
+  "title": "Bedrägerispanaren",
+  "intro": "Meddelanden som ser äkta ut, ett i taget. Är det ett bedrägeri eller säkert?",
+  "start": "Starta",
+  "scam": "Bedrägeri",
+  "safe": "Verkar säkert",
+  "right": "Rätt!",
+  "wrong": "Inte den här gången.",
+  "itWasScam": "Det här var ett bedrägeri.",
+  "itWasSafe": "Det här var säkert.",
+  "next": "Nästa meddelande",
+  "count": "Meddelande {current} av {total}",
+  "done": "Du avslöjade {score} av {total} rätt.",
+  "again": "Spela igen",
+  "best": "Bästa: {score} av {total}",
+  "cardText": "Bedrägeri eller säkert? Testa din blick",
+  "channel": {
+    "sms": "Sms",
+    "email": "E-post",
+    "game": "Spelchatt",
+    "dm": "Privat meddelande",
+    "social": "Gruppinlägg"
+  },
+  "m": {
+    "parcel": {
+      "from": "Pakettjänst",
+      "text": "Ditt paket väntar. Betala en tullavgift på 1,99 € här inom 24 h: parcel-delivery-help.info",
+      "why": "En oväntad avgift, en tidsgräns och en konstig länk. Riktiga paketföretag berättar om avgifter i sin egen app eller på sin webbplats."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "Hämta 5000 gratismynt, bara i dag! Logga in med ditt spelkonto på free-skins-gift.net",
+      "why": "Gratis saker plus inloggning på en annan sida är hur konton stjäls. Logga bara in i spelet eller på dess officiella sida."
+    },
+    "library": {
+      "from": "Emma (klasskompis)",
+      "text": "Ses vi fortfarande klockan 4 på biblioteket?",
+      "why": "Ett vanligt meddelande från någon du känner, utan länk, utan pengar och utan brådska."
+    },
+    "update": {
+      "from": "Din plånboksapp",
+      "text": "Vi har släppt en uppdatering. Uppdatera appen från telefonens officiella appbutik.",
+      "why": "Ingen länk, inget att skriva in, och den skickar dig själv till den officiella butiken. Gå ändå dit på egen hand och inte via en länk."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "Jag gjorde 100 € till 5000 € på en vecka. Skicka 50 € till mig så visar jag hur.",
+      "why": "En främling som lovar enorma vinster och vill att du betalar först. Klassiskt."
+    },
+    "mum": {
+      "from": "Mamma (nytt nummer)",
+      "text": "Hej, min mobil gick sönder, det här är mitt nya nummer. Kan du snabbt skicka 50 € till mig? Ring inte, jag kan inte prata nu.",
+      "why": "Ett ”nytt nummer”, pengar i all hast och ”ring inte”. Ring det riktiga numret du redan har innan du gör något."
+    },
+    "sportsDay": {
+      "from": "Klassgruppen",
+      "text": "Påminnelse: idrottsdagen är på fredag. Ta med vattenflaska och bra skor!",
+      "why": "Bara information. Ingen länk, inga pengar, inget att logga in på."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Ovanlig inloggning upptäckt. Verifiera din plånbok genom att ange din återställningsfras på 12 ord inom 24 timmar, annars låses den.",
+      "why": "Ingen riktig tjänst frågar någonsin efter din återställningsfras. Tidsgränsen finns där för att skrämma dig."
+    },
+    "gg": {
+      "from": "Lagkompis",
+      "text": "gg! en runda till?",
+      "why": "Bara ett vänligt spelmeddelande. Ingenting begärs av dig."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "Grattis, du har vunnit en ny mobil! Betala bara 5 € i fraktavgift för att få den.",
+      "why": "Du kan inte vinna en tävling du inte var med i. ”Betala en liten avgift för att få ditt pris” är ett bedrägeri."
+    },
+    "card": {
+      "from": "Din bank",
+      "text": "En kortbetalning på 12,50 € på ett kafé godkändes. Om det inte var du, ring numret på baksidan av ditt kort.",
+      "why": "Ingen länk och ingen fråga om koder. Det säger åt dig att använda numret du redan har på ditt kort."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "Lätta pengar! Ta emot betalningar på ditt bankkonto, skicka dem vidare och behåll 10 %.",
+      "why": "Så flyttar kriminella stulna pengar genom ungas konton. Det är olagligt och ditt konto kan stängas."
+    }
+  }
+}

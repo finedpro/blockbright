@@ -1,0 +1,94 @@
+{
+  "title": "Tradingappar, hävstång och spel om pengar",
+  "hook": "En app visar: ”Handla med 100x hävstång! Gör 10 € till 1000 €!” Starka färger, konfetti och en nedräkning.",
+  "card1": "[[leverage|Hävstång]] betyder att handla med lånade pengar. Med 100x raderar en prisrörelse på 1 % emot dig allt du satt in.",
+  "analogy1": "Hävstång är som att gå på lina 100 gånger högre upp. En liten vingling som inte skulle spela någon roll nära marken blir ett fall från taket.",
+  "card2": "Vissa appar är byggda som spel, med konfetti, streaks och notiser. Det är gjort för att du ska fortsätta handla, eftersom det tjänar appen pengar på.",
+  "card3": "Kryptokasinon och spelsajter har ofta ingen licens och ingen ålderskontroll. Spel om pengar med krypto är fortfarande spel om pengar, och i längden vinner huset.",
+  "adviceIntro": "Kommentarer under en tradingvideo. Vilka skulle du inte följa?",
+  "advice": {
+    "l1": {
+      "text": "Använd maxhävstång. Det är så proffsen blir rika.",
+      "why": "Med hög hävstång raderar en pytteliten rörelse emot dig allt."
+    },
+    "l2": {
+      "text": "Handla aldrig med pengar som du behöver.",
+      "why": "Man kan förlora allt när man handlar."
+    },
+    "l3": {
+      "text": "Förlorat pengar? Vinn tillbaka dem med en större insats.",
+      "why": "Att jaga förluster är hur små förluster blir stora."
+    },
+    "l4": {
+      "text": "Stäng av notiser från tradingappar.",
+      "why": "Notiser är gjorda för att dra tillbaka dig."
+    },
+    "l5": {
+      "text": "Kryptokasinon är toppen, de kollar inte din ålder.",
+      "why": "Ingen ålderskontroll betyder oftast ingen licens och inget skydd."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "En tradingapp erbjuder dig en ”gratis bonus” på 50 mynt om du öppnar en affär med 100x hävstång just nu.",
+      "go": {
+        "label": "Öppna en 100x-affär med 20 mynt",
+        "before": "Du använder 20 övningsmynt med 100x hävstång.",
+        "what": "Priset rörde sig 1 % åt fel håll inom en minut. Dina 20 mynt raderades, och bonusen hade villkor som du inte kunde uppfylla.",
+        "why": "Med 100x är en rörelse på 1 % emot dig en förlust på 100 %.",
+        "how": "Appen stänger affären automatiskt när dina pengar är slut. Det kallas likvidering.",
+        "realLife": "Hävstång och bonusar är gjorda för att få dig att handla mer. Många länder begränsar dem för nybörjare."
+      },
+      "small": {
+        "label": "Prova 2x hävstång med 5 mynt",
+        "before": "Du använder 5 övningsmynt med 2x hävstång.",
+        "what": "Priset svängde ner och tillbaka upp. Du hamnade där du började, men det var stressigt att titta på.",
+        "why": "Lägre hävstång är mindre farligt, men det är fortfarande lånade pengar och svängningarna är dubbelt så stora.",
+        "how": "Med 2x raderar en rörelse på 50 % emot dig affären.",
+        "realLife": "Som nybörjare behöver du ingen hävstång alls."
+      },
+      "skip": {
+        "label": "Hoppa över och stäng appen",
+        "before": "Du struntar i erbjudandet.",
+        "what": "Du behöll alla dina mynt och drogs inte med av bonusen.",
+        "why": "”Gratis bonusar” med villkor finns för att få dig att ta risker.",
+        "how": "Appen tjänar pengar på avgifter för varje affär, vinst eller förlust.",
+        "realLife": "Om en app pressar dig att agera nu, ta ett steg tillbaka."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vad betyder 100x hävstång?",
+    "a": "En rörelse på 1 % emot dig kan radera allt du satt in",
+    "b": "Du vinner alltid 100 gånger mer",
+    "c": "Appen skyddar dig mot förluster",
+    "explanation": "Hävstång förstorar förluster lika mycket som vinster. Med 100x avslutar en pytteliten rörelse emot dig affären."
+  },
+  "q2": {
+    "prompt": "Varför använder vissa tradingappar konfetti, streaks och notiser?",
+    "a": "För att göra lärandet roligt",
+    "b": "För att du ska handla mer",
+    "c": "För att belöna smarta affärer",
+    "explanation": "Mer handel betyder mer avgifter för appen. Den spelliknande designen finns där för att du ska komma tillbaka."
+  },
+  "q3": {
+    "prompt": "Du förlorade mynt på ett spel. Vad är det smarta draget?",
+    "a": "Satsa mer för att vinna tillbaka det",
+    "b": "Sluta, acceptera förlusten och prata med någon",
+    "c": "Fortsätt, turen vänder",
+    "explanation": "Att jaga förluster gör dem oftast större. Att sluta och prata med någon är det starka draget."
+  },
+  "misc": {
+    "leverageWin": "”Hävstång betyder att vinna mer.” Du förlorar också många gånger snabbare.",
+    "leverageSafe": "”Appen skyddar mig.” Appen stänger bara din affär när pengarna är slut.",
+    "appCares": "”De vill att jag ska ha kul.” De vill att du ska handla mer, eftersom de tjänar pengar på det.",
+    "appReward": "”Konfetti betyder att jag gjorde en bra affär.” Appar firar affärer, inte bra beslut.",
+    "chaseLoss": "”Jag vinner tillbaka det med en större insats.” Att jaga förluster gör dem oftast större.",
+    "waitLuck": "”Turen kommer att vända.” Varje spel är separat. Oddsen är inte skyldiga dig en vinst."
+  },
+  "t1": "[[leverage|Hävstång]] förstorar förluster lika snabbt som vinster.",
+  "t2": "Appar som känns som spel är gjorda för att du ska fortsätta handla.",
+  "t3": "Spel om pengar med krypto är fortfarande spel om pengar. Jaga aldrig förluster.",
+  "talk1": "Vilka appar i våra mobiler försöker mest att få oss att komma tillbaka? Hur gör de det?",
+  "talk2": "Vem skulle du kunna prata med om spel eller trading någon gång började kännas som att det inte går att kontrollera?"
+}

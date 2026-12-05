@@ -1,0 +1,94 @@
+{
+  "title": "Lås på dina konton",
+  "hook": "En sexsiffrig inloggningskod från din kryptoapp dyker upp i mobilen. Du bad inte om den. En minut senare skriver en kompis konto: ”Hoppsan, jag skickade min kod till ditt nummer av misstag. Kan du skicka den till mig?”",
+  "card1": "Appar som förvarar mynt åt dig skyddas av ditt lösenord och ett andra steg, som kallas [[two-factor|tvåfaktorsautentisering]] (2FA): en kod från en app eller ett sms.",
+  "analogy1": "2FA är som en dörr med två lås. En tjuv som stjäl en nyckel kommer ändå inte in, om du inte själv lämnar över den andra nyckeln.",
+  "card2": "En engångskod är just den andra nyckeln. Alla som ber om den, även från en kompis konto, försöker ta sig in på ditt konto. Dela aldrig koder.",
+  "card3": "Använd ett långt, eget lösenord för varje konto och spara dem i en lösenordshanterare. Om en sajt läcker förblir de andra säkra.",
+  "adviceIntro": "En video delar ”säkerhetstips”. Vilka är dåliga?",
+  "advice": {
+    "l1": {
+      "text": "Använd samma starka lösenord överallt, så kommer du ihåg det.",
+      "why": "Om en sajt läcker är alla konton med det lösenordet öppna."
+    },
+    "l2": {
+      "text": "Slå på 2FA med en autentiseringsapp.",
+      "why": "En kod från en app är svårare att stjäla än ett sms."
+    },
+    "l3": {
+      "text": "Skicka din inloggningskod till supporten om de ber om den.",
+      "why": "Supporten behöver aldrig dina koder. Den som frågar försöker logga in som du."
+    },
+    "l4": {
+      "text": "Spara långa, olika lösenord i en lösenordshanterare.",
+      "why": "Den kommer ihåg dem, så du behöver aldrig återanvända ett."
+    },
+    "l5": {
+      "text": "Skriv lösenordet i din profiltext så att du inte glömmer det.",
+      "why": "Allt som är offentligt kan alla se."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "Din kompis konto skriver: ”Jag skickade min inloggningskod till dig av misstag, skicka den till mig!”",
+      "send": {
+        "label": "Skicka koden",
+        "before": "Du skickar de 6 siffrorna till det här kontot.",
+        "what": "”Kompisen” använde koden för att logga in på ditt appkonto och skickade iväg alla dina övningsmynt.",
+        "why": "Koden var din: någon höll på att logga in på ditt konto och behövde den.",
+        "how": "Koder skickas till din mobil just för att bara du ska ha dem.",
+        "realLife": "Dela aldrig en inloggningskod, vem som än frågar."
+      },
+      "call": {
+        "label": "Ring din kompis och kolla",
+        "before": "Du ringer din kompis innan du gör något.",
+        "what": "Din kompis säger att hen aldrig skickat något: kontot har hackats. Du behöll koden för dig själv.",
+        "why": "Att kolla på ett annat sätt var smart. Men du behöver aldrig dela en kod, så du kunde bara ha struntat i den.",
+        "how": "Bedragare använder ofta hackade konton från folk du känner, eftersom du litar på dem.",
+        "realLife": "Säg till din kompis att kontot är hackat, och byt ditt eget lösenord."
+      },
+      "change": {
+        "label": "Dela inte, och byt lösenord",
+        "before": "Du struntar i begäran och byter lösenord direkt.",
+        "what": "Någon hade ditt lösenord men kom inte förbi det andra låset. Nu är lösenordet nytt och de är utelåsta.",
+        "why": "En oväntad kod betyder att någon skrev in ditt lösenord och försökte logga in.",
+        "how": "2FA stoppade dem. Det nya lösenordet tar bort nyckeln de redan hade.",
+        "realLife": "En oväntad kod är en varning: byt lösenord direkt."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vad är 2FA?",
+    "a": "Ett andra steg, som en kod, utöver ditt lösenord",
+    "b": "Två lösenord för ett konto",
+    "c": "Något som bara banker använder",
+    "explanation": "2FA betyder något du vet (ditt lösenord) plus något du har (din mobil eller en app)."
+  },
+  "q2": {
+    "prompt": "Du får en inloggningskod som du inte bett om. Vad betyder det?",
+    "a": "Det är bara ett fel",
+    "b": "Någon kanske försöker logga in med ditt lösenord",
+    "c": "En kompis behöver den",
+    "explanation": "Oftast har någon skrivit in ditt lösenord. Dela inte koden, och byt lösenord."
+  },
+  "q3": {
+    "prompt": "Varför ha ett eget lösenord för varje konto?",
+    "a": "Om en sajt läcker förblir de andra säkra",
+    "b": "Det spelar ingen roll så länge det är starkt",
+    "c": "Så att du kan byta dem varje vecka",
+    "explanation": "Ett läckt lösenord testas direkt på andra sajter. Olika lösenord stoppar det."
+  },
+  "misc": {
+    "twoPasswords": "”2FA betyder två lösenord.” Det är ditt lösenord plus något du har, som din mobil.",
+    "onlyBanks": "”Bara banker använder 2FA.” De flesta appar erbjuder det. Slå på det där du kan.",
+    "codeGlitch": "”Slumpmässiga koder är fel.” Oftast försöker någon logga in med ditt lösenord.",
+    "codeShare": "”En kompis behöver min kod.” Ingen behöver någonsin din kod.",
+    "reuseOk": "”Ett starkt lösenord räcker överallt.” Om det läcker en gång är alla konton som använder det öppna.",
+    "pwChange": "”Poängen är att byta lösenord ofta.” Långa, olika lösenord är viktigare än att byta ofta."
+  },
+  "t1": "Slå på [[two-factor|2FA]], helst med en autentiseringsapp.",
+  "t2": "Dela aldrig en inloggningskod, vem som än frågar.",
+  "t3": "Använd långa, olika lösenord och spara dem i en lösenordshanterare.",
+  "talk1": "Vilka av familjens konton har 2FA påslaget?",
+  "talk2": "Vad skulle vi göra om ett av våra konton blev hackat?"
+}

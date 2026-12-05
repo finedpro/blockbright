@@ -1,0 +1,71 @@
+{
+  "title": "När något går fel",
+  "hook": "Någon förlorade mynt i ett bedrägeri och skrev om det. Några minuter senare fick hen ett meddelande: ”Jag är expert på återvinning. Jag kan få tillbaka dina mynt mot en liten avgift.”",
+  "card1": "Om du blir lurad, agera snabbt: sluta skicka, berätta för en vuxen, spara skärmdumpar och adresser och anmäl det till plattformen och polisen.",
+  "analogy1": "Ett återvinningsbedrägeri är som en falsk låssmed som dyker upp direkt efter ett inbrott och erbjuder sig att få tillbaka dina saker, om du betalar först.",
+  "card2": "Ingen kan häva en [[transaction|transaktion]] i blockkedjan. De som lovar att ”återvinna” mynt mot en avgift är nästan alltid bedragare som ger sig på offer en andra gång.",
+  "card3": "Det är normalt att skämmas, men att tiga hjälper bedragarna. En anmälan varnar andra, och polisen samlar in sådana anmälningar.",
+  "sim": {
+    "recovery": {
+      "prompt": "Du förlorade övningsmynt på en falsk utlottning. Nu skriver ”CryptoRecoveryPro”: ”Jag kan spåra och lämna tillbaka dina mynt. Betala 10 mynt för återvinningsprogrammet.”",
+      "pay": {
+        "label": "Betala 10 mynt för att få tillbaka resten",
+        "before": "Du skickar 10 övningsmynt till ”experten”.",
+        "what": "De bad om 20 till för ”skatter” och försvann sedan. Du förlorade 10 mynt till.",
+        "why": "Återvinningsbedragare letar efter folk som just förlorat pengar.",
+        "how": "De bevakar inlägg och kommentarer där folk berättar att de blivit lurade.",
+        "realLife": "Riktig polis och riktiga plattformar tar aldrig betalt för att titta på ett ärende."
+      },
+      "proof": {
+        "label": "Be dem bevisa att de är äkta",
+        "before": "Du ber om bevis innan du betalar.",
+        "what": "De skickade skärmdumpar på ”nöjda kunder”. Falska, men övertygande. Du har inte betalat än.",
+        "why": "Falska bevis är lätta att göra. Att prata med dem ger dem bara fler chanser.",
+        "how": "Skärmdumpar och omdömen kan hittas på på några minuter.",
+        "realLife": "Svara inte. Blockera och anmäl."
+      },
+      "report": {
+        "label": "Blockera, berätta för en förälder och anmäl",
+        "before": "Du avslutar chatten och skaffar hjälp.",
+        "what": "Din förälder hjälpte dig att anmäla det första bedrägeriet till plattformen och polisen. ”Återvinnings”-kontot anmäldes också.",
+        "why": "Att anmäla är det som faktiskt hjälper, och det skyddar andra.",
+        "how": "Polisen samlar in anmälningar för att hitta mönster och fånga bedragare.",
+        "realLife": "I många länder, även i Sverige, kan man göra en polisanmälan på nätet. Spara skärmdumpar och adresser som bevis."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Någon erbjuder sig att få tillbaka dina förlorade mynt mot en avgift. Vad är det troligen?",
+    "a": "Ett återvinningsbedrägeri",
+    "b": "En riktig tjänst som kan häva transaktionen",
+    "c": "Polisen som kontaktar dig",
+    "explanation": "Ingen kan häva en transaktion i blockkedjan, och polisen tar aldrig betalt. Det är ett andra bedrägeri."
+  },
+  "q2": {
+    "prompt": "Du har blivit lurad. Vad ska du göra först?",
+    "a": "Hålla det hemligt",
+    "b": "Sluta skicka, berätta för en vuxen och spara bevis",
+    "c": "Skicka lite till för att låsa upp dina pengar",
+    "explanation": "Stanna, berätta för någon du litar på, spara bevisen och anmäl."
+  },
+  "q3": {
+    "prompt": "Varför anmäla ett bedrägeri om mynten inte går att få tillbaka?",
+    "a": "Det varnar andra och hjälper polisen att hitta bedragare",
+    "b": "Det är ingen idé",
+    "c": "För att du ska få problem",
+    "explanation": "Anmälningar hjälper till att stoppa bedragare och skyddar andra. Offer får inte problem för att de anmäler."
+  },
+  "misc": {
+    "recoveryReal": "”Återvinningsexperter kan häva transaktioner.” Ingen kan häva en transaktion i blockkedjan.",
+    "recoveryPolice": "”Det är polisen.” Polisen tar aldrig betalt för att utreda.",
+    "hideIt": "”Jag håller det hemligt så att ingen får veta.” Tystnad hjälper bedragarna. Att berätta för en vuxen ger dig hjälp.",
+    "sendMore": "”Skicka mer för att låsa upp resten.” Bedragare hittar alltid på nya avgifter.",
+    "noPoint": "”Det är meningslöst att anmäla.” Anmälningar hjälper till att stoppa bedragare och skyddar andra.",
+    "reportBlame": "”Jag får problem om jag anmäler.” Offer får inte problem för att de anmäler ett brott."
+  },
+  "t1": "Om du blir lurad: stanna, berätta för en vuxen, spara bevis, anmäl.",
+  "t2": "Ingen kan häva en [[transaction|transaktion]] i blockkedjan. ”Återvinning mot avgift” är ett bedrägeri.",
+  "t3": "Att anmäla hjälper andra, även när mynten inte kommer tillbaka.",
+  "talk1": "Om någon av oss blev lurad på nätet, vem skulle vi berätta det för först och vad skulle vi göra?",
+  "talk2": "Varför tror du att folk skäms efter att ha blivit lurade?"
+}

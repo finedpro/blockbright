@@ -1,0 +1,78 @@
+{
+  "title": "Falska sidor och falska appar",
+  "hook": "Du söker efter din plånboksapp. Första träffen säger ”Officiell nedladdning av plånbok” och har en liten etikett ”Sponsrad”. Trycka på den?",
+  "card1": "Bedragare betalar för annonser och kopierar riktiga webbplatser och appar. Kopian ser rätt ut, men den stjäl det du skriver eller ber dig ”ansluta” och godkänna något.",
+  "analogy1": "En falsk sida är som en falsk butik med den riktiga butikens skylt. Allt ser likadant ut tills du betalar i kassan.",
+  "card2": "När en sida ber dig ansluta din [[wallet|plånbok]] och godkänna en begäran, läs den. Ett godkännande kan låta sidan flytta dina mynt senare, även efter att du lämnat den.",
+  "walk": {
+    "title": "Så stjäl en falsk plånboksapp mynt",
+    "f1": "Du söker på ”plånboksapp” och trycker på den översta annonsen.",
+    "f2": "Den öppnar en kopia av den riktiga sidan med en stor nedladdningsknapp.",
+    "f3": "Appen ser äkta ut och ber dig ”återställa” din plånbok med din [[seed-phrase|återställningsfras]].",
+    "f4": "Orden går direkt till bedragaren, som tömmer plånboken."
+  },
+  "card3": "Installera appar bara från telefonens officiella butik, och kolla utvecklarens namn och omdömen. Skriv in viktiga webbadresser själv eller använd ett bokmärke du sparat.",
+  "sim": {
+    "search": {
+      "prompt": "Du vill installera en plånboksapp. Sökningen visar en sponsrad träff ”WaIIet - Official” (med två stora i) och den vanliga träffen under.",
+      "ad": {
+        "label": "Tryck på den sponsrade träffen och installera",
+        "before": "Du installerar appen från annonsen.",
+        "what": "Appen bad dig återställa plånboken med återställningsfrasen. Inom några minuter var alla dina övningsmynt borta.",
+        "why": "Vem som helst kan köpa en annons, och namnet hade stora i i stället för små l.",
+        "how": "Tecken som ser likadana ut, som I och l eller 0 och O, får falska namn att se äkta ut.",
+        "realLife": "Installera inte plånböcker från annonser. Gå till den officiella butiken och kolla utvecklaren."
+      },
+      "check": {
+        "label": "Öppna annonsen, men titta på webbadressen först",
+        "before": "Du kollar adressfältet innan du gör något.",
+        "what": "Adressen var ”wallet-official-app.co”. Den såg konstig ut, så du lämnade sidan. Inget förlorat.",
+        "why": "Att kolla adressen är bra, men falska adresser kan se mycket övertygande ut.",
+        "how": "Bedragare registrerar namn som låter officiella, med små ändringar.",
+        "realLife": "Ännu säkrare: börja aldrig från en annons."
+      },
+      "store": {
+        "label": "Öppna appbutiken, sök där och kolla utvecklaren",
+        "before": "Du söker i den officiella butiken i stället.",
+        "what": "Du hittade den riktiga appen, med miljontals nedladdningar och rätt utvecklare. Dina mynt är säkra.",
+        "why": "Officiella butiker granskar appar, och utvecklarens namn och omdömen hjälper dig att upptäcka falska.",
+        "how": "Ibland tar sig falska appar in i butikerna också, därför spelar utvecklarens namn roll.",
+        "realLife": "Om du är osäker, hämta länken från plånbokens egen officiella webbplats."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "En sökannons säger ”Officiell nedladdning av plånbok”. Vad stämmer?",
+    "a": "Annonser högst upp är alltid officiella",
+    "b": "Vem som helst kan köpa en annons, så gå själv till den officiella butiken",
+    "c": "Om sidan har en låsikon är den säker",
+    "explanation": "Bedragare köper också annonser. Börja från den officiella butiken eller ett bokmärke du sparat."
+  },
+  "q2": {
+    "prompt": "En sida ber dig ansluta plånboken och godkänna en begäran. Vad ska du veta?",
+    "a": "Ett godkännande kan låta sidan flytta dina mynt senare",
+    "b": "Det är som att logga in, inget mer",
+    "c": "Godkännanden upphör när du stänger sidan",
+    "explanation": "Läs varje begäran. Godkännanden kan ge en sida lov att flytta dina mynt, och många gäller tills du tar bort dem."
+  },
+  "q3": {
+    "prompt": "En plånboksapp ber om din återställningsfras direkt efter installationen. Vad gör du?",
+    "a": "Skriver in den, appen behöver den",
+    "b": "Skriver bara in halva",
+    "c": "Stannar och kollar först att appen är äkta",
+    "explanation": "Skriv bara in din återställningsfras när du är säker på att appen är äkta och du återställer din egen plånbok."
+  },
+  "misc": {
+    "adOfficial": "”Annonser högst upp är officiella.” Vem som helst kan köpa en annons, även bedragare.",
+    "lockSafe": "”En låsikon betyder att det är säkert.” Låset betyder bara att anslutningen är krypterad. Falska sidor har det också.",
+    "connectHarmless": "”Att ansluta är bara att logga in.” Godkännanden kan ge en sida lov att flytta dina mynt.",
+    "approvalOnce": "”Godkännanden upphör när jag stänger sidan.” Många gäller tills du tar bort dem.",
+    "restoreNeeded": "”Appen behöver min återställningsfras för att fungera.” En ny plånbok skapar en egen. Skriv bara in din i en app du är säker på är äkta.",
+    "halfPhrase": "”Det är säkert att skriva halva frasen.” Hälften gör resten mycket lättare att gissa."
+  },
+  "t1": "Installera inte appar och öppna inte plånbokssidor från annonser.",
+  "t2": "Läs varje begäran innan du godkänner den i din [[wallet|plånbok]].",
+  "t3": "Använd den officiella butiken, kolla utvecklaren och skriv in adresser själv.",
+  "talk1": "Hur kollar vi att en app är den riktiga innan vi installerar den?",
+  "talk2": "Vilka viktiga webbplatser borde vi spara som bokmärken?"
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Hur en blockkedja håller räkningen",
+  "hook": "Du och dina kompisar har ett gemensamt häfte över vem som är skyldig vem godis. En dag suddar någon i smyg ut en rad. Hur skulle du någonsin märka det?",
+  "card1": "En [[blockchain|blockkedja]] är ett gemensamt register över varje [[transaction|transaktion]]. Tusentals datorer har samma kopia, så ingen enskild person kan ändra den i smyg.",
+  "analogy1": "Tänk dig ett klasshäfte där varje elev har en exakt kopia. Om någon ändrar sin kopia stämmer den inte längre med alla andras, och klassen bryr sig inte om den.",
+  "card2": "Transaktioner samlas i ett [[block|block]]. Varje nytt block är länkat till det föregående, som länkar i en kedja. Att ändra ett gammalt block skulle bryta varje länk efter det.",
+  "walk": {
+    "title": "Vad som händer när du skickar ett mynt",
+    "f1": "Du trycker på Skicka. Din plånbok signerar transaktionen med din [[private-key|privata nyckel]] för att bevisa att mynten är dina.",
+    "f2": "Transaktionen skickas ut i nätverket. Datorer kollar att signaturen stämmer och att du verkligen har mynten.",
+    "f3": "Kollade transaktioner packas i ett nytt block, som läggs till i slutet av kedjan.",
+    "f4": "Varje dator uppdaterar sin kopia. Transaktionen är nu registrerad för alltid, och vem som helst kan slå upp den."
+  },
+  "card3": "De flesta blockkedjor är offentliga. Vem som helst kan se vilka [[address|adresser]] som skickade mynt till vilka, och när. Ditt namn står inte där, men spåret finns kvar för alltid.",
+  "sim": {
+    "record": {
+      "prompt": "En kompis säger att hen har skickat 30 mynt till dig. Hen visar en skärmdump där det står ”Skickat!”.",
+      "trust": {
+        "label": "Lita på skärmdumpen",
+        "before": "Du ser skärmdumpen som bevis på att mynten skickats.",
+        "what": "Inga mynt kom någonsin. Skärmdumpen var redigerad.",
+        "why": "En skärmdump är bara en bild, och vem som helst kan ändra en bild.",
+        "how": "Beviset är själva blockkedjan, inte en bild av den. Varje riktig transaktion kan slås upp på en webbplats för blockutforskning.",
+        "realLife": "Godta aldrig en skärmdump som bevis på betalning. Kolla din egen plånbok eller en blockutforskare."
+      },
+      "wait": {
+        "label": "Vänta en stund och hoppas",
+        "before": "Du väntar och ser om något händer.",
+        "what": "Ingenting ändrades. Du vet fortfarande inte om hen skickade något.",
+        "why": "Att vänta ger dig inga fakta. Om transaktionen var äkta skulle posten redan finnas.",
+        "how": "De flesta blockkedjor bekräftar en transaktion på sekunder eller minuter, och du kan kolla statusen direkt.",
+        "realLife": "Vänta inte och gissa. Kolla."
+      },
+      "check": {
+        "label": "Leta efter transaktionen i din egen plånbok",
+        "before": "Du öppnar din plånbok och letar efter den inkommande transaktionen.",
+        "what": "Det finns ingen inkommande transaktion. Du fick veta det direkt, utan att bråka.",
+        "why": "Din plånbok läser det gemensamma registret. Om det inte finns i blockkedjan har det inte hänt.",
+        "how": "Plånböcker och blockutforskare visar varje transaktion till din adress, med tid och belopp.",
+        "realLife": "Din plånbok eller en blockutforskare visar sanningen. Skärmdumpar och löften gör det inte."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Varför är det så svårt att ändra en gammal transaktion i en blockkedja?",
+    "a": "Tusentals datorer har samma kopia, och blocken är länkade till varandra",
+    "b": "Ett starkt lösenord skyddar den",
+    "c": "Det är det inte: en admin kan radera fel",
+    "explanation": "Varje block är länkat till det föregående, och tusentals datorer har kopior. Att ändra det förflutna skulle betyda att ändra nästan alla samtidigt."
+  },
+  "q2": {
+    "prompt": "Vad kan vem som helst se i en offentlig blockkedja?",
+    "a": "Ingenting, krypto är helt privat",
+    "b": "Ditt namn och din hemadress",
+    "c": "Vilka adresser som skickade hur mycket till vilka, och när",
+    "explanation": "De flesta blockkedjor är offentliga register. De visar adresser, belopp och tider, så tänk efter innan du delar din adress."
+  },
+  "q3": {
+    "prompt": "En kompis visar en skärmdump som säger att hen har betalat dig. Vad är det riktiga beviset?",
+    "a": "Skärmdumpen",
+    "b": "Att transaktionen syns i din plånbok eller i en blockutforskare",
+    "c": "Din kompis ord",
+    "explanation": "Blockkedjan är det gemensamma registret. Finns transaktionen där har den hänt. Annars inte."
+  },
+  "misc": {
+    "passwordProtected": "”Ett starkt lösenord skyddar blockkedjan.” Det är inget lösenord, utan tusentals likadana kopior och länkade block.",
+    "adminDeletes": "”En admin kan radera fel.” Det finns ingen admin. När en transaktion är bekräftad kan ingen radera den.",
+    "fullyPrivate": "”Krypto är helt privat.” Transaktioner i de flesta blockkedjor är offentliga, och spåret finns kvar för alltid.",
+    "namesVisible": "”Mitt namn och min adress finns i blockkedjan.” Namn sparas inte där, men adresser och belopp gör det, och de kan ibland kopplas till personer.",
+    "screenshotProof": "”En skärmdump bevisar det.” Bilder är lätta att redigera. Beviset finns i blockkedjan.",
+    "friendWord": "”Om en kompis säger det så stämmer det.” Även ärliga kompisar gör misstag. Registret visar vad som verkligen hände."
+  },
+  "t1": "En [[blockchain|blockkedja]] är ett gemensamt register som tusentals datorer håller.",
+  "t2": "Blocken är länkade, så det förflutna kan inte ändras i smyg.",
+  "t3": "Kolla din plånbok eller en blockutforskare. Skärmdumpar är inget bevis.",
+  "talk1": "Var mer har folk ett gemensamt register som alla litar på, som en närvarolista i skolan eller en resultattavla i sport?",
+  "talk2": "Är det bra eller dåligt att vem som helst kan se transaktioner i blockkedjan? Varför?"
+}

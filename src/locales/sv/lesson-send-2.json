@@ -1,0 +1,71 @@
+{
+  "title": "Adressknep",
+  "hook": "Du vill skicka mynt till din kompis igen. I plånbokens historik finns en adress som börjar och slutar precis som hens. Kopiera den?",
+  "card1": "Bedragare skickar små belopp från [[address|adresser]] som ser likadana ut, så att de syns i din historik. Det kallas adressförgiftning. Om du kopierar från historiken kan du råka kopiera deras.",
+  "analogy1": "Det är som en falsk kontakt sparad som ”Mamma” med nästan samma nummer. En fel siffra, och samtalet går till en främling.",
+  "card2": "Hämta alltid adressen från källan: kompisens eget meddelande, mottagarskärmen i hens plånbok eller en kontakt som du själv sparat och kollat.",
+  "card3": "När beloppet spelar roll, kolla mer än de första och sista fyra tecknen, eftersom vissa kopior stämmer i båda ändar. Det hjälper att skicka ett litet test först.",
+  "sim": {
+    "history": {
+      "prompt": "Din historik visar två adresser: en som du betalade din kompis förra veckan, och en från i går som skickade dig ett pyttelitet 0,001 mynt som du inte minns. Båda börjar med ”bb1qx7” och slutar med ”9kd2”.",
+      "newest": {
+        "label": "Kopiera den senaste, den ligger överst",
+        "before": "Du kopierar den översta adressen och skickar 20 mynt.",
+        "what": "Du skickade 20 övningsmynt till bedragarens kopieradress. De är borta.",
+        "why": "Den lilla transaktionen var ett bete, för att få den falska adressen högst upp i din historik.",
+        "how": "Bedragare skapar adresser där de första och sista tecknen stämmer. Mitten är annorlunda.",
+        "realLife": "Kopiera aldrig en adress från historiken utan att kolla var den kom ifrån."
+      },
+      "compare": {
+        "label": "Jämför de första och sista tecknen",
+        "before": "Du kollar båda ändarna av varje adress.",
+        "what": "Båda stämmer. Du vet fortfarande inte vilken som är den rätta.",
+        "why": "Kopieradresser är gjorda för att klara precis den kollen.",
+        "how": "Att få några tecken i varje ände att stämma är lätt för en bedragares dator.",
+        "realLife": "När båda ändarna stämmer, kolla mitten också, eller hämta adressen på nytt."
+      },
+      "ask": {
+        "label": "Be din kompis skicka sin adress igen",
+        "before": "Du frågar din kompis direkt efter adressen.",
+        "what": "Din kompis skickade den. Den stämmer med förra veckans, inte gårdagens. Du skickade mynten säkert.",
+        "why": "Att få adressen från källan slår alla minnen och all historik.",
+        "how": "Den konstiga överföringen på 0,001 kom från en främling, inte från din kompis.",
+        "realLife": "Spara kollade kontakter i plånboken och strunta i små oväntade överföringar."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vad är adressförgiftning?",
+    "a": "Bedragare lägger in en adress som ser likadan ut i din historik",
+    "b": "Ett virus som förstör din plånbok",
+    "c": "När en blockkedja skadas",
+    "explanation": "Små överföringar från adresser som ser likadana ut försöker lura dig att senare kopiera fel adress."
+  },
+  "q2": {
+    "prompt": "Var är det säkrast att få en kompis adress ifrån?",
+    "a": "Från plånbokens historik",
+    "b": "Direkt från kompisen, eller från en kontakt du sparat och kollat",
+    "c": "Från en sökmotor",
+    "explanation": "Hämta den från källan varje gång, eller från en kontakt som du själv har kollat."
+  },
+  "q3": {
+    "prompt": "Du får 0,001 mynt från en adress du inte känner. Vad ska du göra?",
+    "a": "Skicka tillbaka det",
+    "b": "Strunta i det och kopiera aldrig den adressen",
+    "c": "Tacka, det är en gåva",
+    "explanation": "Små oväntade överföringar är ofta bete. Strunta i dem och svara inte."
+  },
+  "misc": {
+    "poisonVirus": "”Det är ett virus.” Adressförgiftning behöver inget virus. Den lurar dig bara att kopiera fel adress.",
+    "poisonBlock": "”Blockkedjan blir förgiftad.” Det är inget fel på blockkedjan. Bara din historik får en falsk post.",
+    "historyCopy": "”Det är säkert att kopiera från historiken.” Bedragare kan lägga in kopieradresser där.",
+    "searchAddr": "”Jag kan hitta adressen på nätet.” Sökresultat kan förfalskas. Fråga din kompis.",
+    "sendBack": "”Skicka tillbaka för att vara snäll.” Det är vad de vill: att svara lägger in deras adress i din historik igen.",
+    "smallGift": "”Det är en liten gåva.” Små oväntade överföringar är oftast bete."
+  },
+  "t1": "[[address|Adresser]] som ser likadana ut kan stämma i de första och sista tecknen.",
+  "t2": "Hämta adressen från källan, inte från historiken.",
+  "t3": "Strunta i små oväntade överföringar och spara kontakter som du har kollat.",
+  "talk1": "Har vi någon gång sparat fel telefonnummer eller mejladress? Hur märkte vi det?",
+  "talk2": "Hur skulle du kunna kolla en adress med en kompis på ett sätt som en bedragare inte kan förfalska?"
+}

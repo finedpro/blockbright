@@ -1,0 +1,23 @@
+{
+  "address": {"term": "adress", "definition": "En offentlig kod som identifierar en plånbok. Andra behöver den för att skicka mynt till dig."},
+  "wallet": {"term": "plånbok", "definition": "En app eller enhet som förvarar nycklarna till dina mynt och låter dig skicka och ta emot dem."},
+  "private-key": {"term": "privat nyckel", "definition": "En hemlig kod som bevisar att du äger mynten på en adress. Den som har den kan flytta dem."},
+  "seed-phrase": {"term": "återställningsfras", "definition": "12 eller 24 ord som kan återställa en plånbok och alla dess nycklar. Dela den aldrig med någon."},
+  "transaction": {"term": "transaktion", "definition": "En överföring av mynt från en adress till en annan, registrerad i blockkedjan."},
+  "fee": {"term": "avgift", "definition": "En liten betalning till nätverket för att hantera en transaktion."},
+  "irreversible": {"term": "oåterkallelig", "definition": "Går inte att ångra. En bekräftad kryptotransaktion kan inte avbrytas eller återbetalas."},
+  "blockchain": {"term": "blockkedja", "definition": "Ett gemensamt register över transaktioner som många datorer håller och som ingen kan ändra i smyg."},
+  "airdrop": {"term": "airdrop", "definition": "En gratis utdelning av mynt eller tokens till många plånböcker. Riktiga finns, men falska airdrops är ett vanligt knep för att få dig att ansluta din plånbok."},
+  "phishing": {"term": "nätfiske", "definition": "Ett knep där bedragare låtsas vara någon du litar på, ofta med ett falskt meddelande eller en falsk webbplats, för att stjäla dina lösenord eller din återställningsfras."},
+  "cryptocurrency": {"term": "kryptovaluta", "definition": "Digitala pengar som körs på ett nätverk av datorer i stället för en bank. Bitcoin var den första."},
+  "block": {"term": "block", "definition": "En samling transaktioner som läggs till i blockkedjan tillsammans. Varje block är länkat till det föregående."},
+  "exchange": {"term": "kryptobörs", "definition": "En plattform där folk köper och säljer kryptovalutor, ofta mot euro eller dollar. De flesta är bara för vuxna."},
+  "volatility": {"term": "volatilitet", "definition": "Hur mycket och hur snabbt ett pris går upp och ner. Kryptopriser är mycket volatila."},
+  "rug-pull": {"term": "rug pull", "definition": "Ett bedrägeri där skaparna av ett mynt samlar in köparnas pengar och sedan försvinner, så att myntet blir nästan värdelöst."},
+  "kyc": {"term": "kundkännedom (KYC)", "definition": "Identitetskontrollen som en licensierad plattform gör innan du får använda den, oftast med en id-handling."},
+  "token": {"term": "token", "definition": "Ett mynt som skapas ovanpå en befintlig blockkedja i stället för att ha en egen. Vem som helst kan skapa en på några minuter."},
+  "stablecoin": {"term": "stablecoin", "definition": "Ett mynt som försöker vara värt lika mycket som vanliga pengar, till exempel 1 euro eller 1 dollar."},
+  "confirmation": {"term": "bekräftelse", "definition": "Varje nytt block som läggs till efter blocket med din transaktion. Fler bekräftelser gör den svårare att ändra."},
+  "two-factor": {"term": "tvåfaktorsautentisering (2FA)", "definition": "Ett andra steg när du loggar in, till exempel en kod från en app, utöver ditt lösenord."},
+  "leverage": {"term": "hävstång", "definition": "Att handla med lånade pengar. Det gör både vinster och förluster många gånger större."}
+}

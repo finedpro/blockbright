@@ -1,0 +1,71 @@
+{
+  "title": "Alla mynt är inte likadana",
+  "hook": "En kompis säger: ”Det finns tusentals kryptovalutor. De är väl i princip alla bitcoin?”",
+  "card1": "Bitcoin var den första [[cryptocurrency|kryptovalutan]]. Sedan dess har tusentals andra dykt upp. Vissa har en egen [[blockchain|blockkedja]], andra är [[token|tokens]] som byggs ovanpå en befintlig.",
+  "analogy1": "Mynt och tokens är som ett lands pengar och presentkort. Pengarna fungerar överallt i landet. Ett presentkort använder samma system, men är bara så bra som butiken som gav ut det.",
+  "card2": "En [[stablecoin|stablecoin]] försöker alltid vara värd lika mycket som vanliga pengar, till exempel 1 euro eller 1 dollar. Den är bara så säker som företaget eller reglerna som håller den stabil.",
+  "card3": "Memecoins görs för skojs skull eller för hypen, ofta på några minuter. De flesta har ingen användning alls, och priset beror bara på hur mycket uppmärksamhet de får.",
+  "sim": {
+    "newcoin": {
+      "prompt": "En klasskompis visar dig en helt ny token som heter ”SchoolCoin” och säger att den är ”precis som bitcoin, fast tidigt”.",
+      "buy": {
+        "label": "Köp för 10 övningsmynt direkt",
+        "before": "Du byter 10 övningsmynt mot SchoolCoin.",
+        "what": "Nästa dag sålde skaparen allt. SchoolCoin är nu värdelös, och dina 10 övningsmynt är borta.",
+        "why": "Vem som helst kan göra en ny token på några minuter. ”Precis som bitcoin” är en slogan, inte ett faktum.",
+        "how": "Att skapa en token på en befintlig blockkedja tar några klick. Därför finns det tusentals.",
+        "realLife": "Att vara tidig spelar bara roll om myntet är äkta. De flesta nya tokens misslyckas."
+      },
+      "compare": {
+        "label": "Fråga hur den skiljer sig från bitcoin",
+        "before": "Du frågar vad som gör SchoolCoin speciell.",
+        "what": "Hen kan inte förklara, bara att den ”kommer att gå upp”. Du har inte förlorat något.",
+        "why": "Ett mynt behöver ett skäl att finnas. Om ingen kan säga vad det är till för är hypen det enda skälet.",
+        "how": "Bitcoin har ett eget nätverk som tusentals datorer håller igång. En ny token har ofta en enda skapare som äger en stor del av den.",
+        "realLife": "Om alla svar handlar om priset, var försiktig."
+      },
+      "research": {
+        "label": "Kolla vem som gjorde den, vad den är till för och vem som använder den",
+        "before": "Du kollar upp tokenen innan du bestämmer dig.",
+        "what": "Det visade sig att den gjordes i går av ett anonymt konto som äger det mesta. Du hoppade över den och behöll dina mynt.",
+        "why": "Några minuters kollande visade varningstecknen som hypen dolde.",
+        "how": "Blockutforskare visar när en token skapades och hur många plånböcker som har den.",
+        "realLife": "Innan du litar på ett nytt mynt, fråga: vem gjorde det, vad är det till för och vem använder det?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vad är en stablecoin?",
+    "a": "Ett mynt som försöker vara värt lika mycket som vanliga pengar",
+    "b": "Ett mynt som aldrig kan förlora i värde",
+    "c": "Ett annat namn för bitcoin",
+    "explanation": "En stablecoin försöker ligga kvar på till exempel 1 euro eller 1 dollar. Den är bara så säker som de som håller den stabil."
+  },
+  "q2": {
+    "prompt": "En helt ny token är ”precis som bitcoin, fast tidigt”. Vad stämmer?",
+    "a": "Att vara tidig betyder att du blir rik",
+    "b": "Vem som helst kan skapa en token på några minuter, så kolla den först",
+    "c": "En token på en stor blockkedja är lika säker som bitcoin",
+    "explanation": "Att göra en token är lätt och billigt. De flesta nya tokens misslyckas, så kolla vem som gjorde den och varför."
+  },
+  "q3": {
+    "prompt": "Vad avgör priset på en memecoin?",
+    "a": "Vad den kan användas till",
+    "b": "Mest uppmärksamhet och hype",
+    "c": "Skaparens löfte",
+    "explanation": "De flesta memecoins har ingen användning. Priset stiger och faller med uppmärksamheten."
+  },
+  "misc": {
+    "stableIsSafe": "”Stabil betyder att den aldrig kan gå fel.” En stablecoin är bara så säker som de som håller den stabil. Vissa har kollapsat.",
+    "stableIsBitcoin": "”En stablecoin är bitcoin.” Bitcoins pris rör sig mycket. Stablecoins försöker att inte röra sig.",
+    "earlyRich": "”Att vara tidig betyder att bli rik.” Tidigt lönar sig bara om myntet är äkta. De flesta nya tokens blir värdelösa.",
+    "sameAsBitcoin": "”På en stor blockkedja betyder säker.” Blockkedjan kan vara säker, men tokenen ovanpå kan ändå vara värdelös.",
+    "memeValue": "”Memecoins har en användning.” De flesta har ingen. Priset är bara uppmärksamhet.",
+    "memeGuaranteed": "”Skaparen garanterar priset.” Ingen kan garantera ett pris."
+  },
+  "t1": "Det finns tusentals mynt och [[token|tokens]]. De flesta liknar inte bitcoin alls.",
+  "t2": "En [[stablecoin|stablecoin]] försöker ligga på 1 euro eller 1 dollar, men är bara så säker som de som håller den stabil.",
+  "t3": "Innan du litar på ett nytt mynt, fråga vem som gjorde det, vad det är till för och vem som använder det.",
+  "talk1": "Varför tror du att så många nya mynt skapas varje dag?",
+  "talk2": "Vilka presentkort eller bonuspoäng använder vi hemma? På vilket sätt liknar de tokens?"
+}

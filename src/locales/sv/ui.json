@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Blockbright",
+    "tagline": "Lär dig hur krypto fungerar och hur du håller dig säker, innan det någonsin blir på riktigt.",
+    "footer": "För alla från 12 år. Inga konton. Ingenting lämnar din enhet.",
+    "betaTranslation": "Betaöversättning",
+    "skipToContent": "Hoppa till innehållet",
+    "publishedBy": "Utgiven av en privatperson",
+    "notAdvice": "Utbildning, inte finansiell rådgivning."
+  },
+  "nav": {
+    "home": "Lektioner",
+    "glossary": "Ordlista",
+    "settings": "Inställningar",
+    "about": "Om",
+    "start": "Börja lära dig",
+    "language": "Språk",
+    "wallet": "Plånbok"
+  },
+  "home": {
+    "title": "Din väg",
+    "intro": "Sju moduler, från vad pengar är till hur du skyddar dig mot bedrägerier. Allt använder övningsmynt, aldrig riktiga pengar.",
+    "module": "Modul {number}",
+    "start": "Starta",
+    "again": "Gör igen",
+    "comingSoon": "Kommer snart",
+    "done": "Klar: {score} av {total} rätt",
+    "openCount": "{open} av {total} öppna",
+    "openNow": "Öppen nu",
+    "continueTitle": "Ditt nästa block",
+    "startHere": "Börja här",
+    "lessonsDone": "{done}/{total} klara"
+  },
+  "modules": {
+    "m1": "Vad är pengar?",
+    "m2": "Blockkedjan",
+    "m3": "Plånböcker och nycklar",
+    "m4": "Skicka och ta emot",
+    "m5": "Bedrägerier",
+    "m6": "Risk och hype",
+    "m7": "Regler och ålder"
+  },
+  "lesson": {
+    "practiceCoins": "Bara övningsmynt. Ingenting här är riktiga pengar.",
+    "steps": {
+      "hook": "Situation",
+      "learn": "Lär dig",
+      "try": "Testa",
+      "check": "Kolla",
+      "remember": "Kom ihåg",
+      "before": "Uppvärmning",
+      "story": "Sann historia",
+      "advice": "Hitta felet"
+    },
+    "stepOf": "Steg {current} av {total}",
+    "next": "Nästa",
+    "back": "Tillbaka",
+    "finish": "Klar",
+    "backToLessons": "Tillbaka till lektionerna",
+    "analogy": "Tänk på det så här"
+  },
+  "sim": {
+    "why": "Varför?",
+    "whyTitle": "Vad det här gör",
+    "whatHappened": "Vad som hände",
+    "whyItHappened": "Varför",
+    "howItWorks": "Hur det fungerar",
+    "inRealLife": "I verkligheten",
+    "tellMeMore": "Berätta mer",
+    "showLess": "Visa mindre",
+    "rewind": "Prova ett annat val",
+    "whatIf": "Tänk om jag hade valt annorlunda?",
+    "youChose": "Du valde: {choice}",
+    "tone": {
+      "good": "Säkert val",
+      "warn": "Riskabelt val",
+      "bad": "Dyrt misstag"
+    },
+    "continue": "Fortsätt",
+    "you": "Du",
+    "friend": "Kompis",
+    "unknown": "Okänd"
+  },
+  "quiz": {
+    "question": "Fråga {current} av {total}",
+    "howSure": "Hur säker är du?",
+    "confidence": {
+      "unsure": "Osäker",
+      "fairly": "Ganska säker",
+      "certain": "Helt säker"
+    },
+    "check": "Kolla svaret",
+    "pickAnswer": "Välj ett svar först.",
+    "pickConfidence": "Berätta sedan hur säker du är.",
+    "correct": "Rätt.",
+    "notQuite": "Inte riktigt.",
+    "commonBelief": "Vanlig missuppfattning",
+    "next": "Nästa fråga",
+    "resultsTitle": "Dina resultat",
+    "score": "{score} av {total} rätt",
+    "sureButWrong": "{count, plural, =0 {Inga svar var säkra men fel. Bra bedömt.} one {1 svar var säkert men fel. Det är det du ska titta på igen.} other {# svar var säkra men fel. Det är dem du ska titta på igen.}}"
+  },
+  "remember": {
+    "title": "Kom ihåg",
+    "newTerms": "Nya ord i den här lektionen"
+  },
+  "term": {
+    "english": "Engelskt ord",
+    "close": "Stäng"
+  },
+  "glossary": {
+    "title": "Ordlista",
+    "intro": "Varje ord, med det engelska ordet du möter på riktiga plattformar.",
+    "search": "Sök på vilket språk som helst",
+    "empty": "Inga ord matchar din sökning."
+  },
+  "settings": {
+    "title": "Inställningar",
+    "language": "Språk",
+    "explainLevel": "Förklaringar",
+    "simple": "Enkel",
+    "simpleHint": "Kort och lätt. Bra för 12–13-åringar.",
+    "detailed": "Utförlig",
+    "detailedHint": "Mer djup. Öppnar ”Berätta mer” automatiskt.",
+    "progress": "Dina framsteg",
+    "progressNote": "Dina framsteg sparas bara i den här webbläsaren på den här enheten.",
+    "reset": "Nollställ mina framsteg",
+    "resetConfirm": "Ja, radera mina framsteg",
+    "resetCancel": "Avbryt",
+    "resetDone": "Dina framsteg har raderats."
+  },
+  "about": {
+    "title": "Om Blockbright",
+    "what": "Blockbright är en gratis lärapp som visar unga hur krypto fungerar och hur man håller sig säker. Den använder bara simuleringar: inga riktiga pengar, inga riktiga plånböcker, inga riktiga tokens.",
+    "notAdvice": "Blockbright är utbildning, inte finansiell rådgivning. Den säger aldrig åt dig att köpa, sälja eller behålla något. Riktiga kryptoplattformar kräver att du är minst 18 år.",
+    "privacyTitle": "Integritet",
+    "privacy": "Blockbright har inga konton och samlar inte in några personuppgifter. Dina framsteg och inställningar sparas bara i din egen webbläsare, och ingenting skickas någonstans. Om du rensar webbläsardata eller trycker på ”Nollställ mina framsteg” raderas de.",
+    "publisherTitle": "Utgivare",
+    "publisher": "Utgiven av en privatperson i Finland. Kontaktuppgifter läggs till före lanseringen.",
+    "noAds": "Ingen reklam, ingen spårning, inga tokens. Gratis för alltid."
+  },
+  "landing": {
+    "badge": "Gratis lektioner i kryptosäkerhet från 12 år",
+    "heroLead": "Krypto,",
+    "heroAccent": "block för block.",
+    "heroText": "Lär dig med övningsmynt hur krypto fungerar och hur du håller dig säker. Gör ett val, se vad som händer och ta reda på exakt varför.",
+    "ctaStart": "Starta första lektionen",
+    "ctaHow": "Så fungerar det",
+    "heroNote": "Ingen registrering · Ingen reklam · Ingenting lämnar din enhet",
+    "heroArtLabel": "Färgglada block i en kedja, där övningsmynt rör sig längs den",
+    "practiceBadge": "Övningsmynt",
+    "promises": {
+      "coin": {
+        "title": "Bara övningsmynt",
+        "text": "Varje plånbok, mynt och pris är en simulering. Ingenting är riktiga pengar."
+      },
+      "account": {
+        "title": "Inga konton",
+        "text": "Ingen registrering, ingen e-post, inget namn. Framstegen stannar i din egen webbläsare."
+      },
+      "ads": {
+        "title": "Ingen reklam, inga tokens",
+        "text": "Gratis för alltid. Ingen spårning, ingen token att köpa, ingen finansiell rådgivning."
+      },
+      "language": {
+        "title": "Ditt språk",
+        "text": "Finns på många språk. På alla språk utom engelska visas viktiga ord också på engelska."
+      }
+    },
+    "explainTitle": "Varje val får sin egen förklaring.",
+    "explainText": "Väljer du fel ser du vad som hände, varför, hur det fungerar och vad du ska göra i verkligheten. Sedan spolar du tillbaka och provar en annan väg.",
+    "stepsDesc": {
+      "hook": "En verklig situation på två meningar",
+      "learn": "Korta kort, en idé på varje",
+      "try": "En simulering med övningsmynt",
+      "check": "Ett quiz som frågar hur säker du är",
+      "remember": "Tre saker att minnas och nya ord"
+    },
+    "modulesTitle": "Sju block. En väg.",
+    "modulesText": "Cirka 20 minuter var, från vad pengar är till att känna igen ett bedrägeri.",
+    "parentsTitle": "Gjord för att ges till en 12-åring.",
+    "parentsText": "Inga konton och inga personuppgifter, så det finns inget att skriva under och inget som kan läcka. Utbildning, aldrig finansiell rådgivning, och inga länkar till börser.",
+    "parents1": "Inga konton och inga personuppgifter",
+    "parents2": "Ingen reklam, ingen spårning, inga tokens",
+    "parents3": "Fungerar på alla mobiler, även offline",
+    "finalTitle": "Starta ditt första block nu.",
+    "tryWallet": "Testa övningsplånboken"
+  },
+  "modulesDesc": {
+    "m1": "Byteshandel, tillit, knapphet och inflation",
+    "m2": "Block, hashar och en historia som ingen kan ändra i smyg",
+    "m3": "Adresser, privata nycklar, återställningsfraser, egen förvaring",
+    "m4": "Adresser, avgifter och varför ett skickat mynt aldrig kommer tillbaka",
+    "m5": "Falska airdrops, nätfiske, utlottningar och rug pulls",
+    "m6": "Volatilitet, FOMO och varför ingen kan lova avkastning",
+    "m7": "Varför krypto är från 18 år, vad KYC är, och skatter"
+  },
+  "results": {
+    "complete": "Modul {number} klar",
+    "correct": "rätta svar",
+    "rememberTitle": "Tre saker att komma ihåg"
+  },
+  "walkthrough": {
+    "tag": "Steg för steg",
+    "step": "Steg {current} av {total}",
+    "next": "Nästa steg",
+    "prev": "Föregående steg"
+  },
+  "story": {
+    "tag": "Det här hände på riktigt",
+    "reveal": "Visa svaret",
+    "sources": "Källor"
+  },
+  "advice": {
+    "tag": "Hitta det dåliga rådet",
+    "hint": "Tryck på varje rad som du tycker är ett dåligt eller farligt råd, och kolla sedan.",
+    "check": "Kolla mina val",
+    "isBad": "Dåligt råd.",
+    "isOk": "Bra råd.",
+    "score": "Du bedömde {right} av {total} rader rätt."
+  },
+  "beforeAfter": {
+    "title": "Snabb uppvärmning",
+    "intro": "Svara utifrån det du vet nu. Inga poäng än: i slutet ser du hur mycket du har lärt dig.",
+    "start": "Starta lektionen",
+    "before": "Före",
+    "after": "Efter"
+  },
+  "talk": {
+    "title": "Prata hemma",
+    "intro": "Fråga någon hemma. Det finns inga fel svar."
+  },
+  "review": {
+    "title": "Snabb repetition",
+    "intro": "Några frågor från tidigare lektioner. Att se dem igen senare hjälper dig att minnas.",
+    "done": "Klart! De här kommer tillbaka senare så att de fastnar.",
+    "nothing": "Inget att repetera just nu. Kom tillbaka om några dagar.",
+    "cardTitle": "Snabb repetition",
+    "cardText": "{count, plural, one {# fråga är redo igen} other {# frågor är redo igen}}"
+  },
+  "final": {
+    "title": "Slutprov",
+    "intro": "{count, plural, one {# fråga} other {# frågor}} från alla lektioner. Få 80 % för att få ditt kort med de gyllene reglerna.",
+    "notAllDone": "Du har klarat {done} av {total} lektioner. Du kan försöka ändå.",
+    "start": "Starta provet",
+    "passed": "Bra jobbat! Du kan de gyllene reglerna. Ha kortet någonstans där du ser det.",
+    "retry": "Nästan. Du behöver {need} rätt. Titta på lektionerna igen och försök en gång till.",
+    "again": "Gör provet igen",
+    "ready": "Alla lektioner klara. Redo när du är det.",
+    "anyTime": "Prova när du vill"
+  },
+  "rules": {
+    "title": "Gyllene regler",
+    "subtitle": "Sju regler som skyddar dina mynt",
+    "cardText": "Sju regler att skriva ut eller spara",
+    "footer": "Blockbright · Bara övning, inte finansiell rådgivning",
+    "print": "Skriv ut eller spara som PDF",
+    "printHint": "Välj ”Spara som PDF” i utskriftsfönstret för att ladda ner kortet.",
+    "r1": {
+      "title": "Din återställningsfras är bara din.",
+      "text": "Skriv den aldrig på en webbplats, i en chatt eller ett formulär, och visa den aldrig för någon, inte ens för ”support”."
+    },
+    "r2": {
+      "title": "Gratis pengar är en fälla.",
+      "text": "Ingen dubblar dina mynt. Utlottningar där du ska skicka eller ansluta först är bedrägerier."
+    },
+    "r3": {
+      "title": "Sakta ner när du känner dig pressad.",
+      "text": "Press, hemlighetsmakeri och nedräkningar är varningstecken. En riktig chans försvinner inte på tio minuter."
+    },
+    "r4": {
+      "title": "Kolla adressen, och kolla igen.",
+      "text": "Jämför de första och sista tecknen och skicka ett litet test först. En skickad transaktion är slutgiltig."
+    },
+    "r5": {
+      "title": "Använd bara det du har råd att förlora.",
+      "text": "Priser kan falla snabbt. Låna aldrig pengar för att köpa krypto."
+    },
+    "r6": {
+      "title": "Gå själv till källan.",
+      "text": "Skriv in sidans adress själv eller öppna den officiella appen. Lita inte på länkar i meddelanden."
+    },
+    "r7": {
+      "title": "Prata med någon du litar på.",
+      "text": "Innan ditt första riktiga steg, eller när något känns fel, fråga en förälder eller en annan vuxen du litar på."
+    }
+  },
+  "wallet": {
+    "title": "Övningsplånbok",
+    "intro": "Din egen låtsasplånbok. Övningsmynt är inget värda och lämnar aldrig den här enheten.",
+    "balanceShort": "{count, plural, one {Saldo: # mynt} other {Saldo: # mynt}}",
+    "balanceLabel": "Saldo i övningsmynt",
+    "lost": "{count, plural, one {# övningsmynt förlorat} other {# övningsmynt förlorade}}",
+    "safe": "Inga mynt förlorade",
+    "address": "Din adress",
+    "copy": "Kopiera adress",
+    "copied": "Kopierad",
+    "tab": {
+      "send": "Skicka",
+      "receive": "Ta emot",
+      "seed": "Återställningsfras",
+      "history": "Historik"
+    },
+    "pickFriend": "Välj en kompis, eller klistra in en adress du har fått.",
+    "addressField": "Adress",
+    "amount": "Belopp",
+    "fee": "Nätverksavgift",
+    "total": "Totalt",
+    "feeNote": "{count, plural, one {Varje sändning kostar en nätverksavgift på # mynt.} other {Varje sändning kostar en nätverksavgift på # mynt.}}",
+    "review": "Granska",
+    "reviewTitle": "Kolla innan du skickar",
+    "to": "Till",
+    "unknownAddress": "Inte en av dina kompisar",
+    "edit": "Ändra",
+    "confirm": "Skicka nu",
+    "irreversible": "Skickade mynt går inte att ta tillbaka. Jämför de första och sista tecknen med adressen du fick.",
+    "typoTip": "Tips: ändra ett tecken i Mias adress och försök skicka. Se vad som händer.",
+    "err": {
+      "address": "Det här ser inte ut som en övningsadress. De börjar med bb1 och är 30 tecken långa.",
+      "typo": "Den här adressen har ett skrivfel: kontrolltecknet stämmer inte. Många riktiga plånböcker upptäcker sådana fel, men inte alla, så kolla alltid själv också.",
+      "self": "Det där är din egen adress.",
+      "amount": "Ange ett helt antal mynt, minst 1.",
+      "funds": "Inte tillräckligt med mynt. Kom ihåg nätverksavgiften."
+    },
+    "receiveText": "För att få betalt ger du den andra personen din adress. Vem som helst kan skicka mynt dit, men bara dina nycklar kan flytta ut dem.",
+    "ask": "Be {name} om 10 mynt",
+    "seedWarn": "Det här är en övningsfras. I verkligheten: visa den aldrig för någon, skriv den aldrig på en webbplats och förvara den på papper, offline.",
+    "show": "Visa min övningsfras",
+    "hide": "Dölj den igen",
+    "pending": "Väntar på att nätverket bekräftar…",
+    "kind": {
+      "start": "Startmynt",
+      "reset": "Ny start",
+      "lesson": "Förlorat i en lektion: {title}",
+      "receive": "Från {name}",
+      "send": "Skickat till {name}"
+    },
+    "reset": "Börja om med 100 mynt",
+    "resetConfirm": "Börja om? Ditt saldo går tillbaka till 100 övningsmynt.",
+    "resetYes": "Ja, börja om",
+    "cancel": "Avbryt"
+  },
+  "read": {
+    "start": "Läs upp",
+    "stop": "Sluta läsa upp"
+  }
+}

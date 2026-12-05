@@ -1,0 +1,94 @@
+{
+  "title": "Nycklar, inte mynt",
+  "hook": "Du laddar ner en plånboksapp. Den visar 12 slumpade ord och säger: ”Skriv ner de här. Den som har orden kan ta dina mynt.” Vänta, vadå?",
+  "card1": "En [[wallet|plånbok]] innehåller egentligen inga mynt. Mynten finns registrerade i [[blockchain|blockkedjan]]. Plånboken har nycklarna som låter dig flytta dem.",
+  "analogy1": "Din privata nyckel är som nyckeln till en brevlåda av glas på en livlig gata. Alla ser brevlådan och kan släppa ner mynt i den, men bara nyckeln öppnar den.",
+  "card2": "Din [[seed-phrase|återställningsfras]] är en säkerhetskopia av alla dina nycklar. Om du tappar mobilen får du tillbaka plånboken med de 12 eller 24 orden. Om någon annan får tag på dem får de dina mynt.",
+  "card3": "I vissa appar förvarar ett företag nycklarna åt dig, ungefär som en bank. Det är enklare, men du måste lita på företaget. Med en egen plånbok har du nycklarna själv, och ingen kan hjälpa dig om du tappar bort dem.",
+  "adviceIntro": "Någon i ett forum delar tips om hur man förvarar en återställningsfras säkert. Vilka tips är dåliga?",
+  "advice": {
+    "l1": {
+      "text": "Ta ett foto av den så att du inte tappar bort den.",
+      "why": "Foton säkerhetskopieras till molnet och kan hackas eller hittas. Använd papper, förvarat offline."
+    },
+    "l2": {
+      "text": "Skriv den på papper och förvara det på ett säkert ställe hemma.",
+      "why": "Papper kan inte hackas. Vissa har en andra kopia på ett annat säkert ställe."
+    },
+    "l3": {
+      "text": "Mejla den till dig själv så har du den alltid.",
+      "why": "Mejlkonton hackas. Allt som finns på nätet kan läcka."
+    },
+    "l4": {
+      "text": "Skriv aldrig in den på en webbplats, även om den ser officiell ut.",
+      "why": "Du skriver bara in den i själva plånboksappen, när du återställer plånboken."
+    },
+    "l5": {
+      "text": "Dela den med en kompis så att ni har hälften var.",
+      "why": "En halv fras är mycket lättare att gissa, och nu är du beroende av någon annan."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Din nya plånboksapp visar din återställningsfras på 12 ord och ber dig spara den.",
+      "screenshot": {
+        "label": "Ta en skärmdump",
+        "before": "Du sparar orden som en bild i mobilen.",
+        "what": "Månader senare hade ett spel du installerat skadlig kod som läste dina bilder. Dina övningsmynt togs.",
+        "why": "Skärmdumpar hamnar i bildbibliotek och molnbackuper som andra appar och hackare kan nå.",
+        "how": "Vissa skadliga appar letar efter återställningsfraser i bilder. Det räcker med en bild.",
+        "realLife": "Spara aldrig din återställningsfras som foto, skärmdump, anteckning eller meddelande."
+      },
+      "later": {
+        "label": "Hoppa över och gör det senare",
+        "before": "Du hoppar över säkerhetskopian tills vidare.",
+        "what": "En vecka senare gick mobilen sönder. Utan orden går plånboken inte att återställa, och övningsmynten är förlorade.",
+        "why": "Återställningsfrasen är den enda säkerhetskopian. Inget företag kan återställa den åt dig.",
+        "how": "Din egen plånbok har ingen ”glömt lösenordet”-knapp. Nycklarna finns bara i din enhet och i återställningsfrasen.",
+        "realLife": "Skriv ner återställningsfrasen direkt, innan du lägger in några mynt."
+      },
+      "paper": {
+        "label": "Skriv den på papper och förvara den säkert hemma",
+        "before": "Du skriver av de 12 orden på papper, i rätt ordning.",
+        "what": "En vecka senare gick mobilen sönder. Du skrev in de 12 orden i en ny mobil, och plånboken kom tillbaka.",
+        "why": "Papper är offline, så det kan inte hackas, och med det kan du återställa plånboken.",
+        "how": "Samma ord skapar alltid samma nycklar, i vilken kompatibel plånbok som helst.",
+        "realLife": "Förvara papperet på ett säkert och privat ställe, och kolla att du skrev av varje ord rätt."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Var finns dina mynt egentligen?",
+    "a": "Inne i din mobil",
+    "b": "I blockkedjan. Plånboken har nycklarna för att flytta dem",
+    "c": "Hos plånboksföretaget",
+    "explanation": "Mynten finns i blockkedjan. Din plånbok har de privata nycklarna som låter dig flytta dem."
+  },
+  "q2": {
+    "prompt": "Du tappar mobilen med din egen plånbok. Vad ger dig tillbaka mynten?",
+    "a": "Appens support kan återställa den",
+    "b": "Din återställningsfras, inskriven i en plånbok på en ny enhet",
+    "c": "Mobilens lösenord",
+    "explanation": "Återställningsfrasen är säkerhetskopian av alla dina nycklar. Förvara den säkert och offline, och skriv bara in den i plånboksappen när du återställer den."
+  },
+  "q3": {
+    "prompt": "Vilket är det bästa sättet att förvara en återställningsfras?",
+    "a": "Som foto, så länge mobilen har lås",
+    "b": "I en anteckningsapp eller en molnfil",
+    "c": "Nedskriven på papper, på ett säkert och privat ställe",
+    "explanation": "Papper som förvaras offline kan inte hackas. Spara aldrig frasen som foto, anteckning eller meddelande."
+  },
+  "misc": {
+    "coinsInPhone": "”Mynten finns i min mobil.” Mobilen har bara nycklar. Mynten finns registrerade i blockkedjan.",
+    "coinsAtCompany": "”Plånboksföretaget förvarar mina mynt.” Med en egen plånbok förvarar inget företag dem. Posten finns i blockkedjan.",
+    "supportReset": "”Supporten kan återställa min plånbok.” Ingen kan återställa din egen plånbok. Bara återställningsfrasen kan det.",
+    "passwordRestores": "”Mobilens lösenord ger mig tillbaka den.” Det lösenordet låser bara upp mobilen. Återställningsfrasen återställer plånboken.",
+    "photoSafe": "”Ett foto är säkert om mobilen är låst.” Foton säkerhetskopieras och delas med appar. Papper offline är säkrare.",
+    "cloudNote": "”En anteckningsapp eller molnfil räcker.” Allt på nätet kan läcka eller hackas."
+  },
+  "t1": "En [[wallet|plånbok]] har nycklar. Mynten finns i [[blockchain|blockkedjan]].",
+  "t2": "Din [[seed-phrase|återställningsfras]] är säkerhetskopian av allt. Skriv den på papper och förvara den offline.",
+  "t3": "Ingen kan återställa din egen plånbok åt dig. Om ett företag har nycklarna måste du lita på det företaget.",
+  "talk1": "Var hemma skulle det finnas ett säkert och privat ställe att förvara något viktigt på papper?",
+  "talk2": "Skulle du hellre ha nycklarna själv eller låta ett företag ha dem? Vilka är för- och nackdelarna?"
+}

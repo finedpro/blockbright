@@ -1,0 +1,71 @@
+{
+  "title": "Ålder, regler och riktiga plattformar",
+  "hook": "Du är 14 och vill testa en riktig kryptoapp. Den frågar efter ditt födelsedatum och ett foto på din id-handling. En kompis säger: ”Använd bara din mammas konto.”",
+  "card1": "De flesta riktiga kryptoplattformar, så kallade [[exchange|kryptobörser]], tar bara emot vuxna (18+). Innan du kan köpa något kollar de vem du är. Det kallas [[kyc|kundkännedom]].",
+  "analogy1": "En identitetskontroll är som att visa legitimation på banken eller när man tecknar ett mobilabonnemang. Lite jobbigt, men det gör det svårare för kriminella att gömma stulna pengar.",
+  "card2": "Att använda någon annans konto bryter mot plattformens regler. Kontot kan frysas med pengarna kvar, och ägaren ansvarar för allt som görs med det.",
+  "card3": "I många länder, även i Sverige och Finland, kan vinster från krypto beskattas. Det är ännu ett skäl att göra det öppet, tillsammans med en vuxen som kan reglerna.",
+  "sim": {
+    "account": {
+      "prompt": "En kompis säger: ”Inte 18 än? Öppna bara ett konto med din mammas legitimation. Hon märker inget.”",
+      "borrow": {
+        "label": "Använd mammas legitimation utan att fråga",
+        "before": "Du registrerar dig med din mammas uppgifter.",
+        "what": "Plattformen märkte ovanlig aktivitet och frös kontot. Din mamma fick ett mejl om det, och pengarna satt fast.",
+        "why": "Ett konto tillhör den vars legitimation användes. Att använda någons legitimation utan lov bryter mot reglerna och mot hens förtroende.",
+        "how": "Plattformar håller utkik efter tecken på att det inte är ägaren som använder kontot, och kan frysa det.",
+        "realLife": "Använd aldrig någon annans identitet, inte ens någon i familjen. Det kan ställa till riktiga problem för er båda."
+      },
+      "noCheck": {
+        "label": "Hitta en app som inte frågar om ålder",
+        "before": "Du letar efter en plattform utan kontroller.",
+        "what": "Du hittade en, men den hade ingen licens, ingen support och fruktansvärda omdömen. Övningsmynten du satte in gick inte att ta ut.",
+        "why": "Plattformar som hoppar över kontroller hoppar ofta över andra regler också, som att hålla dina pengar säkra.",
+        "how": "Licensierade plattformar i EU måste följa regler, bland annat att kontrollera identitet. De som inte gör det är riskabla.",
+        "realLife": "Ingen id-kontroll är ett varningstecken, inte en fördel."
+      },
+      "talk": {
+        "label": "Prata med en förälder och fortsätt öva här",
+        "before": "Du berättar för en förälder vad du vill testa.",
+        "what": "Din förälder blev glad att du frågade. Ni kom överens om att du fortsätter lära dig med övningsmynt och att ni tittar på det tillsammans när du är äldre.",
+        "why": "En vuxen kan hjälpa dig förstå reglerna, och du slipper bryta mot dem.",
+        "how": "Om du lär dig med övningsmynt först känner du redan till fällorna när du börjar på riktigt.",
+        "realLife": "När det är dags, börja tillsammans med en vuxen, på en licensierad plattform och bara med ett litet belopp."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Varför ber riktiga kryptobörser om din id-handling?",
+    "a": "För att kolla vem du är och göra brott svårare",
+    "b": "Bara för att sälja dina uppgifter",
+    "c": "De måste inte: det är frivilligt om man frågar snällt",
+    "explanation": "Licensierade plattformar i många länder, även i EU, måste kontrollera identiteten för att motverka penningtvätt och bedrägerier."
+  },
+  "q2": {
+    "prompt": "Du är under 18 och vill använda en riktig kryptobörs. Vad är rätt drag?",
+    "a": "Använd en förälders legitimation och var försiktig",
+    "b": "Prata med en förälder, öva med övningsmynt och vänta tills du får",
+    "c": "Hitta en app utan ålderskontroll",
+    "explanation": "De flesta kryptobörser är för vuxna. Att först lära sig med övningsmynt och en vuxen du litar på är det säkra sättet."
+  },
+  "q3": {
+    "prompt": "Kan vinster från krypto beskattas?",
+    "a": "Nej, krypto är skattefritt",
+    "b": "Bara när du växlar tillbaka mynten till euro",
+    "c": "Ja, i många länder, även i Sverige och Finland",
+    "explanation": "Skatteregler skiljer sig mellan länder, men kryptovinster beskattas ofta. Det är ännu ett skäl att göra det öppet tillsammans med en vuxen."
+  },
+  "misc": {
+    "sellData": "”De vill bara sälja mina uppgifter.” Identitetskontroller krävs enligt lag i många länder för att motverka brott och bedrägerier.",
+    "optional": "”Id-kontroller är frivilliga.” Licensierade plattformar måste kontrollera identiteten. De som inte gör det är ett varningstecken.",
+    "parentId": "”Det är okej att använda en förälders legitimation om jag är försiktig.” Det bryter mot reglerna, och kontot kan frysas och ägaren hållas ansvarig.",
+    "noCheckApp": "”En app utan ålderskontroll är ett bra val.” Inga kontroller betyder oftast inget skydd för dig heller.",
+    "taxFree": "”Krypto är skattefritt.” I många länder, även i Sverige och Finland, kan kryptovinster beskattas.",
+    "onlyCash": "”Skatt spelar bara roll när jag tar ut i euro.” Reglerna skiljer sig mellan länder, och att byta ett mynt mot ett annat kan också räknas."
+  },
+  "t1": "De flesta riktiga kryptobörser är för vuxna (18+) och kollar din id-handling.",
+  "t2": "Använd aldrig någon annans konto eller legitimation, inte ens någon i familjen.",
+  "t3": "Kryptovinster kan beskattas. När det är dags, börja med en vuxen och en licensierad plattform.",
+  "talk1": "Vilka regler vill vår familj ha för pengaappar och betalningar på nätet?",
+  "talk2": "När du är tillräckligt gammal, hur skulle du vilja ta första steget, och vem skulle du fråga?"
+}

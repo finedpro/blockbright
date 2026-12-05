@@ -1,0 +1,71 @@
+{
+  "title": "Avgifter och väntan",
+  "hook": "Du skickar mynt och din plånbok visar ”Väntar”. Tio minuter senare står det fortfarande väntar. Har något gått fel?",
+  "card1": "Varje [[transaction|transaktion]] betalar en [[fee|avgift]] till datorerna som lägger till den i ett [[block|block]]. Avgiften går till nätverket, inte till personen du betalar.",
+  "analogy1": "En upptagen blockkedja är som en buss med begränsat antal platser. När många vill åka får de som erbjuder mer kliva på först. Låga avgifter kan vänta på nästa buss.",
+  "card2": "Varje nytt block som läggs till efter blocket med din transaktion är en [[confirmation|bekräftelse]]. Ju fler bekräftelser, desto svårare att ändra. Butiker väntar ofta på några innan de räknar en betalning som klar.",
+  "card3": "Avgifterna ändras beroende på hur upptaget nätverket är. Titta på avgiften din plånbok visar innan du skickar. Vissa nätverk är billiga, andra kan vara dyra.",
+  "sim": {
+    "busy": {
+      "prompt": "Du vill skicka 5 övningsmynt till en kompis, men nätverket är väldigt upptaget. Din plånbok erbjuder tre avgiftsnivåer.",
+      "lowest": {
+        "label": "Välj lägsta möjliga avgift",
+        "before": "Du betalar den minsta avgiften och väntar.",
+        "what": "Din transaktion väntade i timmar innan den gick igenom. Din kompis fick också vänta.",
+        "why": "En låg avgift ställer dig sist i kön när nätverket är upptaget.",
+        "how": "Datorerna som bygger block väljer oftast de transaktioner som betalar mest.",
+        "realLife": "Om det inte är bråttom går det bra med en låg avgift. Om det är bråttom, betala den vanliga avgiften."
+      },
+      "normal": {
+        "label": "Välj den vanliga (rekommenderade) avgiften",
+        "before": "Du betalar avgiften som din plånbok föreslår.",
+        "what": "Din transaktion bekräftades inom några minuter, och du betalade en rimlig avgift.",
+        "why": "Plånböcker föreslår en avgift utifrån hur upptaget nätverket är just nu.",
+        "how": "Din transaktion kom med i ett av de närmaste blocken eftersom avgiften låg i nivå med de andras.",
+        "realLife": "Den rekommenderade avgiften är oftast rätt val."
+      },
+      "again": {
+        "label": "Den har fastnat, så skicka igen med högre avgift",
+        "before": "Du skickar 5 mynt till medan den första fortfarande väntar.",
+        "what": "Till slut gick båda transaktionerna igenom. Din kompis fick 10 mynt i stället för 5, och du betalade två avgifter.",
+        "why": "En väntande transaktion är oftast inte förlorad. Att skicka igen kan betyda att du betalar dubbelt.",
+        "how": "Vissa plånböcker kan snabba upp eller avbryta en väntande transaktion på rätt sätt. Att skicka en ny är inte samma sak.",
+        "realLife": "Om något väntar, vänta och kolla det i en blockutforskare innan du gör något annat."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vem får nätverksavgiften?",
+    "a": "Personen du skickar mynt till",
+    "b": "Nätverket som hanterar transaktionen",
+    "c": "Alltid plånboksappen",
+    "explanation": "Nätverksavgifter går till datorerna som lägger till block. Vissa appar lägger till en egen avgift ovanpå, och den ska de visa dig."
+  },
+  "q2": {
+    "prompt": "Din transaktion har väntat länge. Vad är det bästa första steget?",
+    "a": "Skicka den igen",
+    "b": "Vänta och kolla den i en blockutforskare",
+    "c": "Anta att den är förlorad och be kompisen skicka tillbaka",
+    "explanation": "Väntar betyder oftast bara att den står i kö. Kolla innan du gör något som kan få dig att betala dubbelt."
+  },
+  "q3": {
+    "prompt": "Vad är en bekräftelse?",
+    "a": "Ett nytt block som läggs till efter blocket med din transaktion",
+    "b": "Ett mejl från din plånboksapp",
+    "c": "Att din kompis säger att hen fick mynten",
+    "explanation": "Varje nytt block ovanpå gör din transaktion svårare att ändra. Därför väntar butiker på bekräftelser."
+  },
+  "misc": {
+    "feeToReceiver": "”Avgiften går till den jag betalar.” Den går till nätverket som hanterar transaktionen.",
+    "feeToApp": "”Plånboksappen behåller avgiften.” Nätverksavgifter går till datorerna som lägger till block. Om en app lägger till en egen avgift ska den visa den.",
+    "sendAgain": "”Skicka bara igen.” Den första är troligen fortfarande på väg. Du kan få betala dubbelt.",
+    "pendingLost": "”Väntar betyder förlorad.” Oftast står den bara i kö.",
+    "confirmEmail": "”En bekräftelse är ett mejl.” Det är ett nytt block i kedjan.",
+    "confirmFriend": "”Min kompis bekräftar den.” Bara nätverket bekräftar en transaktion."
+  },
+  "t1": "Varje [[transaction|transaktion]] betalar en [[fee|avgift]] till nätverket.",
+  "t2": "När nätverket är upptaget betalar du mer eller väntar längre.",
+  "t3": "Väntar betyder inte förlorad. Kolla innan du skickar igen.",
+  "talk1": "Var mer betalar folk extra för att det ska gå fortare, som expressleverans?",
+  "talk2": "Skulle du hellre betala mer eller vänta längre? När spelar det roll?"
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Vad gör pengar till pengar?",
+  "hook": "Din klass bestämmer sig för att använda kapsyler som pengar på skolans marknad. Plötsligt köper en kapsyl en kaka. Men varför skulle någon ta emot en kapsyl?",
+  "card1": "Pengar fungerar för att folk litar på dem och är överens om att använda dem. Bra pengar är lätta att bära, lätta att dela, svåra att förfalska, och folk tror att de är värda något även i morgon.",
+  "analogy1": "Pengar är som poäng i ett spel. Poäng betyder bara något så länge alla spelar efter samma regler. Om spelarna slutar tro på poängen slutar de vara värda något.",
+  "card2": "En [[cryptocurrency|kryptovaluta]] är digitala pengar som ingen bank eller stat sköter. I stället håller ett nätverk av datorer reda på vem som äger vad i en [[blockchain|blockkedja]].",
+  "card3": "Ett kryptopris är helt enkelt vad folk är villiga att betala just nu. Det ändras hela tiden, ibland mycket på en dag. Det kallas [[volatility|volatilitet]].",
+  "story": {
+    "title": "Kryptovärldens två mest kända pizzor",
+    "body": "Den 22 maj 2010 betalade en programmerare i Florida som heter Laszlo Hanyecz 10 000 bitcoin för två pizzor. Det var första gången man känner till att någon köpte något på riktigt med bitcoin. Då var mynten värda ungefär 41 amerikanska dollar. Flera år senare var samma 10 000 bitcoin värda hundratals miljoner dollar, och ibland mer än en miljard.",
+    "question": "Var det en dålig affär?",
+    "answer": "Inte då. Ingen visste vad som skulle hända, och köpet hjälpte till att visa att bitcoin kunde fungera som pengar. Den riktiga lärdomen: kryptopriser kan röra sig enormt åt båda hållen, och ingen kan veta åt vilket håll i förväg."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "På skolmarknaden erbjuder en klasskompis dig 20 av sina nya ”KlassMynt” för din mobilladdare. Hen säger att KlassMynt är värda mycket nästa vecka.",
+      "accept": {
+        "label": "Byt laddaren mot 20 KlassMynt",
+        "before": "Du ger bort din laddare och får 20 KlassMynt.",
+        "what": "Nästa vecka vill nästan ingen ha KlassMynt. Du kan inte köpa något med dem, och din laddare är borta.",
+        "why": "Något är bara värt det andra ger dig för det. Ett löfte om att det ”kommer att vara värt mycket” är inget värde.",
+        "how": "Pengar behöver människor som tar emot dem. Om ingen annan använder KlassMynt finns det ingen att byta med.",
+        "realLife": "Tusentals nya mynt dyker upp varje år, och många blir nästan värdelösa. Fråga vem som faktiskt använder ett mynt innan du litar på det."
+      },
+      "ask": {
+        "label": "Fråga vem mer som tar emot KlassMynt",
+        "before": "Du frågar var du skulle kunna använda dem.",
+        "what": "Svaret är ”alla, snart”. Just nu använder bara två kompisar dem. Du har inte förlorat något, men du fick inget riktigt svar.",
+        "why": "Bra fråga! Men ”snart” är en gissning. Vad pengar är värda beror på vem som tar emot dem i dag.",
+        "how": "Pengar med få användare är svåra att använda, och priset kan svänga vilt.",
+        "realLife": "Det är smart att ställa frågor. När svaret är ett löfte i stället för fakta, var försiktig."
+      },
+      "keep": {
+        "label": "Behåll laddaren, eller be om vanliga pengar",
+        "before": "Du säger nej, eller ber att få betalt i euro.",
+        "what": "Du behåller något användbart, eller får pengar du faktiskt kan använda på marknaden.",
+        "why": "Euro tas emot överallt på marknaden. KlassMynt tas inte emot någonstans än.",
+        "how": "Tillit och bred användning är vad som får pengar att fungera. Du valde de pengar som folk redan litar på.",
+        "realLife": "Innan du byter något riktigt mot ett nytt mynt, fråga: vem tar emot det, och kan jag få tillbaka mitt värde i morgon?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Vad ger pengar deras värde?",
+    "a": "Folk litar på dem och är överens om att använda dem",
+    "b": "De är gjorda av något sällsynt, som guld",
+    "c": "Den som gjorde dem säger att de är värdefulla",
+    "explanation": "Pengar fungerar när många litar på dem och tar emot dem. Euro, kapsyler och bitcoin bygger alla på det."
+  },
+  "q2": {
+    "prompt": "Vem sköter en kryptovaluta som bitcoin?",
+    "a": "En bank i Schweiz",
+    "b": "Ett nätverk av datorer som alla har samma register",
+    "c": "Ingen, så vem som helst kan ändra registret",
+    "explanation": "En kryptovaluta sköts av ett nätverk av datorer. Alla har en kopia av samma register, blockkedjan, och följer samma regler."
+  },
+  "q3": {
+    "prompt": "Ett mynts pris steg 40 % i går. Vad vet du om i morgon?",
+    "a": "Det fortsätter att stiga",
+    "b": "Inget säkert. Det kan stiga eller falla mycket",
+    "c": "Det kan inte falla mycket nu",
+    "explanation": "Kryptopriser är volatila: de kan stiga eller falla mycket, snabbt. Ingen vet morgondagens pris."
+  },
+  "misc": {
+    "goldOnly": "”Pengar måste backas upp av guld.” De flesta pengar i dag gör inte det. De fungerar för att folk litar på dem och tar emot dem.",
+    "creatorSays": "”Om skaparen säger att det är värdefullt så är det det.” Värdet kommer från vad andra ger för det, inte från vad skaparen lovar.",
+    "bankRuns": "”En bank sköter bitcoin.” Ingen bank eller stat sköter det. Ett nätverk av datorer runt om i världen håller registret.",
+    "anyoneChanges": "”Ingen chef betyder att vem som helst kan ändra registret.” Nätverket följer strikta regler, och att ändra gamla poster är extremt svårt.",
+    "trendContinues": "”Om det går upp så fortsätter det att gå upp.” Tidigare rörelser lovar inget om framtiden. Priser kan vända på några minuter.",
+    "safeAfterRise": "”Efter en stor uppgång är det säkert.” Stora uppgångar följs ofta av stora fall. Det är vad volatilitet betyder."
+  },
+  "t1": "Pengar fungerar för att folk litar på dem och tar emot dem.",
+  "t2": "En [[cryptocurrency|kryptovaluta]] är digitala pengar som sköts av ett nätverk av datorer, inte en bank.",
+  "t3": "Kryptopriser kan ändras mycket, snabbt. Ingen vet morgondagens pris.",
+  "talk1": "Vad använde folk i vår familj som pengar när de var unga? Hur har betalandet förändrats?",
+  "talk2": "Skulle du lita på ett mynt som bara några få använder? Varför eller varför inte?"
+}

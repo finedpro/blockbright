@@ -1,0 +1,121 @@
+{
+  "title": "Avslöja bedrägeriet",
+  "hook": "Ett meddelande dyker upp: ”Grattis! Du har vunnit en gratis [[airdrop|airdrop]] på 500 mynt. Anslut din [[wallet|plånbok]] inom 10 minuter för att hämta den.” Hjärtat slår snabbare. Gratis mynt!",
+  "card1": "Nästan varje kryptobedrägeri vill ha en av två saker: din [[seed-phrase|återställningsfras]], eller att du själv skickar mynt. Får de något av det är dina mynt borta, eftersom en [[transaction|transaktion]] är [[irreversible|oåterkallelig]].",
+  "analogy1": "Din återställningsfras är som huvudnyckeln till ditt hem och alla lås där inne. En riktig låssmed, bank eller kompis skulle aldrig be dig skicka en kopia. Den som ber om den vill kliva in och ta allt.",
+  "card2": "Håll utkik efter varningstecken: brådska (”bara 10 minuter kvar”), hemlighetsmakeri (”berätta inte för någon”), en belöning som är för bra (”dubbla dina mynt”) och varje begäran om att skicka först eller ”verifiera” din plånbok.",
+  "card3": "Vanliga knep: falska supportpersoner som skriver till dig först, oväntade airdrops som ber dig ansluta plånboken och utlottningar från ”kändisar” som lovar att skicka tillbaka det dubbla.",
+  "walk": {
+    "title": "Så fungerar en [[phishing|nätfiske]]attack",
+    "f1": "Du får ett meddelande: ”Din plånbok är låst. Fixa det här.” Länken ser normal ut.",
+    "f2": "Sidan ser exakt ut som din plånboks riktiga sida. Bara adressfältet skiljer sig med en bokstav.",
+    "f3": "Den ber dig skriva in din återställningsfras för att ”låsa upp” plånboken. Riktiga plånböcker ber aldrig om den på en webbplats.",
+    "f4": "Bedragaren har nu dina nycklar. Inom några minuter flyttas varje mynt ut, och ingen kan ångra det."
+  },
+  "story": {
+    "title": "När kända konton bad om bitcoin",
+    "body": "Den 15 juli 2020 tog angripare över 130 Twitter-konton, bland andra Barack Obamas, Joe Bidens, Bill Gates och Elon Musks. Från 45 av dem lade de ut samma erbjudande: skicka bitcoin till den här adressen och få dubbelt tillbaka. Inom några timmar skickade folk ungefär 110 000 amerikanska dollar. Hundratals människor förlorade sina mynt, och mynten kom aldrig tillbaka. Tre unga män åtalades senare för brottet.",
+    "question": "Vad hade skyddat dem som skickade mynt?",
+    "answer": "En regel: ingen dubblar dina pengar. Inte en kändis, inte ett företag, inte en kompis. De kända namnen fick det att kännas äkta, men själva erbjudandet var varningstecknet. En riktig utlottning ber dig aldrig skicka först."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Du ställde en fråga om din plånbok i en gruppchatt. Några sekunder senare skickar ”WalletSupport_Help” ett privat meddelande: ”Jag kan lösa ditt problem. Dela din återställningsfras på 12 ord så att jag kan verifiera din plånbok.”",
+      "share": {
+        "label": "Dela återställningsfrasen så att de kan hjälpa",
+        "before": "Du skickar dina 12 ord till den här personen.",
+        "what": "Inom en minut flyttades alla dina övningsmynt till en okänd adress. ”Supporten” slutade svara.",
+        "why": "Den som har din [[seed-phrase|återställningsfras]] styr din plånbok. Hen kan återställa den i sin egen mobil och flytta allt.",
+        "how": "Återställningsfrasen återskapar varje [[private-key|privat nyckel]] i din plånbok. Nätverket kan inte skilja dig från någon som har en kopia.",
+        "realLife": "Riktig support ber aldrig, aldrig om din återställningsfras. Den som frågar är en bedragare, hur hjälpsam hen än verkar.",
+        "more": "En återställningsfras är inte ett lösenord som du kan byta efter en läcka. Den enda lösningen är en ny plånbok, och en bedragare tömmer oftast den gamla inom några minuter."
+      },
+      "proof": {
+        "label": "Be dem bevisa att de jobbar för plånboksföretaget",
+        "before": "Du ber om namn, bricka eller länk innan du bestämmer dig.",
+        "what": "De skickade ett ”personal-id” och en länk till en officiell sida. Inget är förlorat än, men du pratar fortfarande med en bedragare.",
+        "why": "Brickor, skärmdumpar och webbplatser är lätta att förfalska. Att be om bevis håller igång samtalet, och det är vad de vill.",
+        "how": "Bedragare kopierar logotyper och namn från riktiga företag. En profil som heter ”Support” kostar ingenting att skapa.",
+        "realLife": "Försök inte kolla personen. Lämna chatten och kontakta supporten själv via den officiella appen eller webbplatsen."
+      },
+      "block": {
+        "label": "Strunta i, blockera och anmäl kontot",
+        "before": "Du slutar svara, blockerar kontot och anmäler det i gruppen.",
+        "what": "Bedragaren förlorade ett offer, och din anmälan varnar andra i gruppen. Dina mynt är säkra.",
+        "why": "Riktig support skriver inte till dig först och behöver aldrig din återställningsfras. Att sluta direkt ger bedragaren ingenting.",
+        "how": "På de flesta plattformar kan man anmäla konton, och moderatorer kan ta bort dem innan de når andra.",
+        "realLife": "Om du behöver hjälp, öppna den officiella appen eller skriv in webbadressen själv och använd hjälpsidan."
+      }
+    },
+    "giveaway": {
+      "prompt": "Senare ser du ett inlägg från ett konto som ser verifierat ut: ”Utlottning! Skicka 1 mynt till den här adressen och få 2 tillbaka. Bara 10 minuter kvar!”",
+      "test": {
+        "label": "Skicka 1 mynt för att testa",
+        "before": "Du skickar 1 övningsmynt till adressen i inlägget.",
+        "what": "Inget kom tillbaka, och ditt mynt är borta. Kommentarerna under inlägget säger ”Det funkar!”, men de kommer från falska konton.",
+        "why": "Ett ”litet test” är precis vad bedragaren vill. Varje mynt som skickas till hen är vinst, och [[transaction|transaktionen]] kan inte ångras.",
+        "how": "Adressen tillhör bedragaren. Ingenting i [[blockchain|blockkedjan]] tvingar hen att skicka något tillbaka.",
+        "realLife": "Att skicka lite betyder ändå att förlora lite. Ingen riktig utlottning ber dig skicka först.",
+        "more": "Bedragare skickar ofta mynt till sin egen adress från andra plånböcker, så att adressen ser aktiv och ”bevisad” ut. Det bevisar ingenting."
+      },
+      "verify": {
+        "label": "Kolla om kontot verkligen är verifierat",
+        "before": "Du tittar på kontots märke och antal följare.",
+        "what": "Märket ser äkta ut och kontot har många följare. Det gör ändå inte erbjudandet säkert.",
+        "why": "Riktiga konton hackas, och falska köper märken och följare. Problemet är erbjudandet, inte bara kontot.",
+        "how": "Vid Twitter-hacket 2020 lade kända personers riktiga konton ut precis ett sådant erbjudande.",
+        "realLife": "Bedöm erbjudandet, inte namnet. ”Skicka 1, få 2” är alltid ett bedrägeri, vem som än lägger ut det."
+      },
+      "ignore": {
+        "label": "Strunta i det och scrolla vidare",
+        "before": "Du skickar ingenting och går vidare.",
+        "what": "Du behöll dina mynt. Nedräkningen tog slut och ingenting hände, eftersom det aldrig fanns något riktigt erbjudande.",
+        "why": "Ingen dubblar mynt. Timern fanns där för att stressa dig innan du hann tänka.",
+        "how": "Bedragare använder press eftersom de som saktar ner och kollar inte går på knepet.",
+        "realLife": "När du känner dig stressad, sakta ner. Själva känslan är ett varningstecken."
+      }
+    }
+  },
+  "adviceIntro": "Det här inlägget sprids. Vilka rader skulle du inte följa?",
+  "advice": {
+    "l1": { "text": "Det här myntet blir 100 gånger mer värt till fredag. Köp nu innan det är för sent!", "why": "Ingen kan lova priser. En tidsgräns plus ett enormt löfte är klassisk press." },
+    "l2": { "text": "Skriv din återställningsfras på papper och förvara den säkert, offline.", "why": "Papper offline kan inte hackas. Spara den aldrig som foto eller i en chatt." },
+    "l3": { "text": "DM:a mig din återställningsfras så lägger jag till dig i min VIP-grupp.", "why": "Dela aldrig din återställningsfras. Den som har den äger din plånbok." },
+    "l4": { "text": "Kolla alltid webbadressen innan du ansluter din plånbok.", "why": "[[phishing|Nätfiske]]sidor kopierar riktiga sidor och ändrar en bokstav i adressen." },
+    "l5": { "text": "Stäng av ditt antivirus så att bonusappen kan installeras.", "why": "Riktiga appar behöver inte det. Det låter skadlig programvara stjäla det som finns på din enhet." }
+  },
+  "q1": {
+    "prompt": "Någon från ”supporten” skriver till dig först och ber om din återställningsfras för att lösa ett problem. Vad gör du?",
+    "a": "Ger den, eftersom supporten behöver den för att hjälpa",
+    "b": "Delar den inte. Blockerar och kontaktar supporten själv via den officiella appen",
+    "c": "Delar den bara om profilen har ett verifieringsmärke",
+    "explanation": "Din återställningsfras styr din plånbok. Riktig support ber aldrig om den och skriver aldrig till dig först. Om du behöver hjälp, gå själv till den officiella appen eller sidan."
+  },
+  "q2": {
+    "prompt": "En känd persons konto skriver: ”Skicka 1 mynt, få 2 tillbaka!” Vad stämmer?",
+    "a": "Kändisar ger ibland verkligen tillbaka det dubbla",
+    "b": "Det är värt ett litet försök, du får tillbaka myntet om det är falskt",
+    "c": "Det är ett bedrägeri, vem som än lägger ut det",
+    "explanation": "”Skicka först, få dubbelt tillbaka” är alltid ett bedrägeri. 2020 lade hackare ut det från kända personers riktiga konton, och mynten som folk skickade kom aldrig tillbaka."
+  },
+  "q3": {
+    "prompt": "Ett meddelande säger att du vunnit en airdrop, men du måste ansluta plånboken inom 10 minuter. Vilket är det största varningstecknet?",
+    "a": "Brådskan: en kort tidsgräns som får dig att agera utan att tänka",
+    "b": "Inget, korta tidsgränser är normala för priser",
+    "c": "Inget, så länge du bara klickar och inte skriver in något",
+    "explanation": "Brådska, hemlighetsmakeri och för bra belöningar är de tre stora varningstecknen. När du ser ett, stanna och kolla källan själv."
+  },
+  "misc": {
+    "supportCheck": "”Supporten behöver min återställningsfras för att kolla plånboken.” Riktig support behöver den aldrig. Bara bedragare ber om den.",
+    "verifiedBadge": "”Ett verifieringsmärke betyder att det är säkert.” Märken kan förfalskas eller köpas, och riktiga konton hackas. Ingen behöver din återställningsfras.",
+    "doubleBack": "”Kändisar ger ibland tillbaka det dubbla.” Ingen gör det. Även om det kommer från ett riktigt konto har det kontot hackats.",
+    "refund": "”Om det är falskt får jag tillbaka mynten.” En kryptotransaktion är slutgiltig. Det finns ingen bank som kan häva den.",
+    "urgency": "”Riktiga priser har också korta tidsgränser.” Press är bedragarens favoritverktyg. En riktig chans ger dig tid att kolla.",
+    "justClick": "”Att bara klicka eller ansluta är ofarligt.” Om du ansluter plånboken till en falsk sida kan den be om lov att flytta dina mynt."
+  },
+  "t1": "Dela aldrig din [[seed-phrase|återställningsfras]]: inte med supporten, kompisar eller någon annan.",
+  "t2": "Ingen dubblar dina mynt. ”Skicka först, få mer tillbaka” är alltid ett bedrägeri.",
+  "t3": "Brådska, hemlighetsmakeri och för bra belöningar är varningstecken. Sakta ner och gå själv till källan.",
+  "talk1": "Har någon hemma fått ett bedrägerimeddelande, via sms, mejl eller i en spelchatt? Vad avslöjade det?",
+  "talk2": "Vem skulle du fråga först om ett meddelande om pengar kändes brådskande eller konstigt?"
+}

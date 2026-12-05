@@ -1,0 +1,61 @@
+{
+  "title": "Övning: skicka mynt",
+  "hook": "Din kompis ber dig skicka 50 övningsmynt till hens plånbok. Hen klistrar in sin [[address|adress]] i en chatt.",
+  "card1": "En [[address|adress]] är som ett kontonummer för en [[wallet|plånbok]]. Vem som helst kan skicka mynt dit, men bara den som har den [[private-key|privata nyckeln]] kan flytta ut dem.",
+  "card2": "Adresser är långa och svåra att läsa. Det utnyttjar bedragare: de ändrar ett tecken, eller byter ut adressen du kopierade mot sin egen.",
+  "card3": "När du skickar mynt skapas en [[transaction|transaktion]]. Du betalar också en liten [[fee|avgift]] till nätverket för att hantera den.",
+  "card4": "När en transaktion väl är bekräftad är den [[irreversible|oåterkallelig]]. Ingen bank kan avbryta den eller ge tillbaka mynten.",
+  "sim": {
+    "paste": {
+      "prompt": "Din kompis adress har kommit i chatten. Vad gör du innan du trycker på Skicka?",
+      "type": {
+        "label": "Skriv in adressen för hand",
+        "before": "Du skriver av adressen själv, ett tecken i taget.",
+        "what": "Du skrev ett tecken fel. Dina 50 övningsmynt gick till en annan adress och är borta för alltid.",
+        "why": "Nästan vilken teckensträng som helst med rätt längd kan vara en giltig adress, så nätverket godkände den och levererade mynten.",
+        "how": "Ingen bank sitter emellan och kollar namn eller stoppar misstag. Nätverket kollar bara att adressen har ett giltigt format.",
+        "realLife": "Skriv aldrig in en adress för hand. Kopiera och klistra in den, och jämför sedan de första och sista 4 tecknen med originalet.",
+        "more": "Den felaktiga adressen kanske tillhör någon, eller ingen alls. Hur som helst kan ingen flytta tillbaka mynten till dig utan den adressens [[private-key|privata nyckel]]."
+      },
+      "send": {
+        "label": "Kopiera, klistra in och skicka direkt",
+        "before": "Du klistrar in adressen och skickar utan att kolla.",
+        "what": "Mynten kom fram den här gången. Men du hoppade över kollen som skyddar dig mot skadeprogram som byter ut adresser.",
+        "why": "Vissa skadeprogram ser vad du kopierar och byter ut en plånboksadress mot angriparens.",
+        "how": "En utbytt adress ser liknande ut vid en snabb blick, så bara en jämförelse av tecknen avslöjar den.",
+        "realLife": "Jämför alltid de första och sista 4 tecknen med adressen din kompis skickade efter att du klistrat in."
+      },
+      "check": {
+        "label": "Kopiera, klistra in och kolla de första och sista 4 tecknen",
+        "before": "Du klistrar in adressen och jämför början och slutet med originalet.",
+        "what": "Tecknen stämmer. Dina 50 övningsmynt kommer säkert fram till din kompis plånbok.",
+        "why": "Kopiera och klistra in undviker skrivfel, och kollen avslöjar en utbytt adress.",
+        "how": "En felaktig adress har nästan aldrig av en slump samma första och sista 4 tecken som den rätta.",
+        "realLife": "För ett stort belopp, skicka först ett litet testbelopp och be din kompis bekräfta att det kom fram."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Du skickade mynt till fel adress. Vad kan du göra?",
+    "a": "Be en börs eller bank att häva det",
+    "b": "Ingenting, om inte ägaren till den adressen skickar tillbaka dem",
+    "c": "Vänta 24 timmar så kommer mynten tillbaka automatiskt",
+    "explanation": "En bekräftad transaktion är oåterkallelig. Bara ägaren till mottagaradressen kan skicka tillbaka mynten, och bara om hen vill."
+  },
+  "q2": {
+    "prompt": "Vilket är det säkraste sättet att ange en adress?",
+    "a": "Skriv den mycket noggrant",
+    "b": "Kopiera och klistra in den och kolla de första och sista 4 tecknen",
+    "c": "Använd adressen som en hjälpsam främling skickar i ett DM",
+    "explanation": "Kopiera och klistra in undviker skrivfel, och att kolla början och slutet avslöjar en adress som bytts ut."
+  },
+  "misc": {
+    "refund": "Många tror att någon kan häva en betalning. I en blockkedja kan ingen det: en bekräftad transaktion är slutgiltig.",
+    "autoReturn": "Transaktioner går inte ut och studsar inte tillbaka. Om adressen är giltig stannar mynten där.",
+    "carefulTyping": "Även noggrann skrivning blir fel ibland, och ett felaktigt tecken räcker för att förlora allt.",
+    "trustDm": "En främlings adress är dit dina mynt skulle gå. Hjälpsamma främlingar i DM är ett klassiskt bedrägeri."
+  },
+  "t1": "Skriv aldrig in en adress för hand.",
+  "t2": "Jämför de första och sista 4 tecknen efter att du klistrat in.",
+  "t3": "En bekräftad transaktion kan inte ångras."
+}
