@@ -1,0 +1,61 @@
+{
+  "title": "Praktika: monetų siuntimas",
+  "hook": "Draugas prašo nusiųsti 50 mokomųjų monetų į jo piniginę. Jis įklijuoja savo [[address|adresą]] pokalbyje.",
+  "card1": "[[address|Adresas]] yra kaip [[wallet|piniginės]] sąskaitos numeris. Į jį monetas gali siųsti bet kas, bet išimti jas gali tik tas, kas turi [[private-key|privatųjį raktą]].",
+  "card2": "Adresai ilgi ir sunkiai skaitomi. Sukčiai tuo naudojasi: pakeičia vieną simbolį arba tavo nukopijuotą adresą pakeičia savuoju.",
+  "card3": "Siunčiant monetas sukuriama [[transaction|operacija]]. Už jos apdorojimą tinklui taip pat sumoki nedidelį [[fee|mokestį]].",
+  "card4": "Patvirtinta operacija yra [[irreversible|negrįžtama]]. Joks bankas negali jos atšaukti ar grąžinti tau monetų.",
+  "sim": {
+    "paste": {
+      "prompt": "Draugo adresas atėjo į pokalbį. Ką darysi, prieš paspausdamas „Siųsti“?",
+      "type": {
+        "label": "Įvesti adresą ranka",
+        "before": "Pats perrašai adresą simbolis po simbolio.",
+        "what": "Suklydai viename simbolyje. Tavo 50 mokomųjų monetų nukeliavo į kitą adresą ir prarastos visam laikui.",
+        "why": "Beveik bet kuri tinkamo ilgio simbolių eilutė gali būti galiojantis adresas, todėl tinklas ją priėmė ir pristatė monetas.",
+        "how": "Viduryje nėra banko, kuris tikrintų vardus ar sustabdytų klaidas. Tinklas tikrina tik, ar adreso formatas tinkamas.",
+        "realLife": "Niekada neįvesk adreso ranka. Nukopijuok ir įklijuok jį, tada palygink pirmus 4 ir paskutinius 4 simbolius su originalu.",
+        "more": "Neteisingas adresas gali kam nors priklausyti, o gali ir niekam. Bet kuriuo atveju be to adreso [[private-key|privačiojo rakto]] niekas negali monetų grąžinti."
+      },
+      "send": {
+        "label": "Nukopijuoti, įklijuoti ir iškart siųsti",
+        "before": "Įklijuoji adresą ir siunti netikrindamas.",
+        "what": "Šįkart monetos atėjo. Bet praleidai patikrinimą, kuris saugo nuo kenkėjų, keičiančių adresus.",
+        "why": "Kai kurios kenkėjiškos programos stebi, ką kopijuoji, ir piniginės adresą pakeičia užpuoliko adresu.",
+        "how": "Pakeistas adresas iš pirmo žvilgsnio atrodo kaip originalas, jį išduoda tik simbolių palyginimas.",
+        "realLife": "Įklijavęs visada palygink pirmus 4 ir paskutinius 4 simbolius su adresu, kurį atsiuntė draugas."
+      },
+      "check": {
+        "label": "Nukopijuoti, įklijuoti ir patikrinti pirmus bei paskutinius 4 simbolius",
+        "before": "Įklijuoji adresą ir palygini pradžią bei pabaigą su originalu.",
+        "what": "Simboliai sutampa. Tavo 50 mokomųjų monetų saugiai pasiekia draugo piniginę.",
+        "why": "Kopijavimas apsaugo nuo rašybos klaidų, o patikrinimas pastebi pakeistą adresą.",
+        "how": "Neteisingas adresas beveik niekada atsitiktinai neturi tų pačių pirmų 4 ir paskutinių 4 simbolių.",
+        "realLife": "Didelėms sumoms pirmiausia išsiųsk mažą bandomąją sumą ir paprašyk draugo patvirtinti, kad ji atėjo."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Išsiuntei monetas neteisingu adresu. Ką gali padaryti?",
+    "a": "Paprašyti biržos ar banko atšaukti",
+    "b": "Nieko, nebent to adreso savininkas pats jas grąžintų",
+    "c": "Palaukti 24 valandas, ir monetos grįš pačios",
+    "explanation": "Patvirtinta operacija yra negrįžtama. Monetas galėtų grąžinti tik gavėjo adreso savininkas, ir tik jei norėtų."
+  },
+  "q2": {
+    "prompt": "Koks saugiausias būdas įvesti adresą?",
+    "a": "Labai atidžiai jį įvesti",
+    "b": "Nukopijuoti ir įklijuoti, tada patikrinti pirmus ir paskutinius 4 simbolius",
+    "c": "Naudoti adresą, kurį asmeninėje žinutėje atsiuntė paslaugus nepažįstamasis",
+    "explanation": "Kopijavimas apsaugo nuo rašybos klaidų, o pradžios ir pabaigos patikrinimas pastebi pakeistą adresą."
+  },
+  "misc": {
+    "refund": "Daug kas mano, kad mokėjimą galima atšaukti. Blokų grandinėje to negali niekas: patvirtinta operacija yra galutinė.",
+    "autoReturn": "Operacijos nesibaigia ir negrįžta. Jei adresas galioja, monetos ten ir lieka.",
+    "carefulTyping": "Net atidžiai rašant pasitaiko klaidų, o vieno neteisingo simbolio užtenka viskam prarasti.",
+    "trustDm": "Nepažįstamojo adresas yra ta vieta, kur nukeliautų tavo monetos. Paslaugūs nepažįstamieji asmeninėse žinutėse — klasikinis sukčiavimas."
+  },
+  "t1": "Niekada neįvesk adreso ranka.",
+  "t2": "Įklijavęs palygink pirmus 4 ir paskutinius 4 simbolius.",
+  "t3": "Patvirtintos operacijos atšaukti negalima."
+}

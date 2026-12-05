@@ -1,0 +1,71 @@
+{
+  "title": "Kai kas nors nepavyksta",
+  "hook": "Žmogus prarado monetas dėl sukčių ir parašė apie tai internete. Po kelių minučių jis gavo žinutę: „Esu atgavimo ekspertas. Galiu atgauti tavo monetas už nedidelį mokestį.“",
+  "card1": "Jei tave apgavo, veik greitai: nustok siųsti, pasakyk suaugusiajam, išsaugok ekrano kopijas ir adresus ir praneški platformai bei policijai.",
+  "analogy1": "Atgavimo sukčiavimas yra kaip netikras šaltkalvis, pasirodantis iškart po vagystės ir siūlantis atgauti tavo daiktus — jei pirmiausia sumokėsi.",
+  "card2": "Niekas negali atšaukti [[transaction|operacijos]] blokų grandinėje. Tie, kurie žada „atgauti“ monetas už mokestį, beveik visada yra sukčiai, apgaunantys aukas antrą kartą.",
+  "card3": "Gėdytis normalu, bet tylėjimas padeda sukčiams. Pranešimas įspėja kitus, o policija renka tokius pranešimus.",
+  "sim": {
+    "recovery": {
+      "prompt": "Praradai mokomąsias monetas netikrame žaidime su prizais. Dabar „CryptoRecoveryPro“ tau rašo: „Galiu surasti ir grąžinti tavo monetas. Sumokėk 10 monetų už atgavimo programą.“",
+      "pay": {
+        "label": "Sumokėti 10 monetų, kad atgautum likusias",
+        "before": "Išsiunti „ekspertui“ 10 mokomųjų monetų.",
+        "what": "Jie paprašė dar 20 „mokesčiams“ ir tada dingo. Praradai dar 10 monetų.",
+        "why": "Atgavimo sukčiai ieško žmonių, kurie ką tik prarado pinigų.",
+        "how": "Jie stebi įrašus ir komentarus, kuriuose žmonės pasakoja, kad buvo apgauti.",
+        "realLife": "Tikra policija ir tikros platformos niekada neima mokesčio už bylos nagrinėjimą."
+      },
+      "proof": {
+        "label": "Paprašyti įrodyti, kad jie tikri",
+        "before": "Prieš mokėdamas prašai įrodymų.",
+        "what": "Jie atsiuntė „patenkintų klientų“ ekrano kopijas. Netikras, bet įtikinamas. Dar nesumokėjai.",
+        "why": "Netikrus įrodymus lengva pagaminti. Kalbėjimasis su jais tik suteikia jiems daugiau progų.",
+        "how": "Ekrano kopijas ir atsiliepimus galima sugalvoti per kelias minutes.",
+        "realLife": "Nesiginčyk. Užblokuok ir praneški."
+      },
+      "report": {
+        "label": "Užblokuoti, pasakyti tėvams ir pranešti",
+        "before": "Nutrauki pokalbį ir paprašai pagalbos.",
+        "what": "Tėvai padėjo tau pranešti apie pirmą sukčiavimą platformai ir policijai. Apie „atgavimo“ paskyrą irgi buvo pranešta.",
+        "why": "Pranešimas yra tai, kas tikrai padeda, ir jis apsaugo kitus.",
+        "how": "Policija renka pranešimus, kad rastų dėsningumus ir pagautų sukčius.",
+        "realLife": "Daugelyje šalių, taip pat ir Lietuvoje, apie sukčiavimą internete galima pranešti policijai internetu. Išsaugok ekrano kopijas ir adresus kaip įrodymus."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kažkas siūlo atgauti tavo prarastas monetas už mokestį. Kas tai greičiausiai yra?",
+    "a": "Atgavimo sukčiavimas",
+    "b": "Tikra paslauga, galinti atšaukti operaciją",
+    "c": "Su tavimi susisiekia policija",
+    "explanation": "Niekas negali atšaukti operacijos blokų grandinėje, o policija niekada neima iš tavęs pinigų. Tai antras sukčiavimas."
+  },
+  "q2": {
+    "prompt": "Tave apgavo. Ką daryti pirmiausia?",
+    "a": "Laikyti tai paslaptyje",
+    "b": "Nustoti siųsti, pasakyti suaugusiajam ir išsaugoti įrodymus",
+    "c": "Išsiųsti dar truputį, kad atrakintum savo pinigus",
+    "explanation": "Sustok, pasakyk tam, kuo pasitiki, išsaugok įrodymus ir praneški."
+  },
+  "q3": {
+    "prompt": "Kodėl pranešti apie sukčiavimą, jei monetų atgauti negalima?",
+    "a": "Tai įspėja kitus ir padeda policijai rasti sukčius",
+    "b": "Tai beprasmiška",
+    "c": "Kad tau kiltų bėdų",
+    "explanation": "Pranešimai padeda sustabdyti sukčius ir apsaugo kitus. Aukoms nekyla bėdų dėl pranešimo."
+  },
+  "misc": {
+    "recoveryReal": "„Atgavimo ekspertai gali atšaukti operacijas.“ Niekas negali atšaukti operacijos blokų grandinėje.",
+    "recoveryPolice": "„Tai policija.“ Policija niekada neima mokesčio už tyrimą.",
+    "hideIt": "„Laikysiu tai paslaptyje, kad niekas nesužinotų.“ Tylėjimas padeda sukčiams. Pasakyti suaugusiajam reiškia gauti pagalbą.",
+    "sendMore": "„Išsiųsti daugiau, kad atrakinčiau likusius.“ Sukčiai visada sugalvoja naujų mokesčių.",
+    "noPoint": "„Pranešti beprasmiška.“ Pranešimai padeda sustabdyti sukčius ir apsaugo kitus.",
+    "reportBlame": "„Man kils bėdų, jei pranešiu.“ Aukoms nekyla bėdų dėl pranešimo apie nusikaltimą."
+  },
+  "t1": "Jei tave apgavo: sustok, pasakyk suaugusiajam, išsaugok įrodymus, praneški.",
+  "t2": "Niekas negali atšaukti [[transaction|operacijos]] blokų grandinėje. „Atgavimas už mokestį“ yra sukčiavimas.",
+  "t3": "Pranešimas padeda kitiems, net jei monetos negrįžta.",
+  "talk1": "Jei kurį nors iš mūsų apgautų internete, kam pasakytume pirmiausia ir ką darytume?",
+  "talk2": "Kaip manai, kodėl žmonėms gėda, kai juos apgauna?"
+}

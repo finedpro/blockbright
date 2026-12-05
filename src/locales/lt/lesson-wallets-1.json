@@ -1,0 +1,94 @@
+{
+  "title": "Raktai, o ne monetos",
+  "hook": "Atsisiunti piniginės programėlę. Ji parodo 12 atsitiktinių žodžių ir sako: „Užsirašyk juos. Bet kas, turintis šiuos žodžius, gali pasiimti tavo monetas.“ Palauk, ką?",
+  "card1": "[[wallet|Piniginėje]] iš tikrųjų nėra monetų. Monetos įrašytos [[blockchain|blokų grandinėje]]. Piniginė saugo raktus, kurie leidžia jas perkelti.",
+  "analogy1": "Tavo privatusis raktas yra kaip raktas nuo stiklinės pašto dėžutės judrioje gatvėje. Dėžutę mato visi ir gali įmesti į ją monetų, bet atidaryti ją gali tik raktas.",
+  "card2": "Tavo [[seed-phrase|atkūrimo frazė]] yra visų tavo raktų atsarginė kopija. Jei pamesi telefoną, 12 ar 24 žodžiai grąžins tau piniginę. Jei juos gaus kas nors kitas, jis gaus tavo monetas.",
+  "card3": "Kai kuriose programėlėse raktus už tave saugo įmonė, šiek tiek kaip bankas. Tai paprasčiau, bet turi pasitikėti įmone. Savo piniginėje raktai yra pas tave, ir jei juos pamesi, niekas negalės padėti.",
+  "adviceIntro": "Kažkas forume dalijasi patarimais, kaip saugoti atkūrimo frazę. Kurie yra blogi?",
+  "advice": {
+    "l1": {
+      "text": "Nufotografuok ją, kad nepamestum.",
+      "why": "Nuotraukos patenka į debesį, jas galima nulaužti ar rasti. Naudok popierių ir laikyk neprisijungus."
+    },
+    "l2": {
+      "text": "Užsirašyk ją ant popieriaus ir laikyk saugioje vietoje namuose.",
+      "why": "Popieriaus negalima nulaužti. Kai kas laiko antrą kopiją kitoje saugioje vietoje."
+    },
+    "l3": {
+      "text": "Nusiųsk ją sau el. paštu, kad visada būtų po ranka.",
+      "why": "El. pašto paskyras nulaužia. Viskas, kas internete, gali nutekėti."
+    },
+    "l4": {
+      "text": "Niekada neįvesk jos svetainėje, net jei ji atrodo oficiali.",
+      "why": "Ją įvedi tik pačioje piniginės programėlėje, kai atkuri piniginę."
+    },
+    "l5": {
+      "text": "Pasidalyk ja su draugu, kad kiekvienas saugotų pusę.",
+      "why": "Pusę frazės daug lengviau atspėti, ir dabar priklausai nuo kito žmogaus."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Nauja piniginės programėlė parodo tavo 12 žodžių atkūrimo frazę ir prašo ją išsaugoti.",
+      "screenshot": {
+        "label": "Padaryti ekrano kopiją",
+        "before": "Išsaugai žodžius kaip paveikslėlį telefone.",
+        "what": "Po kelių mėnesių žaidime, kurį buvai įsidiegęs, buvo kenkėjiškas kodas, skaitęs tavo nuotraukas. Tavo mokomosios monetos buvo pavogtos.",
+        "why": "Ekrano kopijos patenka į galeriją ir debesies kopijas, prie kurių gali prieiti kitos programėlės ir įsilaužėliai.",
+        "how": "Kai kurios kenkėjiškos programėlės ieško atkūrimo frazių nuotraukose. Užtenka vieno paveikslėlio.",
+        "realLife": "Niekada nelaikyk atkūrimo frazės nuotraukoje, ekrano kopijoje, užrašuose ar žinutėje."
+      },
+      "later": {
+        "label": "Praleisti ir padaryti vėliau",
+        "before": "Kol kas praleidi atsarginę kopiją.",
+        "what": "Po savaitės telefonas sugedo. Be žodžių piniginės atkurti negalima, ir mokomosios monetos prarastos.",
+        "why": "Atkūrimo frazė yra vienintelė atsarginė kopija. Jokia įmonė negali jos už tave atstatyti.",
+        "how": "Tavo piniginė neturi mygtuko „Pamiršai slaptažodį?“. Raktai yra tik tavo įrenginyje ir atkūrimo frazėje.",
+        "realLife": "Užsirašyk atkūrimo frazę iškart, prieš įdėdamas monetų."
+      },
+      "paper": {
+        "label": "Užsirašyti ant popieriaus ir saugiai laikyti namuose",
+        "before": "Perrašai 12 žodžių ant popieriaus iš eilės.",
+        "what": "Po savaitės telefonas sugedo. Įvedei 12 žodžių naujame telefone, ir piniginė sugrįžo.",
+        "why": "Popierius yra neprisijungęs, todėl jo negalima nulaužti, ir jis leidžia atkurti piniginę.",
+        "how": "Tie patys žodžiai visada sukuria tuos pačius raktus bet kurioje suderinamoje piniginėje.",
+        "realLife": "Laikyk popierių saugioje ir privačioje vietoje ir patikrink, ar kiekvienas žodis perrašytas teisingai."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kur iš tikrųjų yra tavo monetos?",
+    "a": "Tavo telefone",
+    "b": "Blokų grandinėje. Piniginė saugo raktus joms perkelti",
+    "c": "Įmonėje, kuri sukūrė piniginę",
+    "explanation": "Monetos gyvena blokų grandinėje. Piniginė saugo privačiuosius raktus, kurie leidžia jas perkelti."
+  },
+  "q2": {
+    "prompt": "Pametei telefoną su savo pinigine. Kas tau grąžins monetas?",
+    "a": "Programėlės pagalba gali ją atstatyti",
+    "b": "Atkūrimo frazė, įvesta į piniginę naujame įrenginyje",
+    "c": "Telefono slaptažodis",
+    "explanation": "Atkūrimo frazė yra visų raktų atsarginė kopija. Laikyk ją saugiai ir neprisijungus, o įvesk tik piniginės programėlėje, kai ją atkuri."
+  },
+  "q3": {
+    "prompt": "Kaip geriausia saugoti atkūrimo frazę?",
+    "a": "Nuotraukoje, kol telefonas užrakintas",
+    "b": "Užrašų programėlėje ar faile debesyje",
+    "c": "Užrašytą ant popieriaus, saugioje ir privačioje vietoje",
+    "explanation": "Neprisijungus laikomo popieriaus negalima nulaužti. Niekada nelaikyk frazės nuotraukoje, užrašuose ar žinutėje."
+  },
+  "misc": {
+    "coinsInPhone": "„Monetos yra mano telefone.“ Telefonas saugo tik raktus. Monetos įrašytos blokų grandinėje.",
+    "coinsAtCompany": "„Mano monetas saugo piniginės įmonė.“ Savo piniginėje jų nesaugo jokia įmonė. Įrašas yra blokų grandinėje.",
+    "supportReset": "„Pagalba gali atstatyti mano piniginę.“ Tavo piniginės niekas negali atstatyti. Ją atkurti gali tik atkūrimo frazė.",
+    "passwordRestores": "„Telefono slaptažodis ją grąžins.“ Šis slaptažodis atrakina tik tą telefoną. Piniginę atkuria atkūrimo frazė.",
+    "photoSafe": "„Nuotrauka saugi, jei telefonas užrakintas.“ Nuotraukos kopijuojamos į debesį ir prieinamos programėlėms. Popierius neprisijungus saugesnis.",
+    "cloudNote": "„Užrašai ar failas debesyje tinka.“ Viskas, kas internete, gali nutekėti ar būti nulaužta."
+  },
+  "t1": "[[wallet|Piniginė]] saugo raktus. Monetos yra [[blockchain|blokų grandinėje]].",
+  "t2": "[[seed-phrase|Atkūrimo frazė]] yra visko atsarginė kopija. Užsirašyk ją ant popieriaus ir laikyk neprisijungus.",
+  "t3": "Niekas negali už tave atstatyti tavo piniginės. Jei raktus saugo įmonė, turi ja pasitikėti.",
+  "talk1": "Kur mūsų namuose yra saugi ir privati vieta laikyti ką nors svarbaus ant popieriaus?",
+  "talk2": "Ar verčiau raktus saugotum pats, ar patikėtum įmonei? Kokie privalumai ir trūkumai?"
+}

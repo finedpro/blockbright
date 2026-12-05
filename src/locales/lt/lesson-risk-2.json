@@ -1,0 +1,94 @@
+{
+  "title": "Prekybos programėlės, svertas ir lošimai",
+  "hook": "Programėlė rodo: „Prekiauk su x100 svertu! Paversk 10 € į 1000 €!“ Ryškios spalvos, konfeti ir atgalinis skaičiavimas.",
+  "card1": "[[leverage|Finansinis svertas]] yra prekyba skolintais pinigais. Su x100 svertu kainos pokytis 1 % prieš tave ištrina viską, ką įdėjai.",
+  "analogy1": "Svertas yra kaip ėjimas lynu 100 kartų aukščiau. Mažas susvyravimas, kuris prie žemės nieko nereiškia, tampa kritimu nuo stogo.",
+  "card2": "Kai kurios programėlės sukurtos kaip žaidimai, su konfeti, serijomis ir pranešimais. Tai tam, kad toliau prekiautum, nes programėlė iš to uždirba.",
+  "card3": "Kripto kazino ir lažybų svetainės dažnai neturi licencijos ir amžiaus patikros. Lošimas su kripto vis tiek yra lošimas, o ilgainiui laimi kazino.",
+  "adviceIntro": "Komentarai po prekybos vaizdo įrašu. Kurių nesilaikytum?",
+  "advice": {
+    "l1": {
+      "text": "Imk didžiausią svertą. Taip profesionalai praturtėja.",
+      "why": "Su dideliu svertu mažytis judesys prieš tave ištrina viską."
+    },
+    "l2": {
+      "text": "Niekada neprekiauk pinigais, kurių tau reikia.",
+      "why": "Prekiaujant galima prarasti viską."
+    },
+    "l3": {
+      "text": "Praradai pinigų? Atsiimk juos didesniu statymu.",
+      "why": "Vaikantis nuostolių maži nuostoliai tampa dideliais."
+    },
+    "l4": {
+      "text": "Išjunk prekybos programėlių pranešimus.",
+      "why": "Pranešimai sukurti tam, kad sugrąžintų tave į programėlę."
+    },
+    "l5": {
+      "text": "Kripto kazino puikūs, ten netikrina amžiaus.",
+      "why": "Nėra amžiaus patikros dažniausiai reiškia, kad nėra licencijos ir apsaugos."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "Prekybos programėlė siūlo 50 monetų „nemokamą premiją“, jei dabar pat atidarysi poziciją su x100 svertu.",
+      "go": {
+        "label": "Atidaryti x100 poziciją su 20 monetų",
+        "before": "Naudoji 20 mokomųjų monetų su x100 svertu.",
+        "what": "Per minutę kaina pajudėjo 1 % ne ta kryptimi. Tavo 20 monetų buvo ištrintos, o premija turėjo neįvykdomas sąlygas.",
+        "why": "Su x100 pokytis 1 % prieš tave yra 100 % nuostolis.",
+        "how": "Programėlė automatiškai uždaro tavo poziciją, kai baigiasi tavo pinigai. Tai vadinama likvidavimu.",
+        "realLife": "Svertas ir premijos sukurti, kad prekiautum daugiau. Daug šalių juos riboja pradedantiesiems."
+      },
+      "small": {
+        "label": "Išbandyti x2 svertą su 5 monetomis",
+        "before": "Naudoji 5 mokomąsias monetas su x2 svertu.",
+        "what": "Kaina nukrito, o paskui vėl pakilo. Likai ten, kur pradėjai, bet žiūrėti buvo nervinga.",
+        "why": "Mažesnis svertas mažiau pavojingas, bet tai vis tiek skolinti pinigai, o svyravimai dvigubai didesni.",
+        "how": "Su x2 pokytis 50 % prieš tave ištrina poziciją.",
+        "realLife": "Pradedančiajam svertas visai nereikalingas."
+      },
+      "skip": {
+        "label": "Atsisakyti ir uždaryti programėlę",
+        "before": "Ignoruoji pasiūlymą.",
+        "what": "Visos monetos liko tau, ir premija tavęs neįtraukė.",
+        "why": "„Nemokamos premijos“ su sąlygomis egzistuoja tam, kad rizikuotum.",
+        "how": "Programėlė uždirba iš mokesčio už kiekvieną sandorį, nesvarbu, ar laimi, ar pralaimi.",
+        "realLife": "Jei programėlė skatina veikti dabar pat, žengk žingsnį atgal."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Ką reiškia x100 svertas?",
+    "a": "Pokytis 1 % prieš tave gali ištrinti viską, ką įdėjai",
+    "b": "Visada laimi 100 kartų daugiau",
+    "c": "Programėlė saugo tave nuo nuostolių",
+    "explanation": "Svertas padaugina nuostolius taip pat kaip pelną. Su x100 mažytis judesys prieš tave užbaigia poziciją."
+  },
+  "q2": {
+    "prompt": "Kodėl kai kurios prekybos programėlės naudoja konfeti, serijas ir pranešimus?",
+    "a": "Kad mokytis būtų smagu",
+    "b": "Kad prekiautum daugiau",
+    "c": "Kad apdovanotų už gerus sandorius",
+    "explanation": "Daugiau prekybos reiškia daugiau mokesčių programėlei. Žaidimo dizainas skirtas tam, kad sugrįžtum."
+  },
+  "q3": {
+    "prompt": "Pralošei monetas statydamas. Kaip protinga elgtis?",
+    "a": "Statyti daugiau, kad jas atsiimtum",
+    "b": "Sustoti, priimti nuostolį ir pasikalbėti su kuo nors",
+    "c": "Tęsti, sėkmė apsisuks",
+    "explanation": "Vaikantis nuostolių jie paprastai didėja. Sustoti ir pasikalbėti su kuo nors yra stiprus pasirinkimas."
+  },
+  "misc": {
+    "leverageWin": "„Svertas reiškia laimėti daugiau.“ Taip pat prarandi daug greičiau.",
+    "leverageSafe": "„Programėlė mane saugo.“ Programėlė tiesiog uždaro tavo poziciją, kai baigiasi tavo pinigai.",
+    "appCares": "„Jie nori, kad man būtų smagu.“ Jie nori, kad prekiautum daugiau, nes iš to uždirba.",
+    "appReward": "„Konfeti reiškia, kad gerai prekiavau.“ Programėlės švenčia sandorius, o ne gerus sprendimus.",
+    "chaseLoss": "„Viską atsiimsiu didesniu statymu.“ Vaikantis nuostolių jie paprastai didėja.",
+    "waitLuck": "„Sėkmė apsisuks.“ Kiekvienas statymas nepriklausomas. Tikimybės tau neskolingos pergalės."
+  },
+  "t1": "[[leverage|Finansinis svertas]] padaugina nuostolius taip pat greitai kaip pelną.",
+  "t2": "Žaidimus primenančios programėlės sukurtos tam, kad toliau prekiautum.",
+  "t3": "Lošimas su kripto vis tiek yra lošimas. Niekada nesivaikyk nuostolių.",
+  "talk1": "Kurios programėlės mūsų telefonuose labiausiai stengiasi, kad sugrįžtume? Kaip jos tai daro?",
+  "talk2": "Su kuo galėtum pasikalbėti, jei lošimai ar prekyba kada nors išeitų iš kontrolės?"
+}

@@ -1,0 +1,23 @@
+{
+  "address": {"term": "adresas", "definition": "Viešas kodas, žymintis piniginę. Jo reikia kitiems, kad galėtų tau siųsti monetas."},
+  "wallet": {"term": "piniginė", "definition": "Programėlė ar įrenginys, kuris saugo tavo monetų raktus ir leidžia jas siųsti bei gauti."},
+  "private-key": {"term": "privatusis raktas", "definition": "Slaptas kodas, įrodantis, kad monetos adrese priklauso tau. Kas jį turi, gali jas perkelti."},
+  "seed-phrase": {"term": "atkūrimo frazė", "definition": "12 arba 24 žodžiai, kurie atkuria piniginę ir visus jos raktus. Niekada niekam jos nerodyk."},
+  "transaction": {"term": "operacija", "definition": "Monetų pervedimas iš vieno adreso į kitą, įrašytas blokų grandinėje."},
+  "fee": {"term": "mokestis", "definition": "Nedidelis mokėjimas tinklui už operacijos apdorojimą."},
+  "irreversible": {"term": "negrįžtamas", "definition": "Negalima atšaukti. Patvirtintos kriptovaliutos operacijos negalima atšaukti ar grąžinti."},
+  "blockchain": {"term": "blokų grandinė", "definition": "Bendras operacijų registras, kurį palaiko daugybė kompiuterių ir kurio niekas negali slapta pakeisti."},
+  "airdrop": {"term": "airdrop", "definition": "Nemokamas monetų ar žetonų išdalijimas daugeliui piniginių. Būna tikrų, bet netikri airdrop yra dažnas triukas, kad prijungtum savo piniginę."},
+  "phishing": {"term": "fišingas", "definition": "Apgaulė, kai sukčiai apsimeta kuo nors patikimu, dažnai su netikra žinute ar svetaine, kad pavogtų tavo slaptažodžius ar atkūrimo frazę."},
+  "cryptocurrency": {"term": "kriptovaliuta", "definition": "Skaitmeniniai pinigai, veikiantys kompiuterių tinkle, o ne banke. Bitkoinas buvo pirmasis."},
+  "block": {"term": "blokas", "definition": "Operacijų rinkinys, kartu pridedamas prie blokų grandinės. Kiekvienas blokas susietas su ankstesniu."},
+  "exchange": {"term": "kriptovaliutų birža", "definition": "Platforma, kurioje perkamos ir parduodamos kriptovaliutos, dažnai už eurus ar dolerius. Dauguma skirtos tik suaugusiesiems."},
+  "volatility": {"term": "kintamumas", "definition": "Kaip stipriai ir greitai kaina kyla ir krenta. Kriptovaliutų kainos labai kintamos."},
+  "rug-pull": {"term": "rug pull", "definition": "Sukčiavimas, kai monetos kūrėjai pasiima pirkėjų pinigus ir dingsta, palikdami monetą beveik be vertės."},
+  "kyc": {"term": "KYC (tapatybės patikra)", "definition": "Tapatybės patikra, kurią licencijuota platforma atlieka, prieš tau ja naudojantis, dažniausiai pagal asmens dokumentą."},
+  "token": {"term": "žetonas", "definition": "Moneta, sukurta jau esamoje blokų grandinėje, o ne savoje. Bet kas gali ją sukurti per kelias minutes."},
+  "stablecoin": {"term": "stabilioji moneta", "definition": "Moneta, kuri stengiasi visada būti tiek pat verta kiek įprasti pinigai, pavyzdžiui, 1 euras ar 1 doleris."},
+  "confirmation": {"term": "patvirtinimas", "definition": "Kiekvienas naujas blokas, pridėtas po bloko su tavo operacija. Kuo daugiau patvirtinimų, tuo sunkiau ją pakeisti."},
+  "two-factor": {"term": "dviejų veiksnių autentifikacija (2FA)", "definition": "Antras žingsnis jungiantis, pavyzdžiui, kodas iš programėlės, be slaptažodžio."},
+  "leverage": {"term": "finansinis svertas", "definition": "Prekyba skolintais pinigais. Dėl jo ir pelnas, ir nuostoliai tampa daug didesni."}
+}

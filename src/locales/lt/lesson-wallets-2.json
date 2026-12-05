@@ -1,0 +1,94 @@
+{
+  "title": "Spynos tavo paskyroms",
+  "hook": "Į telefoną ateina 6 skaitmenų prisijungimo kodas iš tavo kripto programėlės. Tu jo neprašei. Po minutės draugo paskyra rašo: „Oi, netyčia išsiunčiau savo kodą į tavo numerį. Gal gali persiųsti?“",
+  "card1": "Programėles, kurios saugo monetas už tave, apsaugo slaptažodis ir antras žingsnis — [[two-factor|dviejų veiksnių autentifikacija]] (2FA): kodas iš programėlės ar SMS.",
+  "analogy1": "2FA yra kaip durys su dviem spynomis. Vagis, pavogęs vieną raktą, vis tiek neįeis, nebent pats atiduotum jam antrą.",
+  "card2": "Vienkartinis kodas ir yra tas antrasis raktas. Kiekvienas, kuris jo prašo, net iš draugo paskyros, bando patekti į tavo paskyrą. Niekada nesidalyk kodais.",
+  "card3": "Kiekvienai paskyrai naudok ilgą ir skirtingą slaptažodį ir laikyk juos slaptažodžių tvarkyklėje. Jei iš vienos svetainės nuteka duomenys, kitos lieka saugios.",
+  "adviceIntro": "Vaizdo įraše duodami „saugumo patarimai“. Kurie yra blogi?",
+  "advice": {
+    "l1": {
+      "text": "Visur naudok vieną stiprų slaptažodį, kad nepamirštum.",
+      "why": "Jei iš vienos svetainės nuteka duomenys, visos paskyros su tuo slaptažodžiu atviros."
+    },
+    "l2": {
+      "text": "Įjunk 2FA su autentifikavimo programėle.",
+      "why": "Kodą iš programėlės pavogti sunkiau nei SMS."
+    },
+    "l3": {
+      "text": "Nusiųsk savo prisijungimo kodą pagalbai, jei jos prašo.",
+      "why": "Pagalbai niekada nereikia tavo kodų. Kas jų prašo, tas bando prisijungti vietoj tavęs."
+    },
+    "l4": {
+      "text": "Laikyk ilgus ir skirtingus slaptažodžius slaptažodžių tvarkyklėje.",
+      "why": "Ji įsimena juos už tave, todėl niekada nereikia kartoti slaptažodžio."
+    },
+    "l5": {
+      "text": "Įrašyk slaptažodį į profilio aprašymą, kad nepamirštum.",
+      "why": "Viską, kas vieša, gali pamatyti bet kas."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "Draugo paskyra rašo: „Netyčia išsiunčiau tau savo prisijungimo kodą, prašau, persiųsk jį man!“",
+      "send": {
+        "label": "Išsiųsti kodą",
+        "before": "Išsiunti 6 skaitmenis tai paskyrai.",
+        "what": "Netikras „draugas“ su kodu prisijungė prie tavo paskyros programėlėje ir pervedė visas tavo mokomąsias monetas.",
+        "why": "Kodas buvo tavo: kažkas jungėsi prie tavo paskyros ir jam reikėjo šio kodo.",
+        "how": "Kodai siunčiami į tavo telefoną būtent todėl, kad juos turėtum tik tu.",
+        "realLife": "Niekada nesidalyk prisijungimo kodu, kad ir kas jo prašytų."
+      },
+      "call": {
+        "label": "Paskambinti draugui ir patikrinti",
+        "before": "Paskambini draugui, prieš ką nors darydamas.",
+        "what": "Draugas sako, kad nieko nesiuntė: jo paskyra nulaužta. Kodas liko pas tave.",
+        "why": "Patikrinti kitu būdu buvo protinga. Bet dalytis kodu niekada nereikia, todėl jį galėjai tiesiog ignoruoti.",
+        "how": "Sukčiai dažnai naudoja nulaužtas tavo pažįstamų paskyras, nes jais pasitiki.",
+        "realLife": "Pranešk draugui, kad jo paskyra nulaužta, ir pasikeisk savo slaptažodį."
+      },
+      "change": {
+        "label": "Nesidalyti ir pakeisti slaptažodį",
+        "before": "Ignoruoji prašymą ir iškart pakeiti slaptažodį.",
+        "what": "Kažkas turėjo tavo slaptažodį, bet pro antrą spyną nepateko. Dabar slaptažodis naujas, ir jis liko už durų.",
+        "why": "Netikėtas kodas reiškia, kad kažkas įvedė tavo slaptažodį ir bandė prisijungti.",
+        "how": "Jį sustabdė 2FA. Naujas slaptažodis atima raktą, kurį jis jau turėjo.",
+        "realLife": "Netikėtas kodas yra įspėjimas: iškart pakeisk slaptažodį."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas yra 2FA?",
+    "a": "Antras žingsnis, pavyzdžiui, kodas, be slaptažodžio",
+    "b": "Du slaptažodžiai vienai paskyrai",
+    "c": "Tai, ką naudoja tik bankai",
+    "explanation": "2FA yra tai, ką žinai (slaptažodis), ir tai, ką turi (telefonas ar programėlė)."
+  },
+  "q2": {
+    "prompt": "Gavai prisijungimo kodą, kurio neprašei. Ką tai reiškia?",
+    "a": "Tai tik triktis",
+    "b": "Galbūt kažkas bando prisijungti su tavo slaptažodžiu",
+    "c": "Jo reikia draugui",
+    "explanation": "Dažniausiai kažkas įvedė tavo slaptažodį. Nesidalyk kodu ir pakeisk slaptažodį."
+  },
+  "q3": {
+    "prompt": "Kodėl kiekvienai paskyrai naudoti skirtingą slaptažodį?",
+    "a": "Jei iš vienos svetainės nuteka duomenys, kitos lieka saugios",
+    "b": "Nesvarbu, jei slaptažodis stiprus",
+    "c": "Kad galėtum juos keisti kas savaitę",
+    "explanation": "Nutekėjęs slaptažodis iškart išbandomas kitose svetainėse. Skirtingi slaptažodžiai tai sustabdo."
+  },
+  "misc": {
+    "twoPasswords": "„2FA yra du slaptažodžiai.“ Tai slaptažodis plius tai, ką turi, pavyzdžiui, telefonas.",
+    "onlyBanks": "„2FA naudoja tik bankai.“ Ją siūlo dauguma programėlių. Įjunk visur, kur gali.",
+    "codeGlitch": "„Atsitiktiniai kodai yra trikčių.“ Dažniausiai kažkas bando prisijungti su tavo slaptažodžiu.",
+    "codeShare": "„Draugui reikia mano kodo.“ Tavo kodo niekam niekada nereikia.",
+    "reuseOk": "„Vieno stipraus slaptažodžio užtenka visur.“ Jei jis kada nors nutekės, visos paskyros su juo bus atviros.",
+    "pwChange": "„Svarbiausia dažnai keisti slaptažodį.“ Ilgi ir skirtingi slaptažodžiai svarbesni nei dažnas keitimas."
+  },
+  "t1": "Įjunk [[two-factor|2FA]], geriausia su autentifikavimo programėle.",
+  "t2": "Niekada nesidalyk prisijungimo kodu, kad ir kas jo prašytų.",
+  "t3": "Naudok ilgus ir skirtingus slaptažodžius ir laikyk juos slaptažodžių tvarkyklėje.",
+  "talk1": "Kuriose mūsų šeimos paskyrose įjungta 2FA?",
+  "talk2": "Ką darytume, jei viena iš mūsų paskyrų būtų nulaužta?"
+}

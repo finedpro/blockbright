@@ -1,0 +1,71 @@
+{
+  "title": "Mokesčiai ir laukimas",
+  "hook": "Siunti monetas, o piniginė rodo „Laukiama“. Po dešimties minučių vis dar laukiama. Ar kažkas nepavyko?",
+  "card1": "Kiekviena [[transaction|operacija]] moka [[fee|mokestį]] kompiuteriams, kurie ją prideda prie [[block|bloko]]. Mokestis atitenka tinklui, o ne tam, kam moki.",
+  "analogy1": "Perkrauta blokų grandinė yra kaip autobusas su ribotu vietų skaičiumi. Kai įlipti nori daug žmonių, pirmi įlipa tie, kurie moka daugiau. Maži mokesčiai gali palaukti kito autobuso.",
+  "card2": "Kiekvienas naujas blokas, pridėtas po bloko su tavo operacija, yra [[confirmation|patvirtinimas]]. Kuo daugiau patvirtinimų, tuo sunkiau ją pakeisti. Parduotuvės dažnai laukia kelių patvirtinimų, prieš laikydamos mokėjimą atliktu.",
+  "card3": "Mokesčiai keičiasi pagal tinklo apkrovą. Prieš siųsdamas pažiūrėk, kokį mokestį rodo piniginė. Kai kurie tinklai pigūs, kiti gali būti brangūs.",
+  "sim": {
+    "busy": {
+      "prompt": "Nori nusiųsti draugui 5 mokomąsias monetas, bet tinklas labai apkrautas. Piniginė siūlo tris mokesčio lygius.",
+      "lowest": {
+        "label": "Pasirinkti mažiausią įmanomą mokestį",
+        "before": "Moki mažiausią mokestį ir lauki.",
+        "what": "Tavo operacija kelias valandas laukė, kol praėjo. Draugui irgi teko laukti.",
+        "why": "Mažas mokestis apkrautame tinkle pastato tave eilės gale.",
+        "how": "Kompiuteriai, kurie kuria blokus, dažniausiai pirmiausia ima operacijas, kurios moka daugiau.",
+        "realLife": "Jei neskubi, mažas mokestis tinka. Jei skubi, mokėk įprastą."
+      },
+      "normal": {
+        "label": "Pasirinkti įprastą mokestį (rekomenduojama)",
+        "before": "Moki mokestį, kurį siūlo piniginė.",
+        "what": "Operacija buvo patvirtinta per kelias minutes, o mokestis buvo protingas.",
+        "why": "Piniginės siūlo mokestį pagal tai, kiek tinklas apkrautas būtent dabar.",
+        "how": "Tavo operacija pateko į vieną iš artimiausių blokų, nes jos mokestis buvo kitų lygyje.",
+        "realLife": "Rekomenduojamas mokestis paprastai yra teisingas pasirinkimas."
+      },
+      "again": {
+        "label": "Ji užstrigo, todėl išsiųsti dar kartą su didesniu mokesčiu",
+        "before": "Siunti dar 5 monetas, kol pirmoji operacija vis dar laukia.",
+        "what": "Galiausiai praėjo abi operacijos. Draugas gavo 10 monetų vietoj 5, o tu du kartus sumokėjai mokestį.",
+        "why": "Laukianti operacija paprastai nėra dingusi. Siunčiant iš naujo gali tekti mokėti du kartus.",
+        "how": "Kai kurios piniginės moka tinkamai paspartinti ar atšaukti laukiančią operaciją. Išsiųsti naują — ne tas pats.",
+        "realLife": "Jei kas nors laukia, būk kantrus ir patikrink blokų naršyklėje, prieš darydamas ką nors kita."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas gauna tinklo mokestį?",
+    "a": "Žmogus, kuriam siunti monetas",
+    "b": "Tinklas, kuris apdoroja operaciją",
+    "c": "Visada piniginės programėlė",
+    "explanation": "Tinklo mokesčiai atitenka kompiuteriams, kurie prideda blokus. Kai kurios programėlės prideda savo mokestį, ir jos turi jį parodyti."
+  },
+  "q2": {
+    "prompt": "Tavo operacija jau ilgai laukia. Ką geriausia padaryti pirmiausia?",
+    "a": "Išsiųsti ją dar kartą",
+    "b": "Palaukti ir patikrinti ją blokų naršyklėje",
+    "c": "Laikyti ją dingusia ir paprašyti draugo grąžinti monetas",
+    "explanation": "„Laukiama“ paprastai reiškia tik „eilėje“. Patikrink, prieš darydamas ką nors, dėl ko sumokėtum du kartus."
+  },
+  "q3": {
+    "prompt": "Kas yra patvirtinimas?",
+    "a": "Naujas blokas, pridėtas po bloko su tavo operacija",
+    "b": "Laiškas iš piniginės programėlės",
+    "c": "Draugas sako, kad gavo monetas",
+    "explanation": "Kiekvienas naujas blokas viršuje tavo operaciją daro sunkiau pakeičiamą. Todėl parduotuvės laukia patvirtinimų."
+  },
+  "misc": {
+    "feeToReceiver": "„Mokestis atitenka tam, kam moku.“ Jis atitenka tinklui, kuris apdoroja operaciją.",
+    "feeToApp": "„Mokestį pasiima piniginės programėlė.“ Tinklo mokesčiai atitenka kompiuteriams, kurie prideda blokus. Jei programėlė prideda savo mokestį, ji turi jį parodyti.",
+    "sendAgain": "„Tiesiog išsiųsiu dar kartą.“ Pirmoji greičiausiai dar keliauja. Gali sumokėti du kartus.",
+    "pendingLost": "„Laukiama reiškia dingusi.“ Paprastai ji tiesiog laukia eilėje.",
+    "confirmEmail": "„Patvirtinimas yra laiškas.“ Tai naujas blokas grandinėje.",
+    "confirmFriend": "„Patvirtina mano draugas.“ Operaciją patvirtina tik tinklas."
+  },
+  "t1": "Kiekviena [[transaction|operacija]] moka tinklui [[fee|mokestį]].",
+  "t2": "Kai tinklas apkrautas, moki daugiau arba lauki ilgiau.",
+  "t3": "„Laukiama“ nereiškia „dingusi“. Patikrink, prieš siųsdamas iš naujo.",
+  "talk1": "Kur dar žmonės moka daugiau, kad būtų greičiau, pavyzdžiui, už skubų pristatymą?",
+  "talk2": "Ar verčiau mokėtum daugiau, ar lauktum ilgiau? Kada tai svarbu?"
+}

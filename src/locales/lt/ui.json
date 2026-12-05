@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Blockbright",
+    "tagline": "Sužinok, kaip veikia kriptovaliuta ir kaip apsisaugoti, kol dar ne viskas tikra.",
+    "footer": "Nuo 12 metų. Be paskyrų. Niekas nepalieka tavo įrenginio.",
+    "betaTranslation": "Beta vertimas",
+    "skipToContent": "Pereiti prie turinio",
+    "publishedBy": "Paskelbė privatus asmuo",
+    "notAdvice": "Mokymasis, o ne finansinis patarimas."
+  },
+  "nav": {
+    "home": "Pamokos",
+    "glossary": "Žodynas",
+    "settings": "Nustatymai",
+    "about": "Apie",
+    "start": "Pradėti",
+    "language": "Kalba",
+    "wallet": "Piniginė"
+  },
+  "home": {
+    "title": "Tavo kelias",
+    "intro": "Septyni moduliai: nuo to, kas yra pinigai, iki apsisaugojimo nuo sukčių. Viskas su mokomosiomis monetomis, niekada su tikrais pinigais.",
+    "module": "{number} modulis",
+    "start": "Pradėti",
+    "again": "Dar kartą",
+    "comingSoon": "Netrukus",
+    "done": "Atlikta: {score} iš {total} teisingai",
+    "openCount": "Atidaryta {open} iš {total}",
+    "openNow": "Atidaryta",
+    "continueTitle": "Tavo kitas blokas",
+    "startHere": "Pradėk čia",
+    "lessonsDone": "{done}/{total} baigta"
+  },
+  "modules": {
+    "m1": "Kas yra pinigai?",
+    "m2": "Blokų grandinė",
+    "m3": "Piniginės ir raktai",
+    "m4": "Siuntimas ir gavimas",
+    "m5": "Sukčiavimas",
+    "m6": "Rizika ir ažiotažas",
+    "m7": "Taisyklės ir amžius"
+  },
+  "lesson": {
+    "practiceCoins": "Tik mokomosios monetos. Čia nėra tikrų pinigų.",
+    "steps": {
+      "hook": "Situacija",
+      "learn": "Sužinok",
+      "try": "Išbandyk",
+      "check": "Patikrink",
+      "remember": "Įsimink",
+      "before": "Apšilimas",
+      "story": "Tikra istorija",
+      "advice": "Rask klaidą"
+    },
+    "stepOf": "{current} žingsnis iš {total}",
+    "next": "Toliau",
+    "back": "Atgal",
+    "finish": "Baigti",
+    "backToLessons": "Atgal į pamokas",
+    "analogy": "Įsivaizduok taip"
+  },
+  "sim": {
+    "why": "Kodėl?",
+    "whyTitle": "Ką tai reiškia",
+    "whatHappened": "Kas nutiko",
+    "whyItHappened": "Kodėl",
+    "howItWorks": "Kaip tai veikia",
+    "inRealLife": "Tikrame gyvenime",
+    "tellMeMore": "Daugiau",
+    "showLess": "Rodyti mažiau",
+    "rewind": "Išbandyti kitą pasirinkimą",
+    "whatIf": "O jei būčiau pasirinkęs kitaip?",
+    "youChose": "Tavo pasirinkimas: {choice}",
+    "tone": {
+      "good": "Saugus pasirinkimas",
+      "warn": "Rizikingas pasirinkimas",
+      "bad": "Brangi klaida"
+    },
+    "continue": "Tęsti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "unknown": "Nepažįstamasis"
+  },
+  "quiz": {
+    "question": "{current} klausimas iš {total}",
+    "howSure": "Kiek esi tikras?",
+    "confidence": {
+      "unsure": "Nesu tikras",
+      "fairly": "Gana tikras",
+      "certain": "Visiškai tikras"
+    },
+    "check": "Tikrinti atsakymą",
+    "pickAnswer": "Pirmiausia pasirink atsakymą.",
+    "pickConfidence": "Tada pasakyk, kiek esi tikras.",
+    "correct": "Teisingai.",
+    "notQuite": "Ne visai.",
+    "commonBelief": "Dažnas klaidingas įsitikinimas",
+    "next": "Kitas klausimas",
+    "resultsTitle": "Tavo rezultatai",
+    "score": "{score} iš {total} teisingai",
+    "sureButWrong": "{count, plural, =0 {Nė dėl vieno neteisingo atsakymo nebuvai tikras. Gerai įvertinta.} one {Dėl # neteisingo atsakymo buvai tikras. Jį verta pakartoti.} few {Dėl # neteisingų atsakymų buvai tikras. Juos verta pakartoti.} many {Dėl # neteisingo atsakymo buvai tikras. Jį verta pakartoti.} other {Dėl # neteisingų atsakymų buvai tikras. Juos verta pakartoti.}}"
+  },
+  "remember": {
+    "title": "Įsimink",
+    "newTerms": "Nauji žodžiai šioje pamokoje"
+  },
+  "term": {
+    "english": "Terminas anglų kalba",
+    "close": "Uždaryti"
+  },
+  "glossary": {
+    "title": "Žodynas",
+    "intro": "Kiekvienas žodis kartu su anglišku terminu, kurį matysi tikrose platformose.",
+    "search": "Ieškok bet kuria kalba",
+    "empty": "Nė vienas žodis neatitinka paieškos."
+  },
+  "settings": {
+    "title": "Nustatymai",
+    "language": "Kalba",
+    "explainLevel": "Paaiškinimai",
+    "simple": "Paprasti",
+    "simpleHint": "Trumpi ir lengvi. Geriausia 12–13 metų.",
+    "detailed": "Išsamūs",
+    "detailedHint": "Daugiau detalių. „Daugiau“ atsidaro automatiškai.",
+    "progress": "Tavo pažanga",
+    "progressNote": "Tavo pažanga išsaugoma tik šioje naršyklėje, šiame įrenginyje.",
+    "reset": "Atstatyti mano pažangą",
+    "resetConfirm": "Taip, ištrinti mano pažangą",
+    "resetCancel": "Atšaukti",
+    "resetDone": "Tavo pažanga ištrinta."
+  },
+  "about": {
+    "title": "Apie Blockbright",
+    "what": "Blockbright yra nemokama mokymosi programėlė, kuri jauniems žmonėms parodo, kaip veikia kriptovaliuta ir kaip išlikti saugiems. Joje tik simuliacijos: jokių tikrų pinigų, piniginių ar žetonų.",
+    "notAdvice": "Blockbright yra mokymasis, o ne finansinis patarimas. Ji niekada nesako nieko pirkti, parduoti ar laikyti. Tikrose kriptovaliutų platformose reikia būti bent 18 metų.",
+    "privacyTitle": "Privatumas",
+    "privacy": "Blockbright neturi paskyrų ir nerenka asmens duomenų. Tavo pažanga ir nustatymai saugomi tik tavo naršyklėje ir niekur nesiunčiami. Išvalius naršyklės duomenis arba paspaudus „Atstatyti mano pažangą“, jie ištrinami.",
+    "publisherTitle": "Leidėjas",
+    "publisher": "Paskelbė privatus asmuo Suomijoje. Kontaktai bus pridėti prieš paleidimą.",
+    "noAds": "Be reklamų, be sekimo, be žetonų. Nemokamai visam laikui."
+  },
+  "landing": {
+    "badge": "Nemokamos kriptosaugumo pamokos nuo 12 metų",
+    "heroLead": "Kripto —",
+    "heroAccent": "blokas po bloko.",
+    "heroText": "Sužinok su mokomosiomis monetomis, kaip veikia kriptovaliuta ir kaip apsisaugoti. Pasirink, pažiūrėk, kas nutinka, ir sužinok, kodėl būtent taip.",
+    "ctaStart": "Pradėti pirmą pamoką",
+    "ctaHow": "Kaip tai veikia",
+    "heroNote": "Be registracijos · Be reklamų · Niekas nepalieka tavo įrenginio",
+    "heroArtLabel": "Spalvoti blokai, sujungti į grandinę, kuria juda mokomosios monetos",
+    "practiceBadge": "Mokomosios monetos",
+    "promises": {
+      "coin": {
+        "title": "Tik mokomosios monetos",
+        "text": "Kiekviena piniginė, kiekviena moneta ir kiekviena kaina yra simuliacija. Niekas nėra tikri pinigai."
+      },
+      "account": {
+        "title": "Be paskyros",
+        "text": "Be registracijos, be el. pašto, be vardo. Pažanga lieka tavo naršyklėje."
+      },
+      "ads": {
+        "title": "Be reklamų ir žetonų",
+        "text": "Nemokamai visam laikui. Be sekimo, be perkamų žetonų, be finansinių patarimų."
+      },
+      "language": {
+        "title": "Tavo kalba",
+        "text": "Prieinama daugeliu kalbų. Visomis kalbomis, išskyrus anglų, svarbiausi terminai rodomi ir angliškai."
+      }
+    },
+    "explainTitle": "Kiekvienas pasirinkimas turi savo paaiškinimą.",
+    "explainText": "Pasirink neteisingą variantą ir pamatysi, kas nutiko, kodėl, kaip tai veikia ir ką daryti tikrame gyvenime. Tada grįžk atgal ir išbandyk kitą kelią.",
+    "stepsDesc": {
+      "hook": "Tikra akimirka dviem sakiniais",
+      "learn": "Trumpos kortelės, kiekvienoje viena mintis",
+      "try": "Simuliacija su mokomosiomis monetomis",
+      "check": "Testas, kuris klausia, kiek esi tikras",
+      "remember": "Trys dalykai, kuriuos verta įsiminti, ir nauji žodžiai"
+    },
+    "modulesTitle": "Septyni blokai. Vienas kelias.",
+    "modulesText": "Kiekvienas apie 20 minučių: nuo to, kas yra pinigai, iki sukčiavimo atpažinimo.",
+    "parentsTitle": "Drąsiai galima duoti 12 metų vaikui.",
+    "parentsText": "Be paskyrų ir asmens duomenų, todėl nėra ką pasirašyti ir nėra kam nutekėti. Mokymasis, niekada ne finansiniai patarimai, ir jokių nuorodų į biržas.",
+    "parents1": "Be paskyrų ir asmens duomenų",
+    "parents2": "Be reklamų, be sekimo, be žetonų",
+    "parents3": "Veikia bet kuriame telefone, net be interneto",
+    "finalTitle": "Pradėk savo pirmą bloką dabar.",
+    "tryWallet": "Išbandyti mokomąją piniginę"
+  },
+  "modulesDesc": {
+    "m1": "Mainai, pasitikėjimas, retumas ir infliacija",
+    "m2": "Blokai, maišos ir istorija, kurios niekas negali slapta pakeisti",
+    "m3": "Adresai, privatieji raktai, atkūrimo frazės, savarankiškas saugojimas",
+    "m4": "Adresai, mokesčiai ir kodėl išsiųsta moneta nebegrįžta",
+    "m5": "Netikri airdrop, fišingas, žaidimai su prizais ir rug pull",
+    "m6": "Kintamumas, FOMO ir kodėl niekas negali pažadėti pelno",
+    "m7": "Kodėl kripto yra 18+, kas yra KYC, ir mokesčiai"
+  },
+  "results": {
+    "complete": "{number} modulis baigtas",
+    "correct": "teisingi atsakymai",
+    "rememberTitle": "Trys dalykai, kuriuos verta įsiminti"
+  },
+  "walkthrough": {
+    "tag": "Žingsnis po žingsnio",
+    "step": "{current} žingsnis iš {total}",
+    "next": "Kitas žingsnis",
+    "prev": "Ankstesnis žingsnis"
+  },
+  "story": {
+    "tag": "Tai tikrai nutiko",
+    "reveal": "Rodyti atsakymą",
+    "sources": "Šaltiniai"
+  },
+  "advice": {
+    "tag": "Rask blogą patarimą",
+    "hint": "Paliesk kiekvieną eilutę, kuri atrodo kaip blogas ar pavojingas patarimas, ir tada patikrink.",
+    "check": "Tikrinti mano pasirinkimus",
+    "isBad": "Blogas patarimas.",
+    "isOk": "Geras patarimas.",
+    "score": "Teisingai įvertintos eilutės: {right} iš {total}."
+  },
+  "beforeAfter": {
+    "title": "Greitas apšilimas",
+    "intro": "Atsakyk taip, kaip žinai dabar. Kol kas be taškų: pabaigoje pamatysi, ko išmokai.",
+    "start": "Pradėti pamoką",
+    "before": "Prieš",
+    "after": "Po"
+  },
+  "talk": {
+    "title": "Pasikalbėkite namuose",
+    "intro": "Paklausk ko nors namuose. Neteisingų atsakymų nėra."
+  },
+  "review": {
+    "title": "Greitas kartojimas",
+    "intro": "Keli klausimai iš ankstesnių pamokų. Kartojimas vėliau padeda įsiminti.",
+    "done": "Atlikta! Jie sugrįš vėliau, kad geriau įsimintum.",
+    "nothing": "Kol kas nėra ką kartoti. Sugrįžk po kelių dienų.",
+    "cardTitle": "Greitas kartojimas",
+    "cardText": "{count, plural, one {# klausimas vėl laukia} few {# klausimai vėl laukia} many {# klausimo vėl laukia} other {# klausimų vėl laukia}}"
+  },
+  "final": {
+    "title": "Baigiamasis testas",
+    "intro": "{count, plural, one {# klausimas} few {# klausimai} many {# klausimo} other {# klausimų}} iš visų pamokų. Surink 80 %, kad gautum auksinių taisyklių kortelę.",
+    "notAllDone": "Baigei {done} iš {total} pamokų. Pabandyti vis tiek gali.",
+    "start": "Pradėti testą",
+    "passed": "Puiku! Žinai auksines taisykles. Laikyk kortelę matomoje vietoje.",
+    "retry": "Beveik. Reikia {need} teisingų atsakymų. Pakartok pamokas ir bandyk dar kartą.",
+    "again": "Laikyti testą dar kartą",
+    "ready": "Visos pamokos baigtos. Pradėk, kai būsi pasiruošęs.",
+    "anyTime": "Bandyk bet kada"
+  },
+  "rules": {
+    "title": "Auksinės taisyklės",
+    "subtitle": "Septynios taisyklės, kurios saugo tavo monetas",
+    "cardText": "Septynios taisyklės, kurias galima atsispausdinti ar išsaugoti",
+    "footer": "Blockbright · Tik praktikai, ne finansinis patarimas",
+    "print": "Spausdinti arba išsaugoti kaip PDF",
+    "printHint": "Spausdinimo lange pasirink „Išsaugoti kaip PDF“, kad atsisiųstum kortelę.",
+    "r1": {
+      "title": "Tavo atkūrimo frazė yra tik tavo.",
+      "text": "Niekada neįvesk jos svetainėje, pokalbyje ar formoje ir niekam jos nerodyk, net „pagalbai“."
+    },
+    "r2": {
+      "title": "Nemokami pinigai yra spąstai.",
+      "text": "Niekas nepadvigubina tavo monetų. Žaidimai su prizais, kur pirmiausia reikia ką nors išsiųsti ar prijungti, yra sukčiavimas."
+    },
+    "r3": {
+      "title": "Jei tave skubina, sulėtink.",
+      "text": "Spaudimas, slaptumas ir atgalinis skaičiavimas yra pavojaus ženklai. Tikra galimybė per dešimt minučių neišnyksta."
+    },
+    "r4": {
+      "title": "Patikrink adresą, tada patikrink dar kartą.",
+      "text": "Palygink pirmus ir paskutinius simbolius ir pirmiausia išsiųsk mažą bandomąją sumą. Išsiųsta operacija yra galutinė."
+    },
+    "r5": {
+      "title": "Naudok tik tai, ką gali sau leisti prarasti.",
+      "text": "Kainos gali greitai kristi. Niekada nesiskolink pinigų kriptovaliutai pirkti."
+    },
+    "r6": {
+      "title": "Eik prie šaltinio pats.",
+      "text": "Pats įvesk svetainės adresą arba atidaryk oficialią programėlę. Nepasitikėk nuorodomis žinutėse."
+    },
+    "r7": {
+      "title": "Pasikalbėk su tuo, kuo pasitiki.",
+      "text": "Prieš pirmą tikrą žingsnį arba kai kas nors atrodo keista, paklausk tėvų ar kito suaugusiojo, kuriuo pasitiki."
+    }
+  },
+  "wallet": {
+    "title": "Mokomoji piniginė",
+    "intro": "Tavo paties žaislinė piniginė. Mokomosios monetos nieko nevertos ir niekada nepalieka šio įrenginio.",
+    "balanceShort": "{count, plural, one {Likutis: # moneta} few {Likutis: # monetos} many {Likutis: # monetos} other {Likutis: # monetų}}",
+    "balanceLabel": "Likutis mokomosiomis monetomis",
+    "lost": "{count, plural, one {Prarasta # mokomoji moneta} few {Prarastos # mokomosios monetos} many {Prarasta # mokomosios monetos} other {Prarasta # mokomųjų monetų}}",
+    "safe": "Neprarasta nė viena moneta",
+    "address": "Tavo adresas",
+    "copy": "Kopijuoti adresą",
+    "copied": "Nukopijuota",
+    "tab": {
+      "send": "Siųsti",
+      "receive": "Gauti",
+      "seed": "Frazė",
+      "history": "Istorija"
+    },
+    "pickFriend": "Pasirink draugą arba įklijuok adresą, kurį tau davė.",
+    "addressField": "Adresas",
+    "amount": "Suma",
+    "fee": "Tinklo mokestis",
+    "total": "Iš viso",
+    "feeNote": "{count, plural, one {Kiekvienas siuntimas kainuoja # monetą tinklo mokesčio.} few {Kiekvienas siuntimas kainuoja # monetas tinklo mokesčio.} many {Kiekvienas siuntimas kainuoja # monetos tinklo mokesčio.} other {Kiekvienas siuntimas kainuoja # monetų tinklo mokesčio.}}",
+    "review": "Peržiūrėti",
+    "reviewTitle": "Patikrink prieš siųsdamas",
+    "to": "Kam",
+    "unknownAddress": "Ne iš tavo draugų",
+    "edit": "Redaguoti",
+    "confirm": "Siųsti dabar",
+    "irreversible": "Išsiųstų monetų atgauti negalima. Palygink pirmus ir paskutinius simbolius su adresu, kurį tau davė.",
+    "typoTip": "Patarimas: pakeisk vieną simbolį Mia adrese ir pabandyk siųsti. Pažiūrėk, kas nutiks.",
+    "err": {
+      "address": "Tai neatrodo kaip mokomasis adresas. Jie prasideda bb1 ir turi 30 simbolių.",
+      "typo": "Šiame adrese yra rašybos klaida: jo kontrolinis simbolis nesutampa. Daug tikrų piniginių pastebi tokias klaidas, bet ne visos, todėl visada tikrink ir pats.",
+      "self": "Tai tavo paties adresas.",
+      "amount": "Įvesk sveiką monetų skaičių, ne mažiau kaip 1.",
+      "funds": "Nepakanka monetų. Nepamiršk tinklo mokesčio."
+    },
+    "receiveText": "Kad tau sumokėtų, duok savo adresą kitam žmogui. Į jį monetas gali siųsti bet kas, bet išimti jas gali tik tavo raktai.",
+    "ask": "Paprašyti 10 monetų ({name})",
+    "seedWarn": "Tai mokomoji atkūrimo frazė. Tikrame gyvenime niekada niekam jos nerodyk, niekada neįvesk svetainėje ir laikyk ją ant popieriaus, neprisijungus.",
+    "show": "Rodyti mano mokomąją frazę",
+    "hide": "Paslėpti",
+    "pending": "Laukiama tinklo patvirtinimo…",
+    "kind": {
+      "start": "Pradinės monetos",
+      "reset": "Nauja pradžia",
+      "lesson": "Prarasta pamokoje: {title}",
+      "receive": "Nuo: {name}",
+      "send": "Kam: {name}"
+    },
+    "reset": "Pradėti iš naujo su 100 monetų",
+    "resetConfirm": "Pradėti iš naujo? Likutis vėl bus 100 mokomųjų monetų.",
+    "resetYes": "Taip, pradėti iš naujo",
+    "cancel": "Atšaukti"
+  },
+  "read": {
+    "start": "Skaityti garsiai",
+    "stop": "Sustabdyti skaitymą"
+  }
+}

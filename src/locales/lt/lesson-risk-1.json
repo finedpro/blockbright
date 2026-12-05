@@ -1,0 +1,100 @@
+{
+  "title": "Ažiotažas, FOMO ir rug pull",
+  "hook": "Visa mokykla kalba apie naują monetą. Vaizdo įraše sakoma, kad šią savaitę ji pakilo 500 % ir kad „dar ne per vėlu“. Jauti, kad kažką praleidi.",
+  "card1": "Šis jausmas turi pavadinimą: FOMO, baimė ką nors praleisti. Ažiotažas sukurtas tam, kad jį jaustum, nes skubantys žmonės nesustoja patikrinti.",
+  "analogy1": "Ažiotažas yra kaip minia, bėganti į parduotuvę. Tu irgi pradedi bėgti, nežinodamas kodėl. Kartais ten išpardavimas. Kartais priekyje bėga tie, kurie parduoda.",
+  "card2": "Kriptovaliutų kainų [[volatility|kintamumas]] didelis. Moneta gali per savaitę padvigubėti, o kitą savaitę prarasti 90 %. Dažnai pirmi parduoda tie, kurie ją reklamavo.",
+  "card3": "Per [[rug-pull|rug pull]] monetos kūrėjai išpučia ažiotažą, pasiima pirkėjų pinigus ir su jais dingsta. Kaina nukrenta beveik iki nulio, dažnai per kelias minutes.",
+  "story": {
+    "title": "Moneta, pavadinta serialo vardu",
+    "body": "2021 m. spalio pabaigoje pasirodė nauja moneta SQUID, nuoroda į populiarų serialą „Kalmarų žaidimas“, nors serialo kūrėjai su ja neturėjo nieko bendra. Iki lapkričio 1 d. jos kaina pakilo nuo maždaug vieno cento iki beveik 2800 JAV dolerių. Bet pirkėjai suprato, kad negali jos parduoti. Tada anoniminiai kūrėjai dingo su maždaug 3,38 milijono dolerių, ir kaina per kelias minutes sugriuvo beveik iki nulio.",
+    "question": "Kokius pavojaus ženklus pirkėjai galėjo pastebėti?",
+    "answer": "Kūrėjai buvo anoniminiai, moneta naudojo garsų pavadinimą be leidimo, kaina kilo neįmanomu greičiu, o kai kurie pirkėjai sakė negalintys parduoti. Jei negali išeiti, tai ne investicija. Tai spąstai."
+  },
+  "adviceIntro": "Vaizdo įrašas apie naują monetą surinko milijonus peržiūrų. Kurių eilučių nesilaikytum?",
+  "advice": {
+    "l1": {
+      "text": "Įdėk visas savo santaupas. Gyveni tik kartą!",
+      "why": "Niekada nedėk daugiau, nei gali sau leisti visiškai prarasti. Kaina gali nukristi iki nulio."
+    },
+    "l2": {
+      "text": "Pasiskolink pinigų iš draugų, kad nusipirktum daugiau dabar.",
+      "why": "Jei kaina nukris, prarasi monetas ir vis tiek būsi skolingas."
+    },
+    "l3": {
+      "text": "Naudok tik tuos pinigus, kurių praradimas neskaudėtų.",
+      "why": "Kriptovaliutų kainos gali sugriūti. Naudodamas tik tai, ką gali prarasti, apsisaugai."
+    },
+    "l4": {
+      "text": "Niekada neparduok, net jei griūva. Diamond hands!",
+      "why": "Tokie šūkiai išlaiko pirkėjus, kol reklamuotojai parduoda. Susidaryk savo planą."
+    },
+    "l5": {
+      "text": "Patikrink, kas sukūrė monetą ir ar ją tikrai galima parduoti.",
+      "why": "Anoniminiai kūrėjai ir monetos, kurių negalima parduoti, yra klasikiniai rug pull ženklai."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "Draugas sako: „Ši moneta kyla 50 % per dieną! Įdėk savo gimtadienio pinigus dabar, kol ne per vėlu!“",
+      "all": {
+        "label": "Įdėti visus gimtadienio pinigus",
+        "before": "Išleidi visus gimtadienio pinigus šiai monetai.",
+        "what": "Po dviejų dienų kūrėjai pardavė savo monetas, ir kaina nukrito 95 %. Gimtadienio pinigų beveik neliko.",
+        "why": "Kai kaina kyla taip greitai, tai dažnai ažiotažas, o jį pradėję parduoda vėliau atėjusiems.",
+        "how": "Kaina kyla tik tol, kol ateina nauji pirkėjai. Kai jie nustoja ateiti, ji gali sugriūti.",
+        "realLife": "Niekada nedėk pinigų, kurių negali sau leisti prarasti, ir niekada todėl, kad kas nors sako „dabar arba niekada“."
+      },
+      "little": {
+        "label": "Įdėti tik truputį, kad išbandytum",
+        "before": "Įdedi mažą dalį savo pinigų.",
+        "what": "Kaina sugriuvo, ir tavo maža suma beveik dingo. Skauda mažiau, bet vis tiek prarasta.",
+        "why": "Išleidus mažiau žala mažesnė, bet bloga moneta netampa gera.",
+        "how": "Net maži pirkiniai papildo pinigus, kuriuos pasiima pirmieji pardavėjai.",
+        "realLife": "Laikyti sumas mažas yra protinga. Pirmiausia patikrinti monetą — dar protingiau."
+      },
+      "research": {
+        "label": "Palaukti ir pirmiausia patikrinti monetą",
+        "before": "Ieškai, kas sukūrė monetą ir ar žmonės gali ją parduoti.",
+        "what": "Radai anoniminius kūrėjus ir pasakojimus apie žmones, kurie negali parduoti. Pinigai liko tau.",
+        "why": "Tikros galimybės nedingsta per dieną. Laikas patikrinimui apsaugo nuo ažiotažo.",
+        "how": "Ažiotažas veikia skubindamas žmones. Sulėtinus spąstai nesuveikia.",
+        "realLife": "Paklausk savęs: kas ją sukūrė, ar galėsiu ją parduoti ir kas bus, jei ji nukris iki nulio?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Moneta šią savaitę pakilo 500 %, ir visi apie ją kalba. Kaip protinga elgtis?",
+    "a": "Pirkti dabar, kol nepraleidai progos",
+    "b": "Sulėtinti ir patikrinti, kas ją sukūrė ir ar galėtum ją parduoti",
+    "c": "Pirkti, nes jei visi apie ją kalba, ji turi būti saugi",
+    "explanation": "FOMO ir ažiotažas skatina veikti greitai. Apsaugo tai, kad sulėtini ir patikrini."
+  },
+  "q2": {
+    "prompt": "Kas yra rug pull?",
+    "a": "Kūrėjai išpučia monetą, pasiima pirkėjų pinigus ir dingsta",
+    "b": "Įprastas nedidelis kainos kritimas",
+    "c": "Kažkas, kas nutinka tik mažytėms monetoms, apie kurias niekas negirdėjo",
+    "explanation": "Per rug pull žmonės už monetos pasiima pinigus ir dingsta, palikdami pirkėjams beveik nieko vertas monetas."
+  },
+  "q3": {
+    "prompt": "Kiek reikėtų įdėti į rizikingą monetą?",
+    "a": "Viską, kad pelnas būtų didžiausias",
+    "b": "Pasiskolinti dar truputį, nes kaina kils",
+    "c": "Tik tiek, kiek gali visiškai prarasti be skausmo",
+    "explanation": "Kriptovaliutų kainos gali nukristi iki nulio. Naudok tik pinigus, kuriuos gali sau leisti prarasti, ir niekada nesiskolink pirkimui."
+  },
+  "misc": {
+    "fomoBuy": "„Jei nenupirksiu dabar, praleisiu amžinai.“ Ažiotažas sukurtas tam, kad taip jaustumeisi. Tikros galimybės duoda laiko patikrinti.",
+    "popularSafe": "„Jei visi apie ją kalba, ji turi būti saugi.“ Populiari nereiškia saugi. Rug pull reikia minių.",
+    "normalDip": "„Rug pull tėra įprastas kritimas.“ Tai sukčiavimas: kūrėjai pasiima pinigus ir dingsta.",
+    "onlyBigCoins": "„Tai paliečia tik mažytes nežinomas monetas.“ Apie SQUID rašė naujienos, prieš jai sugriūnant.",
+    "allIn": "„Įdėti viską dėl didžiausio pelno.“ Kuo daugiau įdedi, tuo daugiau gali prarasti.",
+    "borrow": "„Skolintis gerai, jei kaina kils.“ To niekas nežino. Jei ji kris, skola liks."
+  },
+  "t1": "Ažiotažas ir FOMO sukurti tave skubinti. Sulėtink ir patikrink.",
+  "t2": "Naudok tik pinigus, kuriuos gali visiškai prarasti. Niekada nesiskolink pirkimui.",
+  "t3": "Anoniminiai kūrėjai ir monetos, kurių negalima parduoti, yra [[rug-pull|rug pull]] ženklai.",
+  "talk1": "Ar esi kada nors nusipirkęs ką nors, nes tai turėjo visi? Kaip sekėsi?",
+  "talk2": "Jei turėtum 50 eurų, kiek iš jų būtum pasiruošęs visiškai prarasti?"
+}

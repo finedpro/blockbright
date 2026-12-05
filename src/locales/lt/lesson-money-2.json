@@ -1,0 +1,71 @@
+{
+  "title": "Ne visos monetos vienodos",
+  "hook": "Draugas sako: „Kriptovaliutų yra tūkstančiai. Bet iš esmės jos visos yra bitkoinas, ar ne?“",
+  "card1": "Bitkoinas buvo pirmoji [[cryptocurrency|kriptovaliuta]]. Nuo tada atsirado tūkstančiai kitų. Kai kurios turi savo [[blockchain|blokų grandinę]], kitos yra [[token|žetonai]], sukurti jau esamoje blokų grandinėje.",
+  "analogy1": "Monetos ir žetonai yra kaip šalies valiuta ir dovanų kortelės. Valiuta tinka visoje šalyje. Dovanų kortelė naudoja tą pačią sistemą, bet verta tiek, kiek verta ją išleidusi parduotuvė.",
+  "card2": "[[stablecoin|Stabilioji moneta]] stengiasi visada būti tiek pat verta kiek įprasti pinigai, pavyzdžiui, 1 euras ar 1 doleris. Ji tokia saugi, kokia saugi įmonė ar taisyklės, kurios ją išlaiko stabilią.",
+  "card3": "Memų monetos kuriamos dėl juoko ar ažiotažo, dažnai per kelias minutes. Dauguma niekam nenaudingos, o jų kaina priklauso tik nuo dėmesio.",
+  "sim": {
+    "newcoin": {
+      "prompt": "Klasės draugas tau rodo visiškai naują žetoną „SchoolCoin“ ir sako, kad tai „kaip bitkoinas, tik tu esi tarp pirmųjų“.",
+      "buy": {
+        "label": "Iškart nusipirkti už 10 mokomųjų monetų",
+        "before": "Iškeiti 10 mokomųjų monetų į SchoolCoin.",
+        "what": "Kitą dieną kūrėjas viską pardavė. SchoolCoin nieko neverta, o tavo 10 mokomųjų monetų prarastos.",
+        "why": "Bet kas gali sukurti naują žetoną per kelias minutes. „Kaip bitkoinas“ yra šūkis, o ne faktas.",
+        "how": "Sukurti žetoną esamoje blokų grandinėje užtenka kelių paspaudimų. Todėl jų yra tūkstančiai.",
+        "realLife": "Būti tarp pirmųjų svarbu tik tada, kai moneta rimta. Dauguma naujų žetonų žlunga."
+      },
+      "compare": {
+        "label": "Paklausti, kuo jis skiriasi nuo bitkoino",
+        "before": "Klausi, kuo SchoolCoin ypatinga.",
+        "what": "Jis negali paaiškinti nieko, išskyrus tai, kad „ji kils“. Nieko nepraradai.",
+        "why": "Monetai reikia priežasties egzistuoti. Jei niekas negali pasakyti, kam ji reikalinga, lieka tik ažiotažas.",
+        "how": "Bitkoinas turi savo tinklą, kurį palaiko tūkstančiai kompiuterių. Naujas žetonas dažnai turi vieną kūrėją, kuriam priklauso didelė dalis.",
+        "realLife": "Jei visi atsakymai tik apie kainą, būk atsargus."
+      },
+      "research": {
+        "label": "Patikrinti, kas jį sukūrė, kam jis reikalingas ir kas juo naudojasi",
+        "before": "Ištiri žetoną prieš nuspręsdamas.",
+        "what": "Sužinai, kad jį vakar sukūrė anoniminė paskyra, kuriai priklauso didžioji dalis. Atsisakai ir pasilieki savo monetas.",
+        "why": "Kelios minutės patikrinimo atskleidė pavojaus ženklus, kuriuos slėpė ažiotažas.",
+        "how": "Blokų naršyklės rodo, kada žetonas sukurtas ir kiek piniginių jį turi.",
+        "realLife": "Prieš pasitikėdamas nauja moneta, klausk: kas ją sukūrė, kam ji reikalinga ir kas ja naudojasi?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas yra stabilioji moneta?",
+    "a": "Moneta, kuri stengiasi būti tiek pat verta kiek įprasti pinigai",
+    "b": "Moneta, kuri niekada negali prarasti vertės",
+    "c": "Kitas bitkoino pavadinimas",
+    "explanation": "Stabilioji moneta stengiasi išsilaikyti, pavyzdžiui, 1 euro ar 1 dolerio lygyje. Ji tokia saugi, kokie patikimi tie, kurie ją išlaiko stabilią."
+  },
+  "q2": {
+    "prompt": "Visiškai naujas žetonas yra „kaip bitkoinas, tik tu esi tarp pirmųjų“. Kas teisinga?",
+    "a": "Būti tarp pirmųjų reiškia praturtėti",
+    "b": "Bet kas gali sukurti žetoną per kelias minutes, todėl pirmiausia jį patikrink",
+    "c": "Žetonas didelėje blokų grandinėje toks pat saugus kaip bitkoinas",
+    "explanation": "Sukurti žetoną lengva ir pigu. Dauguma naujų žetonų žlunga, todėl patikrink, kas jį sukūrė ir kodėl."
+  },
+  "q3": {
+    "prompt": "Kas lemia memų monetos kainą?",
+    "a": "Kam ją galima naudoti",
+    "b": "Daugiausia dėmesys ir ažiotažas",
+    "c": "Jos kūrėjo pažadas",
+    "explanation": "Dauguma memų monetų niekam nenaudingos. Jų kaina kyla ir krenta kartu su dėmesiu."
+  },
+  "misc": {
+    "stableIsSafe": "„Stabili reiškia, kad negali žlugti.“ Stabilioji moneta tokia saugi, kokie patikimi tie, kurie ją išlaiko stabilią. Kai kurios žlugo.",
+    "stableIsBitcoin": "„Stabilioji moneta yra bitkoinas.“ Bitkoino kaina labai keičiasi. Stabiliosios monetos stengiasi nesikeisti.",
+    "earlyRich": "„Būti tarp pirmųjų reiškia praturtėti.“ Tai apsimoka tik tada, kai moneta rimta. Dauguma naujų žetonų galiausiai nieko neverti.",
+    "sameAsBitcoin": "„Jis didelėje blokų grandinėje, vadinasi, saugus.“ Blokų grandinė gali būti saugi, o žetonas joje — nieko nevertas.",
+    "memeValue": "„Memų monetos kažkam naudingos.“ Dauguma niekam nenaudingos. Kaina yra tik dėmesys.",
+    "memeGuaranteed": "„Kūrėjas garantuoja kainą.“ Niekas negali garantuoti kainos."
+  },
+  "t1": "Yra tūkstančiai monetų ir [[token|žetonų]]. Dauguma neturi nieko bendra su bitkoinu.",
+  "t2": "[[stablecoin|Stabilioji moneta]] stengiasi išsilaikyti ties 1 euru ar 1 doleriu, bet tokia saugi, kokie patikimi tie, kurie ją išlaiko stabilią.",
+  "t3": "Prieš pasitikėdamas nauja moneta, klausk, kas ją sukūrė, kam ji reikalinga ir kas ja naudojasi.",
+  "talk1": "Kaip manai, kodėl kasdien sukuriama tiek daug naujų monetų?",
+  "talk2": "Kokias dovanų korteles ar lojalumo taškus naudojame namuose? Kuo jie panašūs į žetonus?"
+}

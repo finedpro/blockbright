@@ -1,0 +1,77 @@
+{
+  "title": "Kas pinigus paverčia pinigais?",
+  "hook": "Tavo klasė nusprendžia mokyklos mugėje naudoti butelių kamštelius kaip pinigus. Staiga už vieną kamštelį galima nusipirkti sausainį. Bet kodėl kas nors apskritai priimtų kamštelį?",
+  "card1": "Pinigai veikia, nes žmonės jais pasitiki ir sutaria juos naudoti. Gerus pinigus lengva nešiotis, lengva padalyti, sunku padirbti, ir žmonės tiki, kad rytoj jie vis dar kažko bus verti.",
+  "analogy1": "Pinigai yra kaip taškai žaidime. Taškai svarbūs tik tol, kol visi žaidžia pagal tas pačias taisykles. Jei žaidėjai nustoja jais tikėti, taškai nebėra nieko verti.",
+  "card2": "[[cryptocurrency|Kriptovaliuta]] yra skaitmeniniai pinigai, kurių nevaldo nei bankas, nei valstybė. Vietoj to kompiuterių tinklas [[blockchain|blokų grandinėje]] užrašo, kas ką turi.",
+  "card3": "Kriptovaliutos kaina yra tiesiog suma, kurią žmonės pasiruošę už ją sumokėti būtent dabar. Ji nuolat keičiasi, kartais stipriai per vieną dieną. Tai vadinama [[volatility|kintamumu]].",
+  "story": {
+    "title": "Dvi garsiausios picos kriptovaliutų pasaulyje",
+    "body": "2010 m. gegužės 22 d. programuotojas iš Floridos Laszlo Hanyeczas už dvi picas sumokėjo 10 000 bitkoinų. Tai pirmas žinomas atvejis, kai kas nors už bitkoinus nusipirko tikrą daiktą. Tada tos monetos buvo vertos apie 41 JAV dolerį. Po daugelio metų tie patys 10 000 bitkoinų buvo verti šimtų milijonų dolerių, kartais net daugiau nei milijardo.",
+    "question": "Ar tai buvo blogas sandoris?",
+    "answer": "Ne tuo metu. Niekas nežinojo, kas bus, o šis pirkinys padėjo parodyti, kad bitkoinas gali veikti kaip pinigai. Tikroji pamoka: kriptovaliutų kainos gali labai stipriai keistis į bet kurią pusę, ir niekas iš anksto nežino, į kurią."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "Mokyklos mugėje klasės draugas siūlo tau 20 savo naujų „ClassCoin“ už tavo telefono įkroviklį. Jis sako, kad kitą savaitę ClassCoin bus daug verti.",
+      "accept": {
+        "label": "Iškeisti įkroviklį į 20 ClassCoin",
+        "before": "Atiduodi įkroviklį ir gauni 20 ClassCoin.",
+        "what": "Kitą savaitę ClassCoin beveik niekam nereikia. Už juos nieko nenusipirksi, o įkroviklio nebeturi.",
+        "why": "Daiktas vertas tiek, kiek kiti pasiruošę už jį duoti. Pažadas, kad jis „bus daug vertas“, nėra vertė.",
+        "how": "Pinigams reikia žmonių, kurie juos priima. Jei ClassCoin niekas kitas nenaudoja, nėra su kuo jų iškeisti.",
+        "realLife": "Kasmet atsiranda tūkstančiai naujų monetų, ir daugelis galiausiai beveik nieko neverta. Prieš pasitikėdamas moneta, išsiaiškink, kas ja iš tikrųjų naudojasi."
+      },
+      "ask": {
+        "label": "Paklausti, kas dar priima ClassCoin",
+        "before": "Klausi, kur juos galima išleisti.",
+        "what": "Jis atsako: „Greitai visi.“ Kol kas juos naudoja tik du jo draugai. Nieko nepraradai, bet ir tikro atsakymo negavai.",
+        "why": "Geras klausimas! Bet „greitai“ yra spėjimas. Pinigų vertė priklauso nuo to, kas juos priima šiandien.",
+        "how": "Pinigus, kuriuos naudoja mažai žmonių, sunku išleisti, o jų kaina gali smarkiai šokinėti.",
+        "realLife": "Klausti yra protinga. Jei vietoj faktų atsako pažadais, būk atsargus."
+      },
+      "keep": {
+        "label": "Pasilikti įkroviklį arba paprašyti įprastų pinigų",
+        "before": "Atsisakai arba paprašai sumokėti eurais.",
+        "what": "Tau lieka naudingas daiktas arba gauni pinigų, kuriuos mugėje tikrai gali išleisti.",
+        "why": "Eurus priima visoje mugėje. ClassCoin kol kas niekur nepriima.",
+        "how": "Pinigai veikia dėl pasitikėjimo ir plataus naudojimo. Pasirinkai pinigus, kuriais žmonės jau pasitiki.",
+        "realLife": "Prieš keisdamas ką nors tikro į naują monetą, paklausk savęs: kas ją priima ir ar rytoj galėsiu atgauti savo vertę?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas pinigams suteikia vertę?",
+    "a": "Žmonės jais pasitiki ir sutaria juos naudoti",
+    "b": "Jie pagaminti iš ko nors reto, pavyzdžiui, aukso",
+    "c": "Tas, kas juos sukūrė, sako, kad jie vertingi",
+    "explanation": "Pinigai veikia, kai daug žmonių jais pasitiki ir juos priima. Eurai, kamšteliai ir bitkoinas — visi nuo to priklauso."
+  },
+  "q2": {
+    "prompt": "Kas užtikrina, kad tokia kriptovaliuta kaip bitkoinas veiktų?",
+    "a": "Bankas Šveicarijoje",
+    "b": "Kompiuterių tinklas, kurių visų registras tas pats",
+    "c": "Niekas, todėl bet kas gali pakeisti registrą",
+    "explanation": "Kriptovaliuta veikia kompiuterių tinkle. Visi turi to paties registro — blokų grandinės — kopiją ir laikosi tų pačių taisyklių."
+  },
+  "q3": {
+    "prompt": "Vakar monetos kaina pakilo 40 %. Ką žinai apie rytojų?",
+    "a": "Ji ir toliau kils",
+    "b": "Nieko tikro. Ji gali smarkiai pakilti arba nukristi",
+    "c": "Dabar ji nebegali smarkiai nukristi",
+    "explanation": "Kriptovaliutų kainos kintamos: jos gali smarkiai pakilti arba nukristi, labai greitai. Rytojaus kainos nežino niekas."
+  },
+  "misc": {
+    "goldOnly": "„Pinigai turi būti padengti auksu.“ Dauguma šiandienos pinigų nėra padengti. Jie veikia, nes žmonės jais pasitiki ir juos priima.",
+    "creatorSays": "„Jei kūrėjas sako, kad tai vertinga, taip ir yra.“ Vertę lemia tai, ką kiti duoda mainais, o ne kūrėjo pažadai.",
+    "bankRuns": "„Bitkoiną valdo bankas.“ Jo nevaldo nei bankas, nei valstybė. Registrą palaiko kompiuterių tinklas visame pasaulyje.",
+    "anyoneChanges": "„Nėra viršininko, todėl bet kas gali pakeisti registrą.“ Tinklas laikosi griežtų taisyklių, o senus įrašus pakeisti nepaprastai sunku.",
+    "trendContinues": "„Jei kyla, toliau kils.“ Praeities judėjimai nieko nežada ateičiai. Kaina gali apsisukti per kelias minutes.",
+    "safeAfterRise": "„Po didelio kilimo saugu.“ Po didelio kilimo dažnai seka didelis kritimas. Tai ir yra kintamumas."
+  },
+  "t1": "Pinigai veikia, nes žmonės jais pasitiki ir juos priima.",
+  "t2": "[[cryptocurrency|Kriptovaliuta]] yra skaitmeniniai pinigai, kuriuos palaiko kompiuterių tinklas, o ne bankas.",
+  "t3": "Kriptovaliutų kainos gali keistis stipriai ir greitai. Rytojaus kainos nežino niekas.",
+  "talk1": "Ką mūsų šeimos žmonės naudojo kaip pinigus, kai buvo jauni? Kaip pasikeitė mokėjimo būdai?",
+  "talk2": "Ar pasitikėtum moneta, kuria naudojasi tik keli žmonės? Kodėl?"
+}

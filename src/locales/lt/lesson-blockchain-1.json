@@ -1,0 +1,78 @@
+{
+  "title": "Kaip blokų grandinė veda apskaitą",
+  "hook": "Tu su draugais turi bendrą sąsiuvinį, kuriame užrašyta, kas kam skolingas saldainių. Vieną dieną kažkas slapta ištrina eilutę. Kaip galėtum tai pastebėti?",
+  "card1": "[[blockchain|Blokų grandinė]] yra bendras kiekvienos [[transaction|operacijos]] registras. Tūkstančiai kompiuterių turi tą pačią kopiją, todėl niekas negali jos slapta pakeisti.",
+  "analogy1": "Įsivaizduok klasės sąsiuvinį, kurio tikslią kopiją turi kiekvienas mokinys. Jei kas nors pakeičia savąją, ji nebesutampa su kitomis, ir klasė ją ignoruoja.",
+  "card2": "Operacijos sujungiamos į [[block|bloką]]. Kiekvienas naujas blokas susietas su ankstesniu kaip grandinės grandys. Pakeitus seną bloką, sugestų visos po jo esančios grandys.",
+  "walk": {
+    "title": "Kas vyksta, kai siunti monetą",
+    "f1": "Paspaudi „Siųsti“. Piniginė pasirašo operaciją tavo [[private-key|privačiuoju raktu]], kad įrodytų, jog monetos tavo.",
+    "f2": "Operacija keliauja į tinklą. Kompiuteriai patikrina, ar parašas teisingas ir ar monetas tikrai turi.",
+    "f3": "Patikrintos operacijos sudedamos į naują bloką, kuris pridedamas grandinės gale.",
+    "f4": "Kiekvienas kompiuteris atnaujina savo kopiją. Operacija įrašyta visam laikui, ir bet kas gali ją peržiūrėti."
+  },
+  "card3": "Dauguma blokų grandinių yra viešos. Bet kas gali matyti, kurie [[address|adresai]] kada ir į kuriuos siuntė monetas. Tavo vardo ten nėra, bet pėdsakas lieka visam laikui.",
+  "sim": {
+    "record": {
+      "prompt": "Draugas sako, kad išsiuntė tau 30 monetų. Jis rodo ekrano kopiją su užrašu „Išsiųsta!“.",
+      "trust": {
+        "label": "Patikėti ekrano kopija",
+        "before": "Laikai ekrano kopiją įrodymu, kad monetos išsiųstos.",
+        "what": "Monetos taip ir neatėjo. Ekrano kopija buvo pataisyta.",
+        "why": "Ekrano kopija yra tik paveikslėlis, o paveikslėlį gali pakeisti bet kas.",
+        "how": "Įrodymas yra pati blokų grandinė, o ne jos paveikslėlis. Kiekvieną tikrą operaciją galima rasti blokų naršyklės svetainėje.",
+        "realLife": "Niekada nepriimk ekrano kopijos kaip mokėjimo įrodymo. Patikrink savo piniginę arba blokų naršyklę."
+      },
+      "wait": {
+        "label": "Šiek tiek palaukti ir tikėtis",
+        "before": "Lauki, ar kas nors nutiks.",
+        "what": "Niekas nepasikeitė. Vis dar nežinai, ar jis ką nors išsiuntė.",
+        "why": "Laukimas neduoda faktų. Jei operacija būtų tikra, įrašas jau egzistuotų.",
+        "how": "Dauguma blokų grandinių patvirtina operaciją per sekundes ar minutes, ir jos būseną galima patikrinti iškart.",
+        "realLife": "Nelauk ir nespėliok. Patikrink."
+      },
+      "check": {
+        "label": "Rasti operaciją savo piniginėje",
+        "before": "Atidarai piniginę ir ieškai gaunamos operacijos.",
+        "what": "Gaunamos operacijos nėra. Sužinojai tai iškart, be ginčų.",
+        "why": "Piniginė skaito bendrą registrą. Jei to nėra blokų grandinėje, to neįvyko.",
+        "how": "Piniginės ir blokų naršyklės rodo kiekvieną operaciją į tavo adresą su laiku ir suma.",
+        "realLife": "Tiesą rodo tavo piniginė arba blokų naršyklė. Ekrano kopijos ir pažadai — ne."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kodėl blokų grandinėje taip sunku pakeisti seną operaciją?",
+    "a": "Tūkstančiai kompiuterių turi tą pačią kopiją, o blokai susieti tarpusavyje",
+    "b": "Ją saugo stiprus slaptažodis",
+    "c": "Tai nesunku: administratorius gali ištrinti klaidas",
+    "explanation": "Kiekvienas blokas susietas su ankstesniu, o kopijas turi tūkstančiai kompiuterių. Norint pakeisti praeitį, reikėtų vienu metu pakeisti beveik visas kopijas."
+  },
+  "q2": {
+    "prompt": "Ką bet kas gali matyti viešoje blokų grandinėje?",
+    "a": "Nieko, kripto yra visiškai privatu",
+    "b": "Tavo vardą ir namų adresą",
+    "c": "Kurie adresai kiek ir į kuriuos siuntė, ir kada",
+    "explanation": "Dauguma blokų grandinių yra vieši registrai. Matyti adresai, sumos ir laikai, todėl pagalvok prieš dalindamasis savo adresu."
+  },
+  "q3": {
+    "prompt": "Draugas rodo ekrano kopiją, kad tau sumokėjo. Kas yra tikras įrodymas?",
+    "a": "Ekrano kopija",
+    "b": "Operacija, matoma tavo piniginėje arba blokų naršyklėje",
+    "c": "Draugo žodis",
+    "explanation": "Blokų grandinė yra bendras registras. Jei operacija ten yra, ji įvyko. Jei ne — neįvyko."
+  },
+  "misc": {
+    "passwordProtected": "„Blokų grandinę saugo stiprus slaptažodis.“ Ne slaptažodis, o tūkstančiai vienodų kopijų ir susieti blokai.",
+    "adminDeletes": "„Administratorius gali ištrinti klaidas.“ Administratoriaus nėra. Patvirtintos operacijos niekas negali ištrinti.",
+    "fullyPrivate": "„Kripto yra visiškai privatu.“ Daugumoje blokų grandinių operacijos viešos, ir pėdsakas lieka visam laikui.",
+    "namesVisible": "„Mano vardas ir adresas yra blokų grandinėje.“ Vardų ten nėra, bet adresai ir sumos yra, ir kartais juos galima susieti su žmonėmis.",
+    "screenshotProof": "„Ekrano kopija tai įrodo.“ Paveikslėlius lengva pataisyti. Įrodymas yra blokų grandinėje.",
+    "friendWord": "„Jei draugas taip sako, tai tiesa.“ Net sąžiningi draugai klysta. Registras rodo, kas iš tikrųjų įvyko."
+  },
+  "t1": "[[blockchain|Blokų grandinė]] yra bendras registras, kurį palaiko tūkstančiai kompiuterių.",
+  "t2": "Blokai susieti, todėl praeities negalima slapta pakeisti.",
+  "t3": "Tikrink savo piniginę arba blokų naršyklę. Ekrano kopija nėra įrodymas.",
+  "talk1": "Kur dar žmonės veda bendrą apskaitą, kuria visi pasitiki, pavyzdžiui, lankomumo žurnalą ar rezultatų lentelę?",
+  "talk2": "Ar gerai, ar blogai, kad bet kas gali matyti blokų grandinės operacijas? Kodėl?"
+}

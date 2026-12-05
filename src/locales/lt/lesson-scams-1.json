@@ -1,0 +1,136 @@
+{
+  "title": "Atpažink sukčiavimą",
+  "hook": "Iššoka žinutė: „Sveikiname! Laimėjai nemokamą 500 monetų [[airdrop|airdrop]]. Prijunk savo [[wallet|piniginę]] per 10 minučių, kad jį atsiimtum.“ Širdis ima plakti greičiau. Nemokamos monetos!",
+  "card1": "Beveik kiekvienas kripto sukčiavimas nori vieno iš dviejų: tavo [[seed-phrase|atkūrimo frazės]] arba kad pats išsiųstum monetas. Jei jie gauna bent vieną iš jų, monetos prarastos, nes [[transaction|operacija]] yra [[irreversible|negrįžtama]].",
+  "analogy1": "Tavo atkūrimo frazė yra kaip visuotinis raktas nuo tavo namų ir visų spynų juose. Tikras šaltkalvis, bankas ar draugas niekada neprašytų atsiųsti kopijos. Kas prašo, tas nori įeiti ir viską pasiimti.",
+  "card2": "Stebėk pavojaus ženklus: skuba („liko tik 10 minučių“), slaptumas („niekam nesakyk“), per geras prizas („padvigubink savo monetas“) ir bet koks prašymas pirmiausia ką nors išsiųsti ar „patvirtinti“ piniginę.",
+  "card3": "Dažni triukai: netikri pagalbos darbuotojai, kurie rašo pirmi, netikėti airdrop, prašantys prijungti piniginę, ir „įžymybių“ žaidimai su prizais, žadantys grąžinti dvigubai.",
+  "walk": {
+    "title": "Kaip veikia [[phishing|fišingo]] ataka",
+    "f1": "Gauni žinutę: „Tavo piniginė užblokuota. Sutvarkyk tai čia.“ Nuoroda atrodo įprasta.",
+    "f2": "Svetainė atrodo lygiai kaip tavo tikrosios piniginės svetainė. Tik adreso juostoje viena raidė kitokia.",
+    "f3": "Ji prašo įvesti atkūrimo frazę, kad piniginė būtų „atrakinta“. Tikros piniginės niekada jos neprašo svetainėje.",
+    "f4": "Dabar raktai pas sukčių. Per kelias minutes jis išsiima visas monetas, ir niekas negali to atšaukti."
+  },
+  "story": {
+    "title": "Kai garsios paskyros prašė bitkoinų",
+    "body": "2020 m. liepos 15 d. įsilaužėliai perėmė 130 „Twitter“ paskyrų, tarp jų Baracko Obamos, Joe Bideno, Billo Gateso ir Elono Musko. Iš 45 iš jų jie paskelbė tą patį pasiūlymą: siųsk bitkoinų šiuo adresu ir gauk dvigubai. Per kelias valandas žmonės išsiuntė apie 110 000 JAV dolerių. Šimtai žmonių prarado monetas, kurios niekada negrįžo. Vėliau buvo pateikti kaltinimai trims jauniems vyrams.",
+    "question": "Kas būtų apsaugojęs monetas išsiuntusius žmones?",
+    "answer": "Viena taisyklė: niekas nepadvigubina tavo pinigų. Nei įžymybė, nei įmonė, nei draugas. Garsūs vardai darė tai įtikinama, bet pavojaus ženklas buvo pats pasiūlymas. Tikras žaidimas su prizais niekada neprašo pirmiausia ką nors išsiųsti."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Grupės pokalbyje paklausei apie savo piniginę. Po kelių sekundžių „WalletSupport_Help“ tau parašo asmeniškai: „Galiu išspręsti tavo problemą. Pasidalyk savo 12 žodžių atkūrimo fraze, kad patikrinčiau piniginę.“",
+      "share": {
+        "label": "Pasidalyti atkūrimo fraze, kad jis padėtų",
+        "before": "Išsiunti tam žmogui savo 12 žodžių.",
+        "what": "Per minutę visos tavo mokomosios monetos buvo perkeltos į nežinomą adresą. „Pagalba“ nebeatsako.",
+        "why": "Kas turi tavo [[seed-phrase|atkūrimo frazę]], tas valdo tavo piniginę. Jis gali ją atkurti savo telefone ir viską perkelti.",
+        "how": "Atkūrimo frazė iš naujo sukuria kiekvieną tavo piniginės [[private-key|privatųjį raktą]]. Tinklas negali atskirti tavęs nuo to, kas turi kopiją.",
+        "realLife": "Tikra pagalba niekada, niekada neprašo tavo atkūrimo frazės. Kas jos prašo, yra sukčius, net jei atrodo labai paslaugus.",
+        "more": "Atkūrimo frazė nėra slaptažodis, kurį galima pakeisti po nutekėjimo. Vienintelė išeitis — nauja piniginė, o sukčius senąją paprastai ištuština per kelias minutes."
+      },
+      "proof": {
+        "label": "Paprašyti įrodyti, kad jis dirba piniginės įmonėje",
+        "before": "Prieš nuspręsdamas prašai vardo, ženklelio ar nuorodos.",
+        "what": "Jis atsiuntė „darbuotojo pažymėjimą“ ir nuorodą į oficialiai atrodančią svetainę. Kol kas nieko nepraradai, bet vis dar kalbi su sukčiumi.",
+        "why": "Ženklelius, ekrano kopijas ir svetaines lengva suklastoti. Įrodymų prašymas tik pratęsia pokalbį, o būtent to jis ir nori.",
+        "how": "Sukčiai kopijuoja tikrų įmonių logotipus ir pavadinimus. Profilis pavadinimu „Support“ nieko nekainuoja.",
+        "realLife": "Nebandyk tikrinti žmogaus. Išeik iš pokalbio ir pats susisiek su pagalba per oficialią programėlę ar svetainę."
+      },
+      "block": {
+        "label": "Ignoruoti, užblokuoti ir pranešti apie paskyrą",
+        "before": "Nustoji atsakinėti, užblokuoji paskyrą ir praneši apie ją grupėje.",
+        "what": "Sukčius prarado auką, o tavo pranešimas įspėjo kitus grupėje. Tavo monetos saugios.",
+        "why": "Tikra pagalba nerašo pirma ir jai niekada nereikia tavo atkūrimo frazės. Iškart nutraukęs nieko neduodi sukčiui.",
+        "how": "Daugumoje platformų galima pranešti apie paskyras, ir moderatoriai gali jas pašalinti, kol jos nepasiekė kitų.",
+        "realLife": "Jei reikia pagalbos, atidaryk oficialią programėlę arba pats įvesk svetainės adresą ir naudokis jos pagalbos puslapiu."
+      }
+    },
+    "giveaway": {
+      "prompt": "Vėliau matai įrašą iš patvirtintai atrodančios paskyros: „Žaidimas su prizais! Siųsk 1 monetą šiuo adresu ir gauk 2. Liko tik 10 minučių!“",
+      "test": {
+        "label": "Išsiųsti 1 monetą išbandymui",
+        "before": "Išsiunti 1 mokomąją monetą įraše nurodytu adresu.",
+        "what": "Niekas negrįžo, o moneta prarasta. Komentaruose rašo „Veikia!“, bet tai netikros paskyros.",
+        "why": "„Mažas bandymas“ yra būtent tai, ko nori sukčius. Kiekviena išsiųsta moneta yra jo pelnas, o [[transaction|operacijos]] atšaukti negalima.",
+        "how": "Adresas priklauso sukčiui. Niekas [[blockchain|blokų grandinėje]] neverčia jo ką nors grąžinti.",
+        "realLife": "Išsiųsti truputį vis tiek reiškia truputį prarasti. Joks tikras žaidimas su prizais neprašo pirmiausia ką nors išsiųsti.",
+        "more": "Sukčiai dažnai siunčia monetas į savo adresą iš kitų piniginių, kad jis atrodytų aktyvus ir „patikrintas“. Tai nieko neįrodo."
+      },
+      "verify": {
+        "label": "Patikrinti, ar paskyra tikrai patvirtinta",
+        "before": "Pažiūri į paskyros ženklelį ir sekėjų skaičių.",
+        "what": "Ženklelis atrodo tikras, sekėjų daug. Bet pasiūlymas nuo to netampa saugus.",
+        "why": "Tikras paskyras nulaužia, o netikros perka ženklelius ir sekėjus. Problema yra pasiūlymas, ne tik paskyra.",
+        "how": "2020 m. „Twitter“ įsilaužimo metu būtent tikros garsių žmonių paskyros skelbė tokį pasiūlymą.",
+        "realLife": "Vertink pasiūlymą, o ne vardą. „Siųsk 1, gauk 2“ visada yra sukčiavimas, kad ir kas jį paskelbtų."
+      },
+      "ignore": {
+        "label": "Ignoruoti ir slinkti toliau",
+        "before": "Nieko nesiunti ir eini toliau.",
+        "what": "Monetos liko tau. Atgalinis skaičiavimas baigėsi ir nieko neįvyko, nes tikro pasiūlymo niekada nebuvo.",
+        "why": "Niekas nepadvigubina monetų. Laikmatis buvo tam, kad tave paskubintų, kol nespėjai pagalvoti.",
+        "how": "Sukčiai skubina, nes tie, kurie sulėtina ir patikrina, neužkimba.",
+        "realLife": "Jei jauti, kad tave skubina, sulėtink. Pats šis jausmas yra pavojaus ženklas."
+      }
+    }
+  },
+  "adviceIntro": "Šis įrašas plinta. Kurių eilučių nesilaikytum?",
+  "advice": {
+    "l1": {
+      "text": "Iki penktadienio ši moneta pakils 100 kartų. Pirk dabar, kol ne per vėlu!",
+      "why": "Niekas negali pažadėti kainos. Terminas ir didžiulis pažadas yra klasikinis spaudimas."
+    },
+    "l2": {
+      "text": "Užsirašyk atkūrimo frazę ant popieriaus ir laikyk ją saugiai, neprisijungus.",
+      "why": "Neprisijungusio popieriaus negalima nulaužti. Niekada nelaikyk jos nuotraukoje ar pokalbyje."
+    },
+    "l3": {
+      "text": "Atsiųsk man asmeniškai savo atkūrimo frazę, ir pridėsiu tave prie VIP grupės.",
+      "why": "Niekada nesidalyk atkūrimo fraze. Kas ją turi, tam priklauso tavo piniginė."
+    },
+    "l4": {
+      "text": "Visada patikrink svetainės adresą, prieš prijungdamas piniginę.",
+      "why": "[[phishing|Fišingo]] svetainės kopijuoja tikras ir adrese pakeičia vieną raidę."
+    },
+    "l5": {
+      "text": "Išjunk antivirusinę programą, kad įsidiegtų premijų programėlė.",
+      "why": "Tikroms programėlėms to nereikia. Taip kenkėjiška programa gali pavogti viską iš tavo įrenginio."
+    }
+  },
+  "q1": {
+    "prompt": "Kažkas iš „pagalbos“ tau rašo pirmas ir prašo atkūrimo frazės, kad išspręstų problemą. Ką darai?",
+    "a": "Duodu ją, nes pagalbai jos reikia, kad padėtų",
+    "b": "Nesidalinu. Užblokuoju ir pats susisiekiu su pagalba per oficialią programėlę",
+    "c": "Pasidalinu tik tada, jei profilis turi patvirtinimo ženklelį",
+    "explanation": "Atkūrimo frazė valdo tavo piniginę. Tikra pagalba niekada jos neprašo ir niekada nerašo pirma. Jei reikia pagalbos, pats atidaryk oficialią programėlę ar svetainę."
+  },
+  "q2": {
+    "prompt": "Garsaus žmogaus paskyra skelbia: „Siųsk 1 monetą ir gauk 2!“ Kas teisinga?",
+    "a": "Įžymybės kartais tikrai grąžina dvigubai",
+    "b": "Verta truputį pabandyti, monetą galima atgauti, jei tai apgaulė",
+    "c": "Tai sukčiavimas, kad ir kas jį paskelbtų",
+    "explanation": "„Pirma siųsk, gauk dvigubai“ visada yra sukčiavimas. 2020 m. įsilaužėliai tai skelbė iš tikrų garsių žmonių paskyrų, ir išsiųstos monetos niekada negrįžo."
+  },
+  "q3": {
+    "prompt": "Žinutėje rašoma, kad laimėjai airdrop, bet piniginę reikia prijungti per 10 minučių. Koks didžiausias pavojaus ženklas?",
+    "a": "Skuba: trumpas terminas, verčiantis veikti negalvojus",
+    "b": "Jokio, trumpi terminai prizams yra įprasti",
+    "c": "Jokio, jei tik spusteli ir nieko neįvedi",
+    "explanation": "Skuba, slaptumas ir per geri prizai yra trys pagrindiniai pavojaus ženklai. Pamatęs bent vieną, sustok ir pats patikrink šaltinį."
+  },
+  "misc": {
+    "supportCheck": "„Pagalbai reikia mano atkūrimo frazės, kad patikrintų piniginę.“ Tikrai pagalbai jos niekada nereikia. Jos prašo tik sukčiai.",
+    "verifiedBadge": "„Patvirtinimo ženklelis reiškia, kad saugu.“ Ženklelius galima suklastoti ar nupirkti, o tikras paskyras nulaužia. Tavo atkūrimo frazės niekam nereikia.",
+    "doubleBack": "„Įžymybės kartais grąžina dvigubai.“ Niekas to nedaro. Net jei tai tikra paskyra, ji nulaužta.",
+    "refund": "„Jei tai apgaulė, atgausiu savo monetas.“ Kripto operacija yra galutinė. Joks bankas negali jos atšaukti.",
+    "urgency": "„Tikri prizai irgi turi trumpus terminus.“ Spaudimas yra mėgstamiausias sukčių įrankis. Tikra galimybė duoda laiko patikrinti.",
+    "justClick": "„Tik spustelėti ar prisijungti yra saugu.“ Prijungus piniginę prie netikros svetainės, ji gali paprašyti leidimo perkelti tavo monetas."
+  },
+  "t1": "Niekada nesidalyk savo [[seed-phrase|atkūrimo fraze]]: nei su pagalba, nei su draugais, nei su niekuo.",
+  "t2": "Niekas nepadvigubina tavo monetų. „Pirma siųsk, gauk daugiau“ visada yra sukčiavimas.",
+  "t3": "Skuba, slaptumas ir per geri prizai yra pavojaus ženklai. Sulėtink ir pats eik prie šaltinio.",
+  "talk1": "Ar kas nors namuose gavo sukčių žinutę — SMS, el. paštu ar žaidimo pokalbyje? Kas ją išdavė?",
+  "talk2": "Ko klaustum pirmiausia, jei žinutė apie pinigus atrodytų skubi ar keista?"
+}

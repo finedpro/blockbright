@@ -1,0 +1,86 @@
+{
+  "title": "Sukčių detektorius",
+  "intro": "Tikroviškos žinutės, po vieną. Sukčiavimas ar saugu?",
+  "start": "Pradėti",
+  "scam": "Sukčiavimas",
+  "safe": "Atrodo saugu",
+  "right": "Gerai pastebėta!",
+  "wrong": "Šįkart ne.",
+  "itWasScam": "Tai buvo sukčiavimas.",
+  "itWasSafe": "Tai buvo saugu.",
+  "next": "Kita žinutė",
+  "count": "{current} žinutė iš {total}",
+  "done": "Teisingai atpažinai {score} iš {total} žinučių.",
+  "again": "Žaisti dar kartą",
+  "best": "Geriausias rezultatas: {score} iš {total}",
+  "cardText": "Sukčiavimas ar ne? Išbandyk savo akį",
+  "channel": {
+    "sms": "SMS",
+    "email": "El. paštas",
+    "game": "Žaidimo pokalbis",
+    "dm": "Asmeninė žinutė",
+    "social": "Grupės įrašas"
+  },
+  "m": {
+    "parcel": {
+      "from": "Siuntų tarnyba",
+      "text": "Tavo siunta laukia. Sumokėk 1,99 € muito mokestį čia per 24 val.: parcel-delivery-help.info",
+      "why": "Netikėtas mokestis, terminas ir keista nuoroda. Tikros siuntų tarnybos apie mokesčius praneša savo programėlėje ar svetainėje."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "Gauk 5000 nemokamų monetų, tik šiandien! Prisijunk su savo žaidimo paskyra svetainėje free-skins-gift.net",
+      "why": "Nemokamos dovanos ir prisijungimas kitoje svetainėje — taip vagiamos paskyros. Junkis tik pačiame žaidime arba jo oficialioje svetainėje."
+    },
+    "library": {
+      "from": "Emma (iš tavo klasės)",
+      "text": "Ar vis dar susitinkam bibliotekoje 16:00?",
+      "why": "Įprasta žinutė nuo pažįstamo žmogaus: be nuorodų, be pinigų ir be skubos."
+    },
+    "update": {
+      "from": "Tavo piniginės programėlė",
+      "text": "Išleidome atnaujinimą. Atnaujink programėlę per oficialią telefono programėlių parduotuvę.",
+      "why": "Jokios nuorodos, nieko nereikia įvesti, ir tave siunčia į oficialią parduotuvę. Vis tiek eik ten pats, o ne per nuorodą."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "Per savaitę 100 € paverčiau 5000 €. Atsiųsk man 50 €, ir parodysiu, kaip.",
+      "why": "Nepažįstamasis žada didžiulį pelną ir nori, kad sumokėtum pirmas. Klasika."
+    },
+    "mum": {
+      "from": "Mama (naujas numeris)",
+      "text": "Labas, sugedo mano telefonas, čia mano naujas numeris. Gal gali greitai atsiųsti 50 €? Neskambink, negaliu kalbėti.",
+      "why": "„Naujas numeris“, skubūs pinigai ir „neskambink“. Prieš ką nors darydamas, paskambink tikruoju numeriu, kurį jau turi."
+    },
+    "sportsDay": {
+      "from": "Klasės grupė",
+      "text": "Primename: sporto diena penktadienį. Pasiimkite vandens buteliuką ir patogius batus!",
+      "why": "Tik informacija. Be nuorodų, be pinigų, niekur nereikia jungtis."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Aptiktas neįprastas prisijungimas. Patvirtink piniginę, įvesdamas 12 žodžių atkūrimo frazę per 24 valandas, kitaip ji bus užblokuota.",
+      "why": "Jokia tikra paslauga niekada neprašo tavo atkūrimo frazės. Terminas skirtas tave išgąsdinti."
+    },
+    "gg": {
+      "from": "Komandos draugas",
+      "text": "gg! dar vieną?",
+      "why": "Tiesiog draugiška žinutė žaidime. Nieko iš tavęs neprašo."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "Sveikiname, laimėjai naują telefoną! Sumokėk tik 5 € už pristatymą, kad jį gautum.",
+      "why": "Negali laimėti žaidimo, kuriame nedalyvavai. „Sumokėk truputį, kad gautum prizą“ yra sukčiavimas."
+    },
+    "card": {
+      "from": "Tavo bankas",
+      "text": "Patvirtintas 12,50 € mokėjimas kortele kavinėje. Jei tai buvai ne tu, skambink numeriu kitoje kortelės pusėje.",
+      "why": "Jokios nuorodos ir neprašoma kodų. Tau siūlo naudoti numerį, kuris jau yra ant tavo kortelės."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "Lengvi pinigai! Gauk mokėjimus į savo banko sąskaitą, persiųsk juos toliau ir pasilik 10 %.",
+      "why": "Taip nusikaltėliai praleidžia pavogtus pinigus per jaunų žmonių sąskaitas. Tai neteisėta, ir tavo sąskaitą gali uždaryti."
+    }
+  }
+}

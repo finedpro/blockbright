@@ -1,0 +1,71 @@
+{
+  "title": "Amžius, taisyklės ir tikros platformos",
+  "hook": "Tau 14 metų, ir nori išbandyti tikrą kripto programėlę. Ji prašo gimimo datos ir asmens dokumento nuotraukos. Draugas sako: „Tiesiog naudok mamos paskyrą.“",
+  "card1": "Dauguma tikrų kriptovaliutų platformų, vadinamų [[exchange|kriptovaliutų biržomis]], priima tik suaugusiuosius (18+). Prieš tau ką nors perkant, jos patikrina, kas tu esi. Tai vadinama [[kyc|KYC]].",
+  "analogy1": "Tapatybės patikra yra kaip dokumento parodymas banke ar perkant telefono numerį. Truputį varginanti, bet nusikaltėliams sunkiau slėpti pavogtus pinigus.",
+  "card2": "Naudotis kito žmogaus paskyra yra prieš platformos taisykles. Paskyrą gali įšaldyti kartu su pinigais, o jos savininkas atsako už viską, kas su ja daroma.",
+  "card3": "Daugelyje šalių, taip pat ir Lietuvoje, kriptovaliutų pelnas gali būti apmokestinamas. Tai dar viena priežastis viską daryti atvirai, kartu su suaugusiuoju, kuris žino taisykles.",
+  "sim": {
+    "account": {
+      "prompt": "Draugas sako: „Tau dar nėra 18? Tiesiog atsidaryk paskyrą su mamos dokumentu. Ji net nepastebės.“",
+      "borrow": {
+        "label": "Naudoti mamos dokumentą neklausus",
+        "before": "Užsiregistruoji su mamos duomenimis.",
+        "what": "Platforma pastebėjo neįprastą veiklą ir įšaldė paskyrą. Mama gavo apie tai laišką, o pinigai įstrigo.",
+        "why": "Paskyra priklauso žmogui, kurio dokumentas panaudotas. Naudoti kito tapatybę be leidimo yra prieš taisykles ir griauna pasitikėjimą.",
+        "how": "Platformos stebi ženklus, kad paskyra naudojasi ne savininkas, ir gali ją įšaldyti.",
+        "realLife": "Niekada nenaudok kito žmogaus tapatybės, net šeimos nario. Tai gali sukelti rimtų bėdų jums abiem."
+      },
+      "noCheck": {
+        "label": "Rasti programėlę, kuri neklausia amžiaus",
+        "before": "Ieškai platformos be patikrų.",
+        "what": "Radai tokią, bet ji neturėjo licencijos, pagalbos, o atsiliepimai buvo siaubingi. Ten įdėtų mokomųjų monetų nebebuvo galima išsiimti.",
+        "why": "Platformos, kurios praleidžia patikras, dažnai praleidžia ir kitas taisykles, pavyzdžiui, apie tavo pinigų saugumą.",
+        "how": "Licencijuotos platformos ES turi laikytis taisyklių, įskaitant tapatybės patikrą. Tos, kurios to nedaro, yra rizikingos.",
+        "realLife": "Tapatybės patikros nebuvimas yra pavojaus ženklas, o ne privalumas."
+      },
+      "talk": {
+        "label": "Pasikalbėti su tėvais ir toliau treniruotis čia",
+        "before": "Papasakoji tėvams, ką nori išbandyti.",
+        "what": "Tėvai apsidžiaugė, kad paklausei. Susitarėte, kad toliau mokysiesi su mokomosiomis monetomis, o kai paaugsi, išsiaiškinsite kartu.",
+        "why": "Suaugęs gali padėti suprasti taisykles, ir tu jų nepažeisi.",
+        "how": "Pirmiausia mokydamasis su mokomosiomis monetomis, jau žinosi spąstus, kai pradėsi iš tikrųjų.",
+        "realLife": "Kai ateis laikas, pradėk kartu su suaugusiuoju, licencijuotoje platformoje ir tik su maža suma."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kodėl tikros kriptovaliutų biržos prašo tavo dokumento?",
+    "a": "Kad patikrintų, kas tu esi, ir apsunkintų nusikaltėlius",
+    "b": "Tik tam, kad parduotų tavo duomenis",
+    "c": "Jos neprivalo: jei mandagiai paprašai, tai neprivaloma",
+    "explanation": "Daugelyje šalių, taip pat ES, licencijuotos platformos privalo tikrinti tapatybę, kad kovotų su pinigų plovimu ir sukčiavimu."
+  },
+  "q2": {
+    "prompt": "Tau mažiau nei 18, ir nori naudotis tikra kriptovaliutų birža. Koks pasirinkimas teisingas?",
+    "a": "Naudoti tėvų dokumentą ir būti atsargiam",
+    "b": "Pasikalbėti su tėvais, mokytis su mokomosiomis monetomis ir palaukti, kol bus galima",
+    "c": "Rasti programėlę be amžiaus patikros",
+    "explanation": "Dauguma kriptovaliutų biržų skirtos suaugusiesiems. Pirmiausia mokytis su mokomosiomis monetomis kartu su patikimu suaugusiuoju yra saugus kelias."
+  },
+  "q3": {
+    "prompt": "Ar kriptovaliutų pelnas gali būti apmokestinamas?",
+    "a": "Ne, kripto neapmokestinama",
+    "b": "Tik kai monetas keiti atgal į eurus",
+    "c": "Taip, daugelyje šalių, taip pat ir Lietuvoje",
+    "explanation": "Mokesčių taisyklės skirtingose šalyse skiriasi, bet kripto pelnas dažnai apmokestinamas. Tai dar viena priežastis tai daryti atvirai kartu su suaugusiuoju."
+  },
+  "misc": {
+    "sellData": "„Jie tik nori parduoti mano duomenis.“ Daugelyje šalių tapatybės patikrą reikalauja įstatymas, kad būtų kovojama su nusikaltimais ir sukčiavimu.",
+    "optional": "„Tapatybės patikra neprivaloma.“ Licencijuotos platformos privalo tikrinti tapatybę. Tos, kurios to nedaro, yra pavojaus ženklas.",
+    "parentId": "„Naudoti tėvų dokumentą galima, jei esu atsargus.“ Tai prieš taisykles, paskyrą gali įšaldyti, o savininkas gali būti atsakingas.",
+    "noCheckApp": "„Programėlė be amžiaus patikros yra geras pasirinkimas.“ Nėra patikros dažniausiai reiškia, kad nėra ir apsaugos tau.",
+    "taxFree": "„Kripto neapmokestinama.“ Daugelyje šalių, taip pat ir Lietuvoje, kripto pelnas gali būti apmokestinamas.",
+    "onlyCash": "„Mokesčiai svarbūs tik keičiant atgal į eurus.“ Taisyklės skirtingose šalyse skiriasi, ir vienos monetos keitimas į kitą irgi gali būti įskaičiuojamas."
+  },
+  "t1": "Dauguma tikrų kriptovaliutų biržų skirtos suaugusiesiems (18+) ir tikrina tavo tapatybę.",
+  "t2": "Niekada nenaudok kito žmogaus paskyros ar dokumento, net šeimos nario.",
+  "t3": "Kripto pelnas gali būti apmokestinamas. Kai ateis laikas, pradėk kartu su suaugusiuoju ir licencijuotoje platformoje.",
+  "talk1": "Kokių taisyklių mūsų šeima nori pinigų programėlėms ir mokėjimams internetu?",
+  "talk2": "Kai būsi pakankamai vyresnis, kaip norėtum žengti pirmą žingsnį ir ko klaustum?"
+}

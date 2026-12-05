@@ -1,0 +1,71 @@
+{
+  "title": "Adresų spąstai",
+  "hook": "Nori vėl nusiųsti draugui monetų. Piniginės istorijoje yra adresas, kuris prasideda ir baigiasi lygiai taip pat kaip jo. Ar nukopijuosi?",
+  "card1": "Sukčiai siunčia mažytes sumas iš panašių [[address|adresų]], kad jie atsirastų tavo istorijoje. Tai vadinama adresų užnuodijimu. Jei kopijuoji iš istorijos, gali nukopijuoti jų adresą.",
+  "analogy1": "Tai kaip netikras kontaktas „Mama“ su beveik tokiu pačiu numeriu. Vienas neteisingas skaitmuo, ir skambutis nukeliauja nepažįstamajam.",
+  "card2": "Visada imk adresą iš šaltinio: iš paties draugo žinutės, iš jo piniginės ekrano „Gauti“ arba iš kontakto, kurį pats išsaugojai ir patikrinai.",
+  "card3": "Kai suma svarbi, tikrink daugiau nei pirmus ir paskutinius keturis simbolius, nes kai kurios klastotės sutampa abiejuose galuose. Padeda ir pirmiausia išsiųsta maža bandomoji suma.",
+  "sim": {
+    "history": {
+      "prompt": "Istorijoje yra du adresai: tas, kuriuo praėjusią savaitę mokėjai draugui, ir vakarykštis, iš kurio tau atėjo mažytė 0,001 monetos suma, kurios neprisimeni. Abu prasideda „bb1qx7“ ir baigiasi „9kd2“.",
+      "newest": {
+        "label": "Nukopijuoti naujausią, jis viršuje",
+        "before": "Nukopijuoji viršutinį adresą ir išsiunti 20 monetų.",
+        "what": "Išsiuntei 20 mokomųjų monetų sukčiaus suklastotu adresu. Jos prarastos.",
+        "why": "Mažytė operacija buvo masalas, kad suklastotas adresas atsidurtų istorijos viršuje.",
+        "how": "Sukčiai kuria adresus, kurių pirmi ir paskutiniai simboliai sutampa. Vidurys skiriasi.",
+        "realLife": "Niekada nekopijuok adreso iš istorijos, nepatikrinęs, iš kur jis."
+      },
+      "compare": {
+        "label": "Palyginti pirmus ir paskutinius simbolius",
+        "before": "Patikrini abu kiekvieno adreso galus.",
+        "what": "Abu sutampa. Vis dar nežinai, kuris tikras.",
+        "why": "Suklastoti adresai sukurti būtent tam, kad praeitų šį patikrinimą.",
+        "how": "Sukčiaus kompiuteriui nesunku suderinti kelis sutampančius simbolius kiekviename gale.",
+        "realLife": "Jei sutampa abu galai, patikrink ir vidurį arba paprašyk adreso iš naujo."
+      },
+      "ask": {
+        "label": "Paprašyti draugo atsiųsti adresą dar kartą",
+        "before": "Prašai adreso tiesiai iš draugo.",
+        "what": "Draugas jį atsiuntė. Jis sutampa su praėjusios savaitės adresu, o ne su vakarykščiu. Saugiai išsiuntei monetas.",
+        "why": "Adresas iš šaltinio geresnis už bet kokią atmintį ar istoriją.",
+        "how": "Keistas 0,001 pervedimas atėjo iš nepažįstamojo, o ne iš draugo.",
+        "realLife": "Išsaugok piniginėje patikrintus kontaktus ir ignoruok netikėtus mažus pervedimus."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Kas yra adresų užnuodijimas?",
+    "a": "Sukčiai įkiša suklastotą adresą į tavo istoriją",
+    "b": "Virusas, sugadinantis piniginę",
+    "c": "Kai blokų grandinė sugadinama",
+    "explanation": "Mažyčiai pervedimai iš suklastotų adresų bando priversti tave vėliau nukopijuoti neteisingą adresą."
+  },
+  "q2": {
+    "prompt": "Kur saugiausia gauti draugo adresą?",
+    "a": "Piniginės istorijoje",
+    "b": "Tiesiai iš draugo arba iš kontakto, kurį išsaugojai ir patikrinai",
+    "c": "Paieškos sistemoje",
+    "explanation": "Kiekvieną kartą imk jį iš šaltinio arba iš kontakto, kurį pats patikrinai."
+  },
+  "q3": {
+    "prompt": "Gavai 0,001 monetos iš nepažįstamo adreso. Ką daryti?",
+    "a": "Išsiųsti atgal",
+    "b": "Ignoruoti ir niekada nekopijuoti to adreso",
+    "c": "Padėkoti, tai dovana",
+    "explanation": "Netikėti maži pervedimai dažnai yra masalas. Ignoruok juos ir neatsakyk."
+  },
+  "misc": {
+    "poisonVirus": "„Tai virusas.“ Adresų užnuodijimui virusas nereikalingas. Tave tiesiog pastūmėja nukopijuoti neteisingą adresą.",
+    "poisonBlock": "„Blokų grandinė užnuodyta.“ Su blokų grandine viskas gerai. Netikras įrašas atsiranda tik tavo istorijoje.",
+    "historyCopy": "„Iš istorijos galima drąsiai kopijuoti.“ Sukčiai gali įkišti ten suklastotų adresų.",
+    "searchAddr": "„Adresą galima rasti internete.“ Paieškos rezultatus galima suklastoti. Paklausk draugo.",
+    "sendBack": "„Grąžinti iš mandagumo.“ Būtent to jie ir nori: atsakymas vėl įkelia jų adresą į tavo istoriją.",
+    "smallGift": "„Tai maža dovana.“ Netikėti maži pervedimai dažniausiai yra masalas."
+  },
+  "t1": "Suklastoti [[address|adresai]] gali turėti tuos pačius pirmus ir paskutinius simbolius.",
+  "t2": "Imk adresą iš šaltinio, o ne iš istorijos.",
+  "t3": "Ignoruok netikėtus mažus pervedimus ir išsaugok patikrintus kontaktus.",
+  "talk1": "Ar kada nors esame išsaugoję neteisingą numerį ar el. paštą? Kaip tai pastebėjome?",
+  "talk2": "Kaip galėtum patikrinti adresą su draugu taip, kad sukčius negalėtų to pamėgdžioti?"
+}

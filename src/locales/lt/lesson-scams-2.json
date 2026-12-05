@@ -1,0 +1,78 @@
+{
+  "title": "Netikros svetainės ir programėlės",
+  "hook": "Ieškai savo piniginės programėlės. Pirmas rezultatas vadinasi „Oficialus piniginės atsisiuntimas“ ir pažymėtas mažu užrašu „Remiama“. Ar paliesi?",
+  "card1": "Sukčiai moka už reklamas ir kopijuoja tikras svetaines bei programėles. Kopija atrodo teisingai, bet pavagia tai, ką įvedi, arba prašo „prisijungti“ ir ką nors patvirtinti.",
+  "analogy1": "Netikra svetainė yra kaip netikra parduotuvė su tikros parduotuvės iškaba. Viskas atrodo taip pat, kol sumoki prie kasos.",
+  "card2": "Kai svetainė prašo prijungti [[wallet|piniginę]] ir patvirtinti užklausą, perskaityk ją. Patvirtinimas gali leisti svetainei vėliau perkelti tavo monetas, net jau išėjus iš svetainės.",
+  "walk": {
+    "title": "Kaip netikra piniginės programėlė pavagia monetas",
+    "f1": "Ieškai „piniginės programėlė“ ir paliesi pačią viršutinę reklamą.",
+    "f2": "Atsidaro tikros svetainės kopija su dideliu atsisiuntimo mygtuku.",
+    "f3": "Programėlė atrodo tikra ir prašo „atkurti“ piniginę su tavo [[seed-phrase|atkūrimo fraze]].",
+    "f4": "Žodžiai keliauja tiesiai sukčiui, ir jis ištuština piniginę."
+  },
+  "card3": "Diek programėles tik iš oficialios telefono parduotuvės ir tikrink kūrėjo vardą bei atsiliepimus. Svarbių svetainių adresus įvesk pats arba naudok išsaugotą žymą.",
+  "sim": {
+    "search": {
+      "prompt": "Nori įsidiegti piniginės programėlę. Paieška rodo remiamą rezultatą „WaIIet - Official“ (su dviem didžiosiomis I) ir įprastą rezultatą po juo.",
+      "ad": {
+        "label": "Paliesti remiamą rezultatą ir įdiegti",
+        "before": "Įsidiegi programėlę iš reklamos.",
+        "what": "Programėlė paprašė atkurti piniginę su atkūrimo fraze. Per kelias minutes visos tavo mokomosios monetos dingo.",
+        "why": "Reklamą gali nusipirkti bet kas, o pavadinime vietoj mažųjų l buvo didžiosios I.",
+        "how": "Panašios raidės, pavyzdžiui, I ir l ar 0 ir O, priverčia netikrus pavadinimus atrodyti tikrus.",
+        "realLife": "Nediek piniginės iš reklamos. Eik į oficialią parduotuvę ir patikrink kūrėją."
+      },
+      "check": {
+        "label": "Atidaryti reklamą, bet pirmiausia pažiūrėti adresą",
+        "before": "Patikrini adreso juostą, prieš ką nors darydamas.",
+        "what": "Adresas buvo „wallet-official-app.co“. Jis atrodė keistas, todėl išėjai. Nieko neprarasta.",
+        "why": "Tikrinti adresą gerai, bet netikri adresai gali būti labai įtikinami.",
+        "how": "Sukčiai registruoja oficialiai skambančius pavadinimus su mažais skirtumais.",
+        "realLife": "Dar saugiau: niekada nepradėk nuo reklamos."
+      },
+      "store": {
+        "label": "Atidaryti telefono parduotuvę, ieškoti ten ir patikrinti kūrėją",
+        "before": "Ieškai oficialioje parduotuvėje.",
+        "what": "Radai tikrą programėlę su milijonais atsisiuntimų ir teisingu kūrėju. Tavo monetos saugios.",
+        "why": "Oficialios parduotuvės tikrina programėles, o kūrėjo vardas ir atsiliepimai padeda pastebėti klastotes.",
+        "how": "Kartais netikros programėlės patenka ir į parduotuves, todėl kūrėjo vardas svarbus.",
+        "realLife": "Jei abejoji, imk nuorodą iš pačios piniginės oficialios svetainės."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Reklama paieškos rezultatuose vadinasi „Oficialus piniginės atsisiuntimas“. Kas teisinga?",
+    "a": "Reklamos viršuje visada oficialios",
+    "b": "Reklamą gali nusipirkti bet kas, todėl pats eik į oficialią parduotuvę",
+    "c": "Jei svetainė turi spynelę, ji saugi",
+    "explanation": "Sukčiai irgi perka reklamas. Pradėk nuo oficialios parduotuvės ar išsaugotos žymos."
+  },
+  "q2": {
+    "prompt": "Svetainė prašo prijungti piniginę ir patvirtinti užklausą. Ką turi žinoti?",
+    "a": "Patvirtinimas gali leisti svetainei vėliau perkelti tavo monetas",
+    "b": "Tai kaip prisijungimas, nieko daugiau",
+    "c": "Patvirtinimai baigiasi, kai uždarai svetainę",
+    "explanation": "Perskaityk kiekvieną užklausą. Patvirtinimai gali leisti svetainei perkelti tavo monetas, ir daugelis galioja, kol juos atšauki."
+  },
+  "q3": {
+    "prompt": "Piniginės programėlė iškart po įdiegimo prašo tavo atkūrimo frazės. Ką darai?",
+    "a": "Įvedu ją, programėlei jos reikia",
+    "b": "Įvedu tik pusę",
+    "c": "Sustoju ir pirmiausia patikrinu, ar programėlė tikra",
+    "explanation": "Įvesk atkūrimo frazę tik tada, kai esi tikras, kad programėlė tikra ir atkuri savo piniginę."
+  },
+  "misc": {
+    "adOfficial": "„Reklamos viršuje oficialios.“ Reklamą gali nusipirkti bet kas, taip pat ir sukčiai.",
+    "lockSafe": "„Spynelė reiškia, kad saugu.“ Spynelė reiškia tik tai, kad ryšys užšifruotas. Netikros svetainės irgi ją turi.",
+    "connectHarmless": "„Prisijungti tėra prisiregistruoti.“ Patvirtinimai gali leisti svetainei perkelti tavo monetas.",
+    "approvalOnce": "„Patvirtinimai baigiasi, kai uždarau svetainę.“ Daugelis galioja, kol juos atšauki.",
+    "restoreNeeded": "„Programėlei veikti reikia mano atkūrimo frazės.“ Nauja piniginė susikuria savo. Savąją įvesk tik programėlėje, kurios tikrumu esi įsitikinęs.",
+    "halfPhrase": "„Įvesti pusę frazės saugu.“ Pusė labai palengvina likusios dalies atspėjimą."
+  },
+  "t1": "Nediek programėlių ir neatidaryk piniginių svetainių iš reklamų.",
+  "t2": "Perskaityk kiekvieną užklausą, prieš ją patvirtindamas savo [[wallet|piniginėje]].",
+  "t3": "Naudok oficialią parduotuvę, tikrink kūrėją ir adresus įvesk pats.",
+  "talk1": "Kaip patikriname, kad programėlė tikra, prieš ją įsidiegdami?",
+  "talk2": "Kurias svarbias svetaines turėtume išsaugoti žymose?"
+}
