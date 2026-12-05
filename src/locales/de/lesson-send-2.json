@@ -1,0 +1,71 @@
+{
+  "title": "Adress-Tricks",
+  "hook": "Du willst deinem Freund wieder Münzen senden. In deinem Wallet-Verlauf steht eine Adresse, die genau wie seine anfängt und endet. Kopieren?",
+  "card1": "Betrüger senden winzige Beträge von ähnlich aussehenden [[address|Adressen]], damit diese in deinem Verlauf auftauchen. Das nennt man Address Poisoning, also Adressvergiftung. Wenn du aus deinem Verlauf kopierst, erwischst du vielleicht ihre.",
+  "analogy1": "Das ist wie ein falscher Kontakt namens „Mama“ mit fast derselben Nummer. Eine falsche Ziffer, und der Anruf geht an einen Fremden.",
+  "card2": "Hol dir die Adresse immer von der Quelle: aus der Nachricht deines Freundes selbst, aus dem Empfangen-Bildschirm seiner Wallet oder aus einem Kontakt, den du gespeichert und selbst geprüft hast.",
+  "card3": "Wenn es um einen wichtigen Betrag geht, prüf mehr als die ersten und letzten vier Zeichen, denn manche Doppelgänger stimmen an beiden Enden überein. Vorher einen kleinen Test zu senden hilft.",
+  "sim": {
+    "history": {
+      "prompt": "Dein Verlauf zeigt zwei Adressen: eine, an die du letzte Woche deinen Freund bezahlt hast, und eine von gestern, die dir winzige 0,001 Münzen geschickt hat, an die du dich nicht erinnerst. Beide beginnen mit „bb1qx7“ und enden mit „9kd2“.",
+      "newest": {
+        "label": "Die neueste kopieren, sie steht oben",
+        "before": "Du kopierst die oberste Adresse und sendest 20 Münzen.",
+        "what": "Du hast 20 Übungsmünzen an die Doppelgänger-Adresse des Betrügers gesendet. Sie sind weg.",
+        "why": "Die winzige Transaktion war ein Köder, um die falsche Adresse ganz oben in deinen Verlauf zu bringen.",
+        "how": "Betrüger erzeugen Adressen, deren erste und letzte Zeichen übereinstimmen. Die Mitte ist anders.",
+        "realLife": "Kopiere nie eine Adresse aus deinem Verlauf, ohne zu prüfen, woher sie kommt."
+      },
+      "compare": {
+        "label": "Die ersten und letzten Zeichen vergleichen",
+        "before": "Du prüfst beide Enden jeder Adresse.",
+        "what": "Beide passen. Du weißt immer noch nicht, welche die echte ist.",
+        "why": "Doppelgänger-Adressen sind genau dafür gemacht, diese Prüfung zu bestehen.",
+        "how": "Ein paar Zeichen an jedem Ende passend zu machen, ist für den Computer eines Betrügers einfach.",
+        "realLife": "Wenn beide Enden passen, prüf auch die Mitte oder hol dir die Adresse neu."
+      },
+      "ask": {
+        "label": "Den Freund bitten, seine Adresse nochmal zu schicken",
+        "before": "Du fragst deinen Freund direkt nach seiner Adresse.",
+        "what": "Dein Freund hat sie geschickt. Sie passt zu der von letzter Woche, nicht zu der von gestern. Du hast die Münzen sicher gesendet.",
+        "why": "Die Adresse von der Quelle schlägt jede Erinnerung und jeden Verlauf.",
+        "how": "Die seltsame 0,001-Überweisung kam von einem Fremden, nicht von deinem Freund.",
+        "realLife": "Speichere geprüfte Kontakte in deiner Wallet und ignoriere winzige unerwartete Überweisungen."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Was ist Address Poisoning?",
+    "a": "Betrüger schmuggeln eine ähnlich aussehende Adresse in deinen Verlauf",
+    "b": "Ein Virus, der deine Wallet kaputt macht",
+    "c": "Wenn eine Blockchain beschädigt wird",
+    "explanation": "Winzige Überweisungen von ähnlich aussehenden Adressen sollen dich dazu bringen, später die falsche zu kopieren."
+  },
+  "q2": {
+    "prompt": "Woher bekommst du die Adresse eines Freundes am sichersten?",
+    "a": "Aus deinem Wallet-Verlauf",
+    "b": "Direkt von deinem Freund oder aus einem Kontakt, den du gespeichert und geprüft hast",
+    "c": "Aus einer Suchmaschine",
+    "explanation": "Hol sie dir jedes Mal von der Quelle oder aus einem Kontakt, den du selbst geprüft hast."
+  },
+  "q3": {
+    "prompt": "Du bekommst 0,001 Münzen von einer Adresse, die du nicht kennst. Was solltest du tun?",
+    "a": "Sie zurückschicken",
+    "b": "Ignorieren und diese Adresse nie kopieren",
+    "c": "Dich bedanken, es ist ein Geschenk",
+    "explanation": "Winzige unerwartete Überweisungen sind oft Köder. Ignoriere sie und reagiere nicht."
+  },
+  "misc": {
+    "poisonVirus": "„Es ist ein Virus.“ Address Poisoning braucht keinen Virus. Es bringt dich nur dazu, die falsche Adresse zu kopieren.",
+    "poisonBlock": "„Die Blockchain wird vergiftet.“ Mit der Blockchain ist alles in Ordnung. Nur dein Verlauf bekommt einen falschen Eintrag.",
+    "historyCopy": "„Aus meinem Verlauf kann ich sicher kopieren.“ Betrüger können dort Doppelgänger-Adressen platzieren.",
+    "searchAddr": "„Ich finde die Adresse online.“ Suchergebnisse lassen sich fälschen. Frag deinen Freund.",
+    "sendBack": "„Aus Höflichkeit zurückschicken.“ Genau das wollen sie: Jede Reaktion bringt ihre Adresse wieder in deinen Verlauf.",
+    "smallGift": "„Das ist ein kleines Geschenk.“ Winzige unerwartete Überweisungen sind meistens Köder."
+  },
+  "t1": "Doppelgänger-[[address|Adressen]] können bei den ersten und letzten Zeichen übereinstimmen.",
+  "t2": "Hol dir die Adresse von der Quelle, nicht aus deinem Verlauf.",
+  "t3": "Ignoriere winzige unerwartete Überweisungen und speichere geprüfte Kontakte.",
+  "talk1": "Haben wir schon mal eine falsche Telefonnummer oder E-Mail-Adresse gespeichert? Wie haben wir es gemerkt?",
+  "talk2": "Wie könntest du mit einem Freund eine Adresse so prüfen, dass ein Betrüger es nicht fälschen kann?"
+}

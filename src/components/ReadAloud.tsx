@@ -2,7 +2,10 @@ import { useEffect, useState, type RefObject } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Icon } from './Icon';
 
-const VOICE_LANG: Record<string, string> = { en: 'en-GB', et: 'et-EE', fi: 'fi-FI' };
+const VOICE_LANG: Record<string, string> = {
+  en: 'en-GB', et: 'et-EE', fi: 'fi-FI', de: 'de-DE', sv: 'sv-SE', fr: 'fr-FR', es: 'es-ES',
+  ru: 'ru-RU', uk: 'uk-UA', lv: 'lv-LV', lt: 'lt-LT', ar: 'ar-SA',
+};
 const BLOCKS = 'p, li, legend, dt, dd, h1, h2, h3, label, summary, .choice-button, .phone-msg-from';
 const SKIP = 'button:not(.choice-button):not(.term-button), .why-link, .term-english, .term-pop, svg, [data-noread], [hidden], .sources';
 

@@ -1,0 +1,94 @@
+{
+  "title": "Schlüssel, nicht Münzen",
+  "hook": "Du lädst eine Wallet-App herunter. Sie zeigt dir 12 zufällige Wörter und sagt: „Schreib sie auf. Jeder, der diese Wörter hat, kann deine Münzen nehmen.“ Moment, was?",
+  "card1": "Eine [[wallet|Wallet]] enthält eigentlich keine Münzen. Die Münzen sind auf der [[blockchain|Blockchain]] verzeichnet. Die Wallet enthält die Schlüssel, mit denen du sie bewegen kannst.",
+  "analogy1": "Dein privater Schlüssel ist wie der Schlüssel zu einem gläsernen Briefkasten an einer belebten Straße. Jeder sieht den Briefkasten und kann Münzen einwerfen, aber nur der Schlüssel öffnet ihn.",
+  "card2": "Deine [[seed-phrase|Seed-Phrase]] ist eine Sicherung all deiner Schlüssel. Wenn du dein Handy verlierst, holen die 12 oder 24 Wörter deine Wallet zurück. Wenn jemand anderes sie bekommt, bekommt er deine Münzen.",
+  "card3": "Bei manchen Apps verwahrt eine Firma die Schlüssel für dich, ein bisschen wie eine Bank. Das ist einfacher, aber du musst der Firma vertrauen. Bei deiner eigenen Wallet hast du die Schlüssel selbst, und niemand kann helfen, wenn du sie verlierst.",
+  "adviceIntro": "Jemand teilt in einem Forum Tipps, wie man eine Seed-Phrase sicher aufbewahrt. Welche Tipps sind schlecht?",
+  "advice": {
+    "l1": {
+      "text": "Mach ein Foto davon, damit du sie nicht verlierst.",
+      "why": "Fotos werden in die Cloud gesichert und können gehackt oder gefunden werden. Nimm Papier, offline aufbewahrt."
+    },
+    "l2": {
+      "text": "Schreib sie auf Papier und bewahre es zu Hause an einem sicheren Ort auf.",
+      "why": "Papier kann man nicht hacken. Manche bewahren eine zweite Kopie an einem anderen sicheren Ort auf."
+    },
+    "l3": {
+      "text": "Schick sie dir per E-Mail, dann hast du sie immer.",
+      "why": "E-Mail-Konten werden gehackt. Alles, was online ist, kann durchsickern."
+    },
+    "l4": {
+      "text": "Gib sie nie auf einer Website ein, auch wenn sie offiziell aussieht.",
+      "why": "Du gibst sie nur in deiner Wallet-App selbst ein, wenn du die Wallet wiederherstellst."
+    },
+    "l5": {
+      "text": "Teil sie mit einem Freund, sodass jeder eine Hälfte aufbewahrt.",
+      "why": "Eine halbe Phrase ist viel leichter zu erraten, und jetzt hängst du von jemand anderem ab."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Deine neue Wallet-App zeigt dir deine 12-Wörter-Seed-Phrase und bittet dich, sie zu sichern.",
+      "screenshot": {
+        "label": "Einen Screenshot machen",
+        "before": "Du speicherst die Wörter als Bild auf deinem Handy.",
+        "what": "Monate später hatte ein Spiel, das du installiert hast, schädlichen Code, der deine Fotos gelesen hat. Deine Übungsmünzen wurden genommen.",
+        "why": "Screenshots landen in Fotobibliotheken und Cloud-Backups, an die andere Apps und Hacker herankommen.",
+        "how": "Manche schädliche Apps durchsuchen Fotos nach Seed-Phrasen. Ein Bild reicht.",
+        "realLife": "Bewahre deine Seed-Phrase nie als Foto, Screenshot, Notiz oder Nachricht auf."
+      },
+      "later": {
+        "label": "Überspringen und später machen",
+        "before": "Du überspringst die Sicherung erst mal.",
+        "what": "Eine Woche später ging dein Handy kaputt. Ohne die Wörter lässt sich die Wallet nicht wiederherstellen, und die Übungsmünzen sind verloren.",
+        "why": "Die Seed-Phrase ist die einzige Sicherung. Keine Firma kann sie für dich zurücksetzen.",
+        "how": "Deine eigene Wallet hat keinen „Passwort vergessen“-Knopf. Die Schlüssel gibt es nur auf deinem Gerät und in der Seed-Phrase.",
+        "realLife": "Schreib die Seed-Phrase sofort auf, bevor du Münzen hineinlegst."
+      },
+      "paper": {
+        "label": "Auf Papier schreiben und zu Hause sicher aufbewahren",
+        "before": "Du schreibst die 12 Wörter der Reihe nach auf Papier.",
+        "what": "Eine Woche später ging dein Handy kaputt. Du hast die 12 Wörter in ein neues Handy eingegeben, und deine Wallet war wieder da.",
+        "why": "Papier bleibt offline, kann also nicht gehackt werden, und damit kannst du deine Wallet wiederherstellen.",
+        "how": "Dieselben Wörter erzeugen in jeder kompatiblen Wallet immer dieselben Schlüssel.",
+        "realLife": "Bewahre das Papier an einem sicheren, privaten Ort auf und prüf, ob du jedes Wort richtig abgeschrieben hast."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Wo sind deine Münzen eigentlich?",
+    "a": "In deinem Handy",
+    "b": "Auf der Blockchain. Die Wallet hat die Schlüssel, um sie zu bewegen",
+    "c": "Bei der Wallet-Firma",
+    "explanation": "Münzen leben auf der Blockchain. Deine Wallet hat die privaten Schlüssel, mit denen du sie bewegen kannst."
+  },
+  "q2": {
+    "prompt": "Du verlierst dein Handy mit deiner eigenen Wallet darauf. Was holt deine Münzen zurück?",
+    "a": "Der Support der App kann sie zurücksetzen",
+    "b": "Deine Seed-Phrase, eingegeben in eine Wallet auf einem neuen Gerät",
+    "c": "Das Passwort deines Handys",
+    "explanation": "Die Seed-Phrase ist die Sicherung all deiner Schlüssel. Bewahre sie sicher und offline auf, und gib sie nur in deine Wallet-App ein, wenn du sie wiederherstellst."
+  },
+  "q3": {
+    "prompt": "Wie bewahrt man eine Seed-Phrase am besten auf?",
+    "a": "Als Foto, solange das Handy eine Sperre hat",
+    "b": "In einer Notiz-App oder einer Cloud-Datei",
+    "c": "Auf Papier geschrieben, an einem sicheren und privaten Ort",
+    "explanation": "Offline aufbewahrtes Papier kann nicht gehackt werden. Speichere die Phrase nie als Foto, Notiz oder Nachricht."
+  },
+  "misc": {
+    "coinsInPhone": "„Die Münzen sind in meinem Handy.“ Das Handy hat nur Schlüssel. Die Münzen sind auf der Blockchain verzeichnet.",
+    "coinsAtCompany": "„Die Wallet-Firma verwahrt meine Münzen.“ Bei deiner eigenen Wallet verwahrt sie keine Firma. Der Eintrag steht auf der Blockchain.",
+    "supportReset": "„Der Support kann meine Wallet zurücksetzen.“ Niemand kann deine eigene Wallet zurücksetzen. Nur die Seed-Phrase stellt sie wieder her.",
+    "passwordRestores": "„Mein Handy-Passwort holt sie zurück.“ Das Passwort entsperrt nur dieses Handy. Die Seed-Phrase stellt die Wallet wieder her.",
+    "photoSafe": "„Ein Foto ist sicher, wenn mein Handy gesperrt ist.“ Fotos werden gesichert und mit Apps geteilt. Offline aufbewahrtes Papier ist sicherer.",
+    "cloudNote": "„Eine Notiz-App oder Cloud-Datei reicht.“ Alles Online kann durchsickern oder gehackt werden."
+  },
+  "t1": "Eine [[wallet|Wallet]] enthält Schlüssel. Die Münzen sind auf der [[blockchain|Blockchain]].",
+  "t2": "Deine [[seed-phrase|Seed-Phrase]] ist die Sicherung von allem. Schreib sie auf Papier und bewahre sie offline auf.",
+  "t3": "Niemand kann deine eigene Wallet für dich zurücksetzen. Wenn eine Firma die Schlüssel verwahrt, musst du dieser Firma vertrauen.",
+  "talk1": "Wo wäre bei uns zu Hause ein sicherer und privater Ort, um etwas Wichtiges auf Papier aufzubewahren?",
+  "talk2": "Würdest du deine Schlüssel lieber selbst verwahren oder eine Firma verwahren lassen? Was sind die Vor- und Nachteile?"
+}

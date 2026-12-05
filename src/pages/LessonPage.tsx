@@ -7,7 +7,7 @@ import { BadAdvice, BeforeCheck, Story, Walkthrough } from '../components/Activi
 import { Quiz, type QuizResult } from '../components/Quiz';
 import { ReadAloud } from '../components/ReadAloud';
 import { Simulation } from '../components/Simulation';
-import { ENGLISH_GLOSSARY, showsEnglishTerm, termEntry } from '../content/glossary';
+import { ENGLISH_GLOSSARY, sameAsEnglish, showsEnglishTerm, termEntry } from '../content/glossary';
 import { getLesson, lessonNamespace } from '../content/lessons';
 import { firstTermOwners, termIdsIn } from '../content/richText';
 import { lessonTextKeys, type LessonCard } from '../content/schema';
@@ -188,7 +188,7 @@ export function LessonPage({ id, onExit }: { id: string; onExit(): void }) {
                 <div key={termId}>
                   <dt>
                     {termEntry(termId, language).term}
-                    {showsEnglishTerm(language) && <span className="term-english" lang="en"> ({ENGLISH_GLOSSARY[termId]?.term})</span>}
+                    {showsEnglishTerm(language) && !sameAsEnglish(termId, language) && <span className="term-english" lang="en"> ({ENGLISH_GLOSSARY[termId]?.term})</span>}
                   </dt>
                   <dd>{termEntry(termId, language).definition}</dd>
                 </div>

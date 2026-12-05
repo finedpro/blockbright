@@ -1,6 +1,6 @@
 import en from './glossary/en.json';
-import et from './glossary/et.json';
-import fi from './glossary/fi.json';
+
+const files = import.meta.glob<{ default: Record<string, { term: string; definition: string }> }>('./glossary/*.json', { eager: true });
 
 export interface GlossaryEntry {
   term: string;
@@ -15,7 +15,10 @@ export type Glossary = Record<string, GlossaryEntry>;
  */
 export const ENGLISH_GLOSSARY: Glossary = en;
 
-const GLOSSARIES: Record<string, Glossary> = { en, et, fi, 'rtl-test': en };
+const GLOSSARIES: Record<string, Glossary> = { 'rtl-test': en };
+for (const [path, mod] of Object.entries(files)) {
+  GLOSSARIES[path.replace(/^.*\/(.+)\.json$/, '$1')] = mod.default;
+}
 
 export const TERM_IDS = Object.keys(ENGLISH_GLOSSARY);
 
@@ -25,6 +28,12 @@ export function glossaryFor(language: string): Glossary {
 
 export function termEntry(id: string, language: string): GlossaryEntry {
   return glossaryFor(language)[id] ?? ENGLISH_GLOSSARY[id] ?? { term: id, definition: '' };
+}
+
+/** True when a language's own term is the same word as the English one (e.g. German "Wallet"). */
+export function sameAsEnglish(id: string, language: string): boolean {
+  const own = glossaryFor(language)[id]?.term ?? '';
+  return own.trim().toLowerCase() === (ENGLISH_GLOSSARY[id]?.term ?? '').trim().toLowerCase();
 }
 
 /** Whether a language shows the English term beside its own term. */

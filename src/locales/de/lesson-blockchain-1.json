@@ -1,0 +1,78 @@
+{
+  "title": "Wie eine Blockchain Buch führt",
+  "hook": "Du und deine Freunde führt ein gemeinsames Heft, wer wem Süßigkeiten schuldet. Eines Tages radiert jemand heimlich eine Zeile aus. Wie würdest du das je merken?",
+  "card1": "Eine [[blockchain|Blockchain]] ist ein gemeinsames Verzeichnis jeder [[transaction|Transaktion]]. Tausende Computer haben dieselbe Kopie, deshalb kann keine einzelne Person sie heimlich ändern.",
+  "analogy1": "Stell dir ein Klassenheft vor, von dem jeder Schüler eine exakte Kopie hat. Wenn eine Person ihre Kopie ändert, passt sie nicht mehr zu allen anderen, und die Klasse ignoriert sie.",
+  "card2": "Transaktionen werden in einem [[block|Block]] gesammelt. Jeder neue Block ist mit dem vorherigen verbunden, wie Glieder einer Kette. Einen alten Block zu ändern, würde jedes Glied danach zerbrechen.",
+  "walk": {
+    "title": "Was passiert, wenn du eine Münze sendest",
+    "f1": "Du drückst auf Senden. Deine Wallet unterschreibt die Transaktion mit deinem [[private-key|privaten Schlüssel]], um zu beweisen, dass die Münzen dir gehören.",
+    "f2": "Die Transaktion geht ins Netzwerk. Computer prüfen, ob die Unterschrift stimmt und ob du die Münzen wirklich hast.",
+    "f3": "Geprüfte Transaktionen werden in einen neuen Block gepackt, der ans Ende der Kette gehängt wird.",
+    "f4": "Jeder Computer aktualisiert seine Kopie. Die Transaktion ist jetzt dauerhaft festgehalten, und jeder kann sie nachschlagen."
+  },
+  "card3": "Die meisten Blockchains sind öffentlich. Jeder kann sehen, welche [[address|Adressen]] an welche Münzen gesendet haben und wann. Dein Name steht dort nicht, aber die Spur bleibt für immer.",
+  "sim": {
+    "record": {
+      "prompt": "Ein Freund sagt, er hat dir 30 Münzen geschickt. Er zeigt dir einen Screenshot, auf dem „Gesendet!“ steht.",
+      "trust": {
+        "label": "Dem Screenshot vertrauen",
+        "before": "Du nimmst den Screenshot als Beweis, dass die Münzen gesendet wurden.",
+        "what": "Es sind nie Münzen angekommen. Der Screenshot war bearbeitet.",
+        "why": "Ein Screenshot ist nur ein Bild, und jeder kann ein Bild verändern.",
+        "how": "Der Beweis ist die Blockchain selbst, nicht ein Bild davon. Jede echte Transaktion lässt sich auf einer Block-Explorer-Website nachschlagen.",
+        "realLife": "Akzeptiere nie einen Screenshot als Zahlungsbeweis. Prüf deine eigene Wallet oder einen Block-Explorer."
+      },
+      "wait": {
+        "label": "Eine Weile warten und hoffen",
+        "before": "Du wartest ab, ob etwas passiert.",
+        "what": "Nichts hat sich geändert. Du weißt immer noch nicht, ob er etwas gesendet hat.",
+        "why": "Warten bringt dir keine Fakten. Wäre die Transaktion echt, gäbe es den Eintrag schon.",
+        "how": "Die meisten Blockchains bestätigen eine Transaktion in Sekunden oder Minuten, und du kannst ihren Status sofort prüfen.",
+        "realLife": "Nicht warten und raten. Prüfen."
+      },
+      "check": {
+        "label": "In deiner eigenen Wallet nach der Transaktion schauen",
+        "before": "Du öffnest deine Wallet und suchst nach der eingehenden Transaktion.",
+        "what": "Es gibt keine eingehende Transaktion. Du weißt es sofort, ganz ohne Streit.",
+        "why": "Deine Wallet liest das gemeinsame Verzeichnis. Wenn es nicht auf der Blockchain steht, ist es nicht passiert.",
+        "how": "Wallets und Block-Explorer zeigen jede Transaktion an deine Adresse, mit Zeit und Betrag.",
+        "realLife": "Deine Wallet oder ein Block-Explorer zeigt die Wahrheit. Screenshots und Versprechen nicht."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Warum ist es so schwer, eine alte Transaktion auf einer Blockchain zu ändern?",
+    "a": "Tausende Computer haben dieselbe Kopie, und die Blöcke sind miteinander verbunden",
+    "b": "Ein starkes Passwort schützt sie",
+    "c": "Ist es nicht: Ein Admin kann Fehler löschen",
+    "explanation": "Jeder Block ist mit dem vorherigen verbunden, und Tausende Computer haben Kopien. Die Vergangenheit zu ändern, hieße fast alle gleichzeitig zu ändern."
+  },
+  "q2": {
+    "prompt": "Was kann jeder auf einer öffentlichen Blockchain sehen?",
+    "a": "Nichts, Krypto ist völlig privat",
+    "b": "Deinen Namen und deine Wohnadresse",
+    "c": "Welche Adressen wie viel an welche gesendet haben und wann",
+    "explanation": "Die meisten Blockchains sind öffentliche Verzeichnisse. Sie zeigen Adressen, Beträge und Zeiten, also überleg, bevor du deine Adresse teilst."
+  },
+  "q3": {
+    "prompt": "Ein Freund zeigt einen Screenshot, dass er dich bezahlt hat. Was ist der echte Beweis?",
+    "a": "Der Screenshot",
+    "b": "Die Transaktion, die in deiner Wallet oder im Block-Explorer erscheint",
+    "c": "Das Wort deines Freundes",
+    "explanation": "Die Blockchain ist das gemeinsame Verzeichnis. Steht die Transaktion dort, ist sie passiert. Wenn nicht, dann nicht."
+  },
+  "misc": {
+    "passwordProtected": "„Ein starkes Passwort schützt die Blockchain.“ Es ist kein Passwort, sondern Tausende übereinstimmende Kopien und verbundene Blöcke.",
+    "adminDeletes": "„Ein Admin kann Fehler löschen.“ Es gibt keinen Admin. Ist eine Transaktion bestätigt, kann sie niemand löschen.",
+    "fullyPrivate": "„Krypto ist völlig privat.“ Transaktionen auf den meisten Blockchains sind öffentlich, und die Spur bleibt für immer.",
+    "namesVisible": "„Mein Name und meine Adresse stehen auf der Blockchain.“ Namen werden dort nicht gespeichert, aber Adressen und Beträge, und die lassen sich manchmal Personen zuordnen.",
+    "screenshotProof": "„Ein Screenshot beweist es.“ Bilder sind leicht zu bearbeiten. Der Beweis steht auf der Blockchain.",
+    "friendWord": "„Wenn ein Freund es sagt, stimmt es.“ Auch ehrliche Freunde machen Fehler. Das Verzeichnis zeigt, was wirklich passiert ist."
+  },
+  "t1": "Eine [[blockchain|Blockchain]] ist ein gemeinsames Verzeichnis, das Tausende Computer führen.",
+  "t2": "Blöcke sind verbunden, deshalb kann man die Vergangenheit nicht heimlich ändern.",
+  "t3": "Prüf deine Wallet oder einen Block-Explorer. Screenshots sind kein Beweis.",
+  "talk1": "Wo führen Menschen sonst noch ein gemeinsames Verzeichnis, dem alle vertrauen, zum Beispiel ein Klassenbuch oder eine Anzeigetafel im Sport?",
+  "talk2": "Ist es gut oder schlecht, dass jeder Blockchain-Transaktionen sehen kann? Warum?"
+}

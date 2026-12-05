@@ -1,0 +1,121 @@
+{
+  "title": "Erkenne den Betrug",
+  "hook": "Eine Nachricht poppt auf: „Glückwunsch! Du hast einen kostenlosen [[airdrop|Airdrop]] von 500 Münzen gewonnen. Verbinde deine [[wallet|Wallet]] in den nächsten 10 Minuten, um ihn abzuholen.“ Dein Herz schlägt schneller. Gratis-Münzen!",
+  "card1": "Fast jeder Krypto-Betrug will eines von zwei Dingen: deine [[seed-phrase|Seed-Phrase]] oder dass du selbst Münzen sendest. Bekommen sie eines davon, sind deine Münzen weg, denn eine [[transaction|Transaktion]] ist [[irreversible|unumkehrbar]].",
+  "analogy1": "Deine Seed-Phrase ist wie der Generalschlüssel zu deinem Zuhause und jedem Schloss darin. Ein echter Schlüsseldienst, eine Bank oder ein Freund würde dich nie bitten, ihm eine Kopie zu schicken. Wer danach fragt, will hereinspazieren und alles mitnehmen.",
+  "card2": "Achte auf Warnzeichen: Eile („nur noch 10 Minuten“), Geheimhaltung („erzähl es niemandem“), eine zu gute Belohnung („verdopple deine Münzen“) und jede Bitte, zuerst zu senden oder deine Wallet zu „verifizieren“.",
+  "card3": "Häufige Tricks: falsche Support-Mitarbeiter, die dich zuerst anschreiben, überraschende Airdrops, bei denen du deine Wallet verbinden sollst, und Gewinnspiele von „Promis“, die versprechen, das Doppelte zurückzuschicken.",
+  "walk": {
+    "title": "So funktioniert ein [[phishing|Phishing]]-Angriff",
+    "f1": "Du bekommst eine Nachricht: „Deine Wallet ist gesperrt. Behebe es hier.“ Der Link sieht normal aus.",
+    "f2": "Die Seite sieht genauso aus wie die echte Seite deiner Wallet. Nur in der Adresszeile ist ein Buchstabe anders.",
+    "f3": "Sie bittet dich, deine Seed-Phrase einzugeben, um die Wallet „zu entsperren“. Echte Wallets fragen nie auf einer Website danach.",
+    "f4": "Der Betrüger hat jetzt deine Schlüssel. In wenigen Minuten wird jede Münze abgezogen, und niemand kann es rückgängig machen."
+  },
+  "story": {
+    "title": "Als berühmte Konten nach Bitcoin fragten",
+    "body": "Am 15. Juli 2020 übernahmen Angreifer 130 Twitter-Konten, darunter die von Barack Obama, Joe Biden, Bill Gates und Elon Musk. Von 45 davon posteten sie dasselbe Angebot: Schick Bitcoin an diese Adresse und bekomm das Doppelte zurück. Innerhalb von Stunden schickten Menschen etwa 110.000 US-Dollar. Hunderte verloren ihre Münzen, und die Münzen kamen nie zurück. Drei junge Männer wurden später angeklagt.",
+    "question": "Was hätte die Menschen geschützt, die Münzen geschickt haben?",
+    "answer": "Eine Regel: Niemand verdoppelt dein Geld. Kein Promi, keine Firma, kein Freund. Die berühmten Namen ließen es echt wirken, aber das Angebot selbst war das Warnzeichen. Ein echtes Gewinnspiel verlangt nie, dass du zuerst sendest."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Du hast in einem Gruppenchat eine Frage zu deiner Wallet gestellt. Sekunden später schickt dir „WalletSupport_Help“ eine private Nachricht: „Ich kann dein Problem lösen. Bitte teile deine 12-Wörter-Seed-Phrase, damit ich deine Wallet verifizieren kann.“",
+      "share": {
+        "label": "Die Seed-Phrase teilen, damit sie helfen können",
+        "before": "Du schickst deine 12 Wörter an diese Person.",
+        "what": "Innerhalb einer Minute wurden alle deine Übungsmünzen an eine unbekannte Adresse verschoben. Der „Support“ antwortet nicht mehr.",
+        "why": "Wer deine [[seed-phrase|Seed-Phrase]] hat, kontrolliert deine Wallet. Er kann sie auf seinem eigenen Handy wiederherstellen und alles wegbewegen.",
+        "how": "Aus der Seed-Phrase lässt sich jeder [[private-key|private Schlüssel]] deiner Wallet neu erzeugen. Das Netzwerk kann dich nicht von jemandem mit einer Kopie unterscheiden.",
+        "realLife": "Echter Support fragt nie nach deiner Seed-Phrase, niemals. Wer fragt, ist ein Betrüger, egal wie hilfsbereit er wirkt.",
+        "more": "Eine Seed-Phrase ist kein Passwort, das man nach einem Leck ändern kann. Die einzige Lösung ist eine neue Wallet, und ein Betrüger leert die alte meist in wenigen Minuten."
+      },
+      "proof": {
+        "label": "Einen Beweis verlangen, dass sie für die Wallet-Firma arbeiten",
+        "before": "Du fragst nach Namen, Ausweis oder Link, bevor du entscheidest.",
+        "what": "Sie schicken einen „Mitarbeiterausweis“ und einen Link zu einer offiziell aussehenden Seite. Noch ist nichts verloren, aber du redest immer noch mit einem Betrüger.",
+        "why": "Abzeichen, Screenshots und Websites sind leicht zu fälschen. Nach Beweisen zu fragen hält das Gespräch am Laufen, und genau das wollen sie.",
+        "how": "Betrüger kopieren Logos und Namen echter Firmen. Ein Profil namens „Support“ kostet nichts.",
+        "realLife": "Versuch nicht, die Person zu überprüfen. Verlass den Chat und kontaktiere den Support selbst über die offizielle App oder Website."
+      },
+      "block": {
+        "label": "Ignorieren, blockieren und das Konto melden",
+        "before": "Du antwortest nicht mehr, blockierst das Konto und meldest es in der Gruppe.",
+        "what": "Der Betrüger hat ein Opfer verloren, und deine Meldung warnt die anderen in der Gruppe. Deine Münzen sind sicher.",
+        "why": "Echter Support schreibt dich nicht zuerst an und braucht nie deine Seed-Phrase. Sofort aufzuhören gibt dem Betrüger nichts.",
+        "how": "Auf den meisten Plattformen kann man Konten melden, und Moderatoren können sie entfernen, bevor sie andere erreichen.",
+        "realLife": "Wenn du Hilfe brauchst, öffne die offizielle App oder tippe die Website-Adresse selbst ein und nutze die Hilfeseite."
+      }
+    },
+    "giveaway": {
+      "prompt": "Später siehst du einen Beitrag von einem Konto, das verifiziert aussieht: „Gewinnspiel! Schick 1 Münze an diese Adresse und bekomm 2 zurück. Nur noch 10 Minuten!“",
+      "test": {
+        "label": "1 Münze zum Testen schicken",
+        "before": "Du schickst 1 Übungsmünze an die Adresse im Beitrag.",
+        "what": "Nichts kam zurück, und deine Münze ist weg. Unter dem Beitrag steht „Es funktioniert!“, aber das schreiben gefälschte Konten.",
+        "why": "Ein „kleiner Test“ ist genau das, was der Betrüger will. Jede Münze, die bei ihm ankommt, ist Gewinn, und die [[transaction|Transaktion]] lässt sich nicht rückgängig machen.",
+        "how": "Die Adresse gehört dem Betrüger. Nichts auf der [[blockchain|Blockchain]] zwingt ihn, etwas zurückzuschicken.",
+        "realLife": "Auch wenig zu senden heißt, wenig zu verlieren. Kein echtes Gewinnspiel verlangt, dass du zuerst sendest.",
+        "more": "Betrüger schicken oft von anderen Wallets Münzen an ihre eigene Adresse, damit sie aktiv und „bewährt“ wirkt. Das beweist gar nichts."
+      },
+      "verify": {
+        "label": "Prüfen, ob das Konto wirklich verifiziert ist",
+        "before": "Du schaust dir das Abzeichen und die Zahl der Follower an.",
+        "what": "Das Abzeichen sieht echt aus und das Konto hat viele Follower. Sicher wird das Angebot dadurch trotzdem nicht.",
+        "why": "Echte Konten werden gehackt, und gefälschte kaufen Abzeichen und Follower. Das Problem ist das Angebot, nicht nur das Konto.",
+        "how": "Beim Twitter-Hack 2020 posteten die echten Konten berühmter Menschen genau so ein Angebot.",
+        "realLife": "Bewerte das Angebot, nicht den Namen. „Schick 1, bekomm 2“ ist immer Betrug, egal wer es postet."
+      },
+      "ignore": {
+        "label": "Ignorieren und weiterscrollen",
+        "before": "Du schickst nichts und scrollst weiter.",
+        "what": "Du hast deine Münzen behalten. Der Countdown lief ab und nichts passierte, weil es nie ein echtes Angebot gab.",
+        "why": "Niemand verdoppelt Münzen. Der Timer sollte dich hetzen, bevor du Zeit zum Nachdenken hast.",
+        "how": "Betrüger machen Druck, weil Menschen, die langsamer werden und prüfen, nicht auf den Trick hereinfallen.",
+        "realLife": "Wenn du dich gehetzt fühlst, werde langsamer. Dieses Gefühl selbst ist ein Warnzeichen."
+      }
+    }
+  },
+  "adviceIntro": "Dieser Beitrag macht gerade die Runde. Welche Zeilen würdest du nicht befolgen?",
+  "advice": {
+    "l1": { "text": "Diese Münze verhundertfacht sich bis Freitag. Kauf jetzt, bevor es zu spät ist!", "why": "Niemand kann Preise versprechen. Eine Frist plus ein riesiges Versprechen ist klassischer Druck." },
+    "l2": { "text": "Schreib deine Seed-Phrase auf Papier und bewahre sie sicher offline auf.", "why": "Offline aufbewahrtes Papier kann man nicht hacken. Bewahre sie nie als Foto oder in einem Chat auf." },
+    "l3": { "text": "Schick mir deine Seed-Phrase per DM und ich nehme dich in meine VIP-Gruppe auf.", "why": "Teile nie deine Seed-Phrase. Wer sie hat, dem gehört deine Wallet." },
+    "l4": { "text": "Prüf immer die Website-Adresse, bevor du deine Wallet verbindest.", "why": "[[phishing|Phishing]]-Seiten kopieren echte Seiten und ändern einen Buchstaben in der Adresse." },
+    "l5": { "text": "Schalte deinen Virenschutz aus, damit die Bonus-App sich installieren kann.", "why": "Echte Apps brauchen das nicht. So kann Schadsoftware stehlen, was auf deinem Gerät ist." }
+  },
+  "q1": {
+    "prompt": "Jemand vom „Support“ schreibt dich zuerst an und fragt nach deiner Seed-Phrase, um ein Problem zu lösen. Was tust du?",
+    "a": "Sie geben, weil der Support sie zum Helfen braucht",
+    "b": "Nicht teilen. Blockieren und selbst den Support über die offizielle App kontaktieren",
+    "c": "Sie nur teilen, wenn das Profil ein Verifiziert-Abzeichen hat",
+    "explanation": "Deine Seed-Phrase kontrolliert deine Wallet. Echter Support fragt nie danach und schreibt dich nie zuerst an. Wenn du Hilfe brauchst, geh selbst zur offiziellen App oder Seite."
+  },
+  "q2": {
+    "prompt": "Das Konto einer berühmten Person postet: „Schick 1 Münze, bekomm 2 zurück!“ Was stimmt?",
+    "a": "Berühmte Leute geben manchmal wirklich das Doppelte zurück",
+    "b": "Ein kleiner Versuch lohnt sich, weil man die Münze zurückbekommt, wenn es falsch ist",
+    "c": "Es ist Betrug, egal wer es postet",
+    "explanation": "„Erst senden, das Doppelte zurückbekommen“ ist immer Betrug. 2020 posteten Hacker das von den echten Konten berühmter Menschen, und die gesendeten Münzen kamen nie zurück."
+  },
+  "q3": {
+    "prompt": "Eine Nachricht sagt, du hast einen Airdrop gewonnen, musst aber deine Wallet innerhalb von 10 Minuten verbinden. Was ist das größte Warnzeichen?",
+    "a": "Die Eile: eine kurze Frist, damit du handelst, ohne nachzudenken",
+    "b": "Nichts, kurze Fristen sind bei Preisen normal",
+    "c": "Nichts, solange du nur klickst und nichts eintippst",
+    "explanation": "Eile, Geheimhaltung und zu gute Belohnungen sind die drei großen Warnzeichen. Wenn du eines siehst, halt an und prüf die Quelle selbst."
+  },
+  "misc": {
+    "supportCheck": "„Der Support braucht meine Seed-Phrase, um meine Wallet zu prüfen.“ Echter Support braucht sie nie. Nur Betrüger fragen danach.",
+    "verifiedBadge": "„Ein Verifiziert-Abzeichen heißt, es ist sicher.“ Abzeichen kann man fälschen oder kaufen, und echte Konten werden gehackt. Niemand braucht deine Seed-Phrase.",
+    "doubleBack": "„Berühmte Leute geben manchmal das Doppelte zurück.“ Niemand tut das. Selbst wenn es von einem echten Konto kommt, wurde dieses Konto gehackt.",
+    "refund": "„Wenn es falsch ist, bekomme ich meine Münzen zurück.“ Eine Krypto-Transaktion ist endgültig. Es gibt keine Bank, die sie rückgängig machen kann.",
+    "urgency": "„Echte Preise haben auch kurze Fristen.“ Druck ist das Lieblingswerkzeug von Betrügern. Eine echte Chance lässt dir Zeit zum Prüfen.",
+    "justClick": "„Nur klicken oder verbinden ist harmlos.“ Wenn du deine Wallet mit einer gefälschten Seite verbindest, kann sie um Erlaubnis bitten, deine Münzen zu bewegen."
+  },
+  "t1": "Teile nie deine [[seed-phrase|Seed-Phrase]]: nicht mit dem Support, nicht mit Freunden, mit niemandem.",
+  "t2": "Niemand verdoppelt deine Münzen. „Erst senden, mehr zurückbekommen“ ist immer Betrug.",
+  "t3": "Eile, Geheimhaltung und zu gute Belohnungen sind Warnzeichen. Werde langsamer und geh selbst zur Quelle.",
+  "talk1": "Hat jemand bei uns zu Hause schon mal eine Betrugsnachricht bekommen, per SMS, E-Mail oder in einem Spiel-Chat? Was hat sie verraten?",
+  "talk2": "Wen würdest du zuerst fragen, wenn sich eine Nachricht über Geld dringend oder seltsam anfühlt?"
+}

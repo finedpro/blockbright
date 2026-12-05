@@ -1,0 +1,61 @@
+{
+  "title": "Übung: Münzen senden",
+  "hook": "Dein Freund bittet dich, 50 Übungsmünzen an seine Wallet zu senden. Er fügt seine [[address|Adresse]] in einen Chat ein.",
+  "card1": "Eine [[address|Adresse]] ist wie eine Kontonummer für eine [[wallet|Wallet]]. Jeder kann Münzen dorthin senden, aber nur wer den [[private-key|privaten Schlüssel]] hat, kann sie wieder herausbewegen.",
+  "card2": "Adressen sind lang und schwer zu lesen. Betrüger nutzen das aus: Sie ändern ein Zeichen oder tauschen die Adresse, die du kopiert hast, gegen ihre eigene aus.",
+  "card3": "Beim Senden von Münzen entsteht eine [[transaction|Transaktion]]. Du zahlst dem Netzwerk auch eine kleine [[fee|Gebühr]] für die Bearbeitung.",
+  "card4": "Sobald eine Transaktion bestätigt ist, ist sie [[irreversible|unumkehrbar]]. Keine Bank kann sie stornieren oder die Münzen zurückgeben.",
+  "sim": {
+    "paste": {
+      "prompt": "Die Adresse deines Freundes ist im Chat angekommen. Was tust du, bevor du auf Senden drückst?",
+      "type": {
+        "label": "Die Adresse von Hand abtippen",
+        "before": "Du tippst die Adresse selbst ab, Zeichen für Zeichen.",
+        "what": "Du hast ein Zeichen falsch getippt. Deine 50 Übungsmünzen sind an eine andere Adresse gegangen und für immer weg.",
+        "why": "Fast jede Zeichenfolge mit der richtigen Länge kann eine gültige Adresse sein, also hat das Netzwerk sie akzeptiert und die Münzen zugestellt.",
+        "how": "Keine Bank sitzt dazwischen, die Namen prüft oder Fehler stoppt. Das Netzwerk prüft nur, ob die Adresse ein gültiges Format hat.",
+        "realLife": "Tipp eine Adresse nie von Hand ab. Kopiere sie und füge sie ein, dann vergleiche die ersten und letzten 4 Zeichen mit dem Original.",
+        "more": "Die falsche Adresse gehört vielleicht jemandem, vielleicht auch niemandem. So oder so kann ohne den [[private-key|privaten Schlüssel]] dieser Adresse niemand die Münzen zu dir zurückbewegen."
+      },
+      "send": {
+        "label": "Kopieren, einfügen und sofort senden",
+        "before": "Du fügst die Adresse ein und sendest, ohne sie zu prüfen.",
+        "what": "Diesmal sind die Münzen angekommen. Aber du hast die Prüfung übersprungen, die dich vor Schadsoftware schützt, die Adressen austauscht.",
+        "why": "Manche Schadsoftware beobachtet, was du kopierst, und ersetzt eine Wallet-Adresse durch die Adresse des Angreifers.",
+        "how": "Eine ausgetauschte Adresse sieht auf den ersten Blick ähnlich aus, nur der Vergleich der Zeichen verrät sie.",
+        "realLife": "Vergleiche nach dem Einfügen immer die ersten und letzten 4 Zeichen mit der Adresse, die dein Freund geschickt hat."
+      },
+      "check": {
+        "label": "Kopieren, einfügen, dann die ersten und letzten 4 Zeichen prüfen",
+        "before": "Du fügst die Adresse ein und vergleichst Anfang und Ende mit dem Original.",
+        "what": "Die Zeichen stimmen überein. Deine 50 Übungsmünzen kommen sicher in der Wallet deines Freundes an.",
+        "why": "Kopieren und Einfügen vermeidet Tippfehler, und die Prüfung entdeckt eine ausgetauschte Adresse.",
+        "how": "Eine falsche Adresse hat fast nie zufällig dieselben ersten und letzten 4 Zeichen wie die richtige.",
+        "realLife": "Bei einem großen Betrag sende zuerst einen kleinen Testbetrag und lass dir bestätigen, dass er angekommen ist."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Du hast Münzen an die falsche Adresse gesendet. Was kannst du tun?",
+    "a": "Eine Börse oder Bank bitten, es rückgängig zu machen",
+    "b": "Nichts, außer der Besitzer dieser Adresse schickt sie zurück",
+    "c": "24 Stunden warten, dann kommen die Münzen automatisch zurück",
+    "explanation": "Eine bestätigte Transaktion ist unumkehrbar. Nur der Besitzer der Empfangsadresse könnte die Münzen zurückschicken, und nur wenn er das will."
+  },
+  "q2": {
+    "prompt": "Wie gibt man eine Adresse am sichersten ein?",
+    "a": "Sie sehr sorgfältig abtippen",
+    "b": "Sie kopieren, einfügen und die ersten und letzten 4 Zeichen prüfen",
+    "c": "Die Adresse nehmen, die dir ein hilfsbereiter Fremder per DM schickt",
+    "explanation": "Kopieren und Einfügen vermeidet Tippfehler, und die Prüfung von Anfang und Ende entdeckt eine ausgetauschte Adresse."
+  },
+  "misc": {
+    "refund": "Viele glauben, jemand könne eine Zahlung rückgängig machen. Auf einer Blockchain kann das niemand: Eine bestätigte Transaktion ist endgültig.",
+    "autoReturn": "Transaktionen verfallen nicht und kommen nicht zurück. Ist die Adresse gültig, bleiben die Münzen dort.",
+    "carefulTyping": "Auch sorgfältiges Tippen geht manchmal schief, und ein falsches Zeichen reicht, um alles zu verlieren.",
+    "trustDm": "Die Adresse eines Fremden ist dort, wo deine Münzen landen würden. Hilfsbereite Fremde in DMs sind ein klassischer Betrug."
+  },
+  "t1": "Tipp eine Adresse nie von Hand ab.",
+  "t2": "Vergleiche nach dem Einfügen die ersten und letzten 4 Zeichen.",
+  "t3": "Eine bestätigte Transaktion lässt sich nicht rückgängig machen."
+}

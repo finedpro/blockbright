@@ -1,0 +1,71 @@
+{
+  "title": "Gebühren und Warten",
+  "hook": "Du sendest Münzen, und deine Wallet zeigt „Ausstehend“. Zehn Minuten später steht da immer noch ausstehend. Ist etwas schiefgelaufen?",
+  "card1": "Jede [[transaction|Transaktion]] zahlt eine [[fee|Gebühr]] an die Computer, die sie in einen [[block|Block]] aufnehmen. Die Gebühr geht ans Netzwerk, nicht an die Person, die du bezahlst.",
+  "analogy1": "Eine volle Blockchain ist wie ein Bus mit begrenzten Plätzen. Wenn viele mitfahren wollen, kommen die zuerst rein, die mehr bieten. Niedrige Gebühren können auf den nächsten Bus warten.",
+  "card2": "Jeder neue Block nach dem Block mit deiner Transaktion ist eine [[confirmation|Bestätigung]]. Je mehr Bestätigungen, desto schwerer ist sie zu ändern. Geschäfte warten oft ein paar ab, bevor sie eine Zahlung als erledigt zählen.",
+  "card3": "Gebühren ändern sich je nachdem, wie voll das Netzwerk ist. Schau vor dem Senden, welche Gebühr deine Wallet anzeigt. Manche Netzwerke sind billig, andere können teuer sein.",
+  "sim": {
+    "busy": {
+      "prompt": "Du willst einem Freund 5 Übungsmünzen senden, aber das Netzwerk ist sehr voll. Deine Wallet bietet drei Gebührenstufen an.",
+      "lowest": {
+        "label": "Die niedrigstmögliche Gebühr wählen",
+        "before": "Du zahlst die kleinste Gebühr und wartest.",
+        "what": "Deine Transaktion hat stundenlang gewartet, bis sie durchging. Dein Freund musste auch warten.",
+        "why": "Eine niedrige Gebühr stellt dich ans Ende der Schlange, wenn das Netzwerk voll ist.",
+        "how": "Die Computer, die Blöcke bauen, nehmen meist die Transaktionen, die am meisten zahlen.",
+        "realLife": "Wenn es nicht eilt, ist eine niedrige Gebühr in Ordnung. Wenn doch, zahl die normale Gebühr."
+      },
+      "normal": {
+        "label": "Die normale (empfohlene) Gebühr wählen",
+        "before": "Du zahlst die Gebühr, die deine Wallet vorschlägt.",
+        "what": "Deine Transaktion wurde in wenigen Minuten bestätigt, und du hast eine faire Gebühr gezahlt.",
+        "why": "Wallets schlagen eine Gebühr vor, je nachdem, wie voll das Netzwerk gerade ist.",
+        "how": "Deine Transaktion kam in einen der nächsten Blöcke, weil ihre Gebühr im Rahmen der anderen lag.",
+        "realLife": "Die empfohlene Gebühr ist meistens die richtige Wahl."
+      },
+      "again": {
+        "label": "Sie hängt fest, also nochmal mit höherer Gebühr senden",
+        "before": "Du sendest weitere 5 Münzen, während die erste Transaktion noch aussteht.",
+        "what": "Am Ende gingen beide Transaktionen durch. Dein Freund hat 10 Münzen statt 5 bekommen, und du hast zwei Gebühren gezahlt.",
+        "why": "Eine ausstehende Transaktion ist meistens nicht verloren. Nochmal senden kann heißen, doppelt zu zahlen.",
+        "how": "Manche Wallets können eine ausstehende Transaktion richtig beschleunigen oder abbrechen. Eine neue zu senden ist nicht dasselbe.",
+        "realLife": "Wenn etwas aussteht, warte und prüf es in einem Block-Explorer, bevor du irgendetwas anderes tust."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Wer bekommt die Netzwerkgebühr?",
+    "a": "Die Person, der du Münzen sendest",
+    "b": "Das Netzwerk, das die Transaktion bearbeitet",
+    "c": "Immer die Wallet-App",
+    "explanation": "Netzwerkgebühren gehen an die Computer, die Blöcke hinzufügen. Manche Apps schlagen eine eigene Gebühr drauf, und die sollten sie dir zeigen."
+  },
+  "q2": {
+    "prompt": "Deine Transaktion steht schon lange aus. Was ist der beste erste Schritt?",
+    "a": "Nochmal senden",
+    "b": "Warten und sie in einem Block-Explorer prüfen",
+    "c": "Annehmen, dass sie verloren ist, und den Freund bitten, sie zurückzuschicken",
+    "explanation": "Ausstehend heißt meist nur, dass sie in der Schlange wartet. Prüf, bevor du etwas tust, wodurch du doppelt zahlen könntest."
+  },
+  "q3": {
+    "prompt": "Was ist eine Bestätigung?",
+    "a": "Ein neuer Block, der nach dem Block mit deiner Transaktion hinzugefügt wird",
+    "b": "Eine E-Mail von deiner Wallet-App",
+    "c": "Dein Freund sagt, dass er die Münzen bekommen hat",
+    "explanation": "Jeder neue Block obendrauf macht deine Transaktion schwerer zu ändern. Deshalb warten Geschäfte auf Bestätigungen."
+  },
+  "misc": {
+    "feeToReceiver": "„Die Gebühr bekommt die Person, die ich bezahle.“ Sie geht an das Netzwerk, das die Transaktion bearbeitet.",
+    "feeToApp": "„Die Wallet-App behält die Gebühr.“ Netzwerkgebühren gehen an die Computer, die Blöcke hinzufügen. Schlägt eine App eine eigene Gebühr drauf, sollte sie sie zeigen.",
+    "sendAgain": "„Einfach nochmal senden.“ Die erste kommt wahrscheinlich noch. Du könntest doppelt zahlen.",
+    "pendingLost": "„Ausstehend heißt verloren.“ Meist wartet sie nur in der Schlange.",
+    "confirmEmail": "„Eine Bestätigung ist eine E-Mail.“ Sie ist ein neuer Block in der Kette.",
+    "confirmFriend": "„Mein Freund bestätigt es.“ Nur das Netzwerk bestätigt eine Transaktion."
+  },
+  "t1": "Jede [[transaction|Transaktion]] zahlt eine [[fee|Gebühr]] an das Netzwerk.",
+  "t2": "Wenn das Netzwerk voll ist, zahlst du mehr oder wartest länger.",
+  "t3": "Ausstehend heißt nicht verloren. Prüf, bevor du nochmal sendest.",
+  "talk1": "Wo zahlen Menschen sonst noch extra, um schneller zu sein, zum Beispiel beim Expressversand?",
+  "talk2": "Würdest du lieber mehr zahlen oder länger warten? Wann spielt das eine Rolle?"
+}

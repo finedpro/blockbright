@@ -1,0 +1,94 @@
+{
+  "title": "Trading-Apps, Hebel und Glücksspiel",
+  "hook": "Eine App zeigt: „Trade mit 100-fachem Hebel! Mach aus 10 € 1000 €!“ Knallige Farben, Konfetti und ein Countdown.",
+  "card1": "Mit [[leverage|Hebel]] handeln heißt, mit geliehenem Geld zu handeln. Bei 100-fachem Hebel löscht eine Preisbewegung von 1 % gegen dich alles aus, was du eingesetzt hast.",
+  "analogy1": "Ein Hebel ist wie Seiltanzen in 100-facher Höhe. Ein kleines Wackeln, das in Bodennähe egal wäre, wird zum Sturz vom Dach.",
+  "card2": "Manche Apps sind wie Spiele gebaut, mit Konfetti, Serien und Benachrichtigungen. Das soll dich am Handeln halten, denn damit verdient die App Geld.",
+  "card3": "Krypto-Casinos und Wettseiten haben oft keine Lizenz und keine Altersprüfung. Glücksspiel mit Krypto ist trotzdem Glücksspiel, und auf lange Sicht gewinnt immer das Haus.",
+  "adviceIntro": "Kommentare unter einem Trading-Video. Welche würdest du nicht befolgen?",
+  "advice": {
+    "l1": {
+      "text": "Nimm den maximalen Hebel. So werden die Profis reich.",
+      "why": "Mit hohem Hebel löscht schon eine winzige Bewegung gegen dich alles aus."
+    },
+    "l2": {
+      "text": "Handle nie mit Geld, das du brauchst.",
+      "why": "Beim Handeln kann man alles verlieren."
+    },
+    "l3": {
+      "text": "Geld verloren? Hol es mit einem größeren Einsatz zurück.",
+      "why": "Verlusten hinterherzujagen macht aus kleinen Verlusten große."
+    },
+    "l4": {
+      "text": "Schalte die Benachrichtigungen von Trading-Apps aus.",
+      "why": "Benachrichtigungen sollen dich wieder hineinziehen."
+    },
+    "l5": {
+      "text": "Krypto-Casinos sind super, die prüfen dein Alter nicht.",
+      "why": "Keine Altersprüfung heißt meistens auch keine Lizenz und kein Schutz."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "Eine Trading-App bietet dir einen „Gratis-Bonus“ von 50 Münzen, wenn du jetzt sofort einen Trade mit 100-fachem Hebel eröffnest.",
+      "go": {
+        "label": "Einen 100-fach-Trade mit 20 Münzen eröffnen",
+        "before": "Du setzt 20 Übungsmünzen mit 100-fachem Hebel ein.",
+        "what": "Der Preis hat sich innerhalb einer Minute um 1 % in die falsche Richtung bewegt. Deine 20 Münzen sind weg, und der Bonus hatte Bedingungen, die du nicht erfüllen konntest.",
+        "why": "Bei 100-fachem Hebel ist eine Bewegung von 1 % gegen dich ein Verlust von 100 %.",
+        "how": "Die App schließt deinen Trade automatisch, wenn dein Geld aufgebraucht ist. Das nennt man Liquidation.",
+        "realLife": "Hebel und Boni sollen dich zu mehr Handel bringen. Viele Länder begrenzen sie für Anfänger."
+      },
+      "small": {
+        "label": "2-fachen Hebel mit 5 Münzen ausprobieren",
+        "before": "Du setzt 5 Übungsmünzen mit 2-fachem Hebel ein.",
+        "what": "Der Preis schwankte runter und wieder hoch. Du bist am Ende da, wo du angefangen hast, aber es war stressig zuzusehen.",
+        "why": "Ein kleinerer Hebel ist weniger gefährlich, aber es ist trotzdem geliehenes Geld, und die Schwankungen sind doppelt so groß.",
+        "how": "Bei 2-fachem Hebel löscht eine Bewegung von 50 % gegen dich den Trade aus.",
+        "realLife": "Als Anfänger brauchst du überhaupt keinen Hebel."
+      },
+      "skip": {
+        "label": "Auslassen und die App schließen",
+        "before": "Du ignorierst das Angebot.",
+        "what": "Du hast alle deine Münzen behalten und dich vom Bonus nicht hineinziehen lassen.",
+        "why": "„Gratis-Boni“ mit Bedingungen gibt es, damit du Risiken eingehst.",
+        "how": "Die App verdient an den Gebühren jedes Trades, egal ob Gewinn oder Verlust.",
+        "realLife": "Wenn eine App dich drängt, sofort zu handeln, tritt einen Schritt zurück."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Was bedeutet 100-facher Hebel?",
+    "a": "Eine Bewegung von 1 % gegen dich kann alles auslöschen, was du eingesetzt hast",
+    "b": "Du gewinnst immer 100-mal mehr",
+    "c": "Die App schützt dich vor Verlusten",
+    "explanation": "Ein Hebel vervielfacht Verluste genauso wie Gewinne. Bei 100-fach beendet schon eine winzige Bewegung gegen dich den Trade."
+  },
+  "q2": {
+    "prompt": "Warum nutzen manche Trading-Apps Konfetti, Serien und Benachrichtigungen?",
+    "a": "Damit Lernen Spaß macht",
+    "b": "Damit du mehr handelst",
+    "c": "Um kluge Trades zu belohnen",
+    "explanation": "Mehr Handel heißt mehr Gebühren für die App. Das spielartige Design soll dich zurückholen."
+  },
+  "q3": {
+    "prompt": "Du hast bei einer Wette Münzen verloren. Was ist der kluge Schritt?",
+    "a": "Mehr setzen, um es zurückzugewinnen",
+    "b": "Aufhören, den Verlust akzeptieren und mit jemandem reden",
+    "c": "Weitermachen, das Glück wendet sich",
+    "explanation": "Verlusten hinterherzujagen macht sie meistens größer. Aufhören und mit jemandem zu reden ist der starke Schritt."
+  },
+  "misc": {
+    "leverageWin": "„Hebel heißt mehr gewinnen.“ Du verlierst auch um ein Vielfaches schneller.",
+    "leverageSafe": "„Die App schützt mich.“ Die App schließt einfach deinen Trade, wenn dein Geld weg ist.",
+    "appCares": "„Sie wollen, dass ich Spaß habe.“ Sie wollen, dass du mehr handelst, weil sie damit Geld verdienen.",
+    "appReward": "„Konfetti heißt, ich habe gut gehandelt.“ Apps feiern Trades, nicht gute Entscheidungen.",
+    "chaseLoss": "„Mit einem größeren Einsatz hole ich es zurück.“ Verlusten hinterherzujagen macht sie meistens größer.",
+    "waitLuck": "„Mein Glück wendet sich.“ Jede Wette steht für sich. Die Wahrscheinlichkeit schuldet dir keinen Gewinn."
+  },
+  "t1": "Ein [[leverage|Hebel]] vervielfacht Verluste genauso schnell wie Gewinne.",
+  "t2": "Apps, die sich wie Spiele anfühlen, sollen dich am Handeln halten.",
+  "t3": "Glücksspiel mit Krypto ist trotzdem Glücksspiel. Jag nie Verlusten hinterher.",
+  "talk1": "Welche Apps auf unseren Handys versuchen am meisten, uns zurückzuholen? Wie machen sie das?",
+  "talk2": "Mit wem könntest du reden, wenn Glücksspiel oder Trading jemals außer Kontrolle zu geraten schienen?"
+}

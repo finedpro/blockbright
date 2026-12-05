@@ -1,0 +1,94 @@
+{
+  "title": "Schlösser für deine Konten",
+  "hook": "Auf deinem Handy erscheint ein 6-stelliger Anmeldecode deiner Krypto-App. Du hast ihn nicht angefordert. Eine Minute später schreibt das Konto eines Freundes: „Ups, ich habe meinen Code aus Versehen an deine Nummer geschickt. Kannst du ihn mir schicken?“",
+  "card1": "Apps, die Münzen für dich verwahren, sind durch dein Passwort und einen zweiten Schritt geschützt, die [[two-factor|Zwei-Faktor-Authentifizierung]] (2FA): ein Code aus einer App oder per SMS.",
+  "analogy1": "2FA ist wie eine Tür mit zwei Schlössern. Ein Dieb, der einen Schlüssel stiehlt, kommt trotzdem nicht rein, außer du gibst ihm den zweiten Schlüssel selbst.",
+  "card2": "Ein Einmalcode ist genau dieser zweite Schlüssel. Wer danach fragt, auch vom Konto eines Freundes aus, versucht, in dein Konto zu kommen. Teile nie Codes.",
+  "card3": "Nimm für jedes Konto ein langes, anderes Passwort und bewahre sie in einem Passwort-Manager auf. Wenn eine Seite ein Datenleck hat, bleiben die anderen sicher.",
+  "adviceIntro": "Ein Video teilt „Sicherheitstipps“. Welche sind schlecht?",
+  "advice": {
+    "l1": {
+      "text": "Nimm überall dasselbe starke Passwort, dann merkst du es dir.",
+      "why": "Wenn eine Seite ein Datenleck hat, ist jedes Konto mit diesem Passwort offen."
+    },
+    "l2": {
+      "text": "Schalte 2FA mit einer Authentifizierungs-App ein.",
+      "why": "Ein App-Code ist schwerer zu stehlen als eine SMS."
+    },
+    "l3": {
+      "text": "Schick deinen Anmeldecode an den Support, wenn er danach fragt.",
+      "why": "Der Support braucht nie deine Codes. Wer fragt, will sich als du anmelden."
+    },
+    "l4": {
+      "text": "Bewahre lange, verschiedene Passwörter in einem Passwort-Manager auf.",
+      "why": "Er merkt sie sich, sodass du nie eines doppelt benutzen musst."
+    },
+    "l5": {
+      "text": "Schreib dein Passwort in dein Profil, damit du es nicht vergisst.",
+      "why": "Alles Öffentliche kann jeder sehen."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "Das Konto deines Freundes schreibt: „Ich habe dir aus Versehen meinen Anmeldecode geschickt, bitte schick ihn mir!“",
+      "send": {
+        "label": "Den Code schicken",
+        "before": "Du schickst die 6 Ziffern an dieses Konto.",
+        "what": "Der „Freund“ hat sich mit dem Code in dein App-Konto eingeloggt und alle deine Übungsmünzen weggeschickt.",
+        "why": "Der Code war deiner: Jemand hat sich in dein Konto eingeloggt und brauchte ihn.",
+        "how": "Codes werden genau deshalb an dein Handy geschickt, weil nur du sie haben solltest.",
+        "realLife": "Teile nie einen Anmeldecode, egal wer fragt."
+      },
+      "call": {
+        "label": "Den Freund anrufen und nachfragen",
+        "before": "Du rufst deinen Freund an, bevor du irgendetwas tust.",
+        "what": "Dein Freund sagt, er hat nichts geschickt: Sein Konto wurde gehackt. Du hast den Code für dich behalten.",
+        "why": "Auf anderem Weg nachzufragen war klug. Aber einen Code musst du nie teilen, du hättest ihn also einfach ignorieren können.",
+        "how": "Betrüger nutzen oft gehackte Konten von Leuten, die du kennst, weil du ihnen vertraust.",
+        "realLife": "Sag deinem Freund, dass sein Konto gehackt wurde, und ändere auch dein eigenes Passwort."
+      },
+      "change": {
+        "label": "Nicht teilen und das Passwort ändern",
+        "before": "Du ignorierst die Bitte und änderst sofort dein Passwort.",
+        "what": "Jemand hatte dein Passwort, kam aber nicht am zweiten Schloss vorbei. Jetzt ist dein Passwort neu und er ist ausgesperrt.",
+        "why": "Ein unerwarteter Code heißt, dass jemand dein Passwort eingegeben und versucht hat, sich anzumelden.",
+        "how": "2FA hat ihn gestoppt. Das neue Passwort nimmt ihm den Schlüssel weg, den er schon hatte.",
+        "realLife": "Ein unerwarteter Code ist eine Warnung: Ändere sofort dein Passwort."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Was ist 2FA?",
+    "a": "Ein zweiter Schritt, zum Beispiel ein Code, zusätzlich zum Passwort",
+    "b": "Zwei Passwörter für ein Konto",
+    "c": "Etwas, das nur Banken benutzen",
+    "explanation": "2FA bedeutet etwas, das du weißt (dein Passwort), plus etwas, das du hast (dein Handy oder eine App)."
+  },
+  "q2": {
+    "prompt": "Du bekommst einen Anmeldecode, den du nicht angefordert hast. Was bedeutet das?",
+    "a": "Das ist nur ein Fehler",
+    "b": "Vielleicht versucht jemand, sich mit deinem Passwort anzumelden",
+    "c": "Ein Freund braucht ihn",
+    "explanation": "Meistens hat jemand dein Passwort eingegeben. Teile den Code nicht und ändere dein Passwort."
+  },
+  "q3": {
+    "prompt": "Warum für jedes Konto ein anderes Passwort benutzen?",
+    "a": "Wenn eine Seite ein Datenleck hat, bleiben die anderen sicher",
+    "b": "Ist egal, solange es stark ist",
+    "c": "Damit man sie jede Woche ändern kann",
+    "explanation": "Ein geleaktes Passwort wird sofort auf anderen Seiten ausprobiert. Verschiedene Passwörter verhindern das."
+  },
+  "misc": {
+    "twoPasswords": "„2FA heißt zwei Passwörter.“ Es ist dein Passwort plus etwas, das du hast, zum Beispiel dein Handy.",
+    "onlyBanks": "„Nur Banken nutzen 2FA.“ Die meisten Apps bieten es an. Schalte es ein, wo du kannst.",
+    "codeGlitch": "„Zufällige Codes sind Fehler.“ Meistens versucht jemand, sich mit deinem Passwort anzumelden.",
+    "codeShare": "„Ein Freund braucht meinen Code.“ Niemand braucht jemals deinen Code.",
+    "reuseOk": "„Ein starkes Passwort reicht für alles.“ Wird es einmal geleakt, ist jedes Konto offen, das es benutzt.",
+    "pwChange": "„Es geht darum, Passwörter oft zu ändern.“ Lange, verschiedene Passwörter sind wichtiger als häufiges Ändern."
+  },
+  "t1": "Schalte [[two-factor|2FA]] ein, am besten mit einer Authentifizierungs-App.",
+  "t2": "Teile nie einen Anmeldecode, egal wer fragt.",
+  "t3": "Nimm lange, verschiedene Passwörter und bewahre sie in einem Passwort-Manager auf.",
+  "talk1": "Bei welchen Konten unserer Familie ist 2FA eingeschaltet?",
+  "talk2": "Was würden wir tun, wenn eines unserer Konten gehackt würde?"
+}

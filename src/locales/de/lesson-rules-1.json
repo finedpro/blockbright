@@ -1,0 +1,71 @@
+{
+  "title": "Alter, Regeln und echte Plattformen",
+  "hook": "Du bist 14 und willst eine echte Krypto-App ausprobieren. Sie fragt nach deinem Geburtsdatum und einem Foto deines Ausweises. Ein Freund sagt: „Nimm doch einfach das Konto deiner Mutter.“",
+  "card1": "Die meisten echten Krypto-Plattformen, eine sogenannte [[exchange|Krypto-Börse]], nehmen nur Erwachsene (ab 18). Bevor du etwas kaufen kannst, prüfen sie, wer du bist. Das nennt man [[kyc|KYC]].",
+  "analogy1": "Eine Identitätsprüfung ist wie das Ausweiszeigen bei der Bank oder beim Handyvertrag. Etwas lästig, aber es macht es Kriminellen schwerer, gestohlenes Geld zu verstecken.",
+  "card2": "Das Konto von jemand anderem zu nutzen, verstößt gegen die Regeln der Plattform. Das Konto kann samt Geld eingefroren werden, und der Inhaber ist für alles verantwortlich, was damit passiert.",
+  "card3": "In vielen Ländern, auch in Deutschland und Österreich, können Gewinne aus Krypto steuerpflichtig sein. Ein Grund mehr, es offen zu machen, mit einem Erwachsenen, der die Regeln kennt.",
+  "sim": {
+    "account": {
+      "prompt": "Ein Freund sagt: „Noch nicht 18? Mach einfach ein Konto mit dem Ausweis deiner Mutter. Sie merkt das nicht.“",
+      "borrow": {
+        "label": "Den Ausweis deiner Mutter ohne zu fragen benutzen",
+        "before": "Du meldest dich mit den Daten deiner Mutter an.",
+        "what": "Die Plattform bemerkte ungewöhnliche Aktivitäten und fror das Konto ein. Deine Mutter bekam eine E-Mail dazu, und das Geld steckte fest.",
+        "why": "Ein Konto gehört der Person, deren Ausweis benutzt wurde. Den Ausweis von jemandem ohne Erlaubnis zu benutzen, bricht die Regeln und sein Vertrauen.",
+        "how": "Plattformen achten auf Anzeichen, dass nicht der Inhaber das Konto benutzt, und können es einfrieren.",
+        "realLife": "Benutz nie die Identität von jemand anderem, auch nicht von Familie. Das kann euch beiden echte Probleme machen."
+      },
+      "noCheck": {
+        "label": "Eine App suchen, die nicht nach dem Alter fragt",
+        "before": "Du suchst eine Plattform ohne Prüfungen.",
+        "what": "Du hast eine gefunden, aber sie hatte keine Lizenz, keinen Support und furchtbare Bewertungen. Die Übungsmünzen, die du eingezahlt hast, ließen sich nicht mehr abheben.",
+        "why": "Plattformen, die Prüfungen auslassen, lassen oft auch andere Regeln aus, zum Beispiel dein Geld sicher aufzubewahren.",
+        "how": "Lizenzierte Plattformen in der EU müssen Regeln befolgen, auch die Identitätsprüfung. Wer das nicht tut, ist riskant.",
+        "realLife": "Keine Ausweisprüfung ist ein Warnzeichen, kein Vorteil."
+      },
+      "talk": {
+        "label": "Mit einem Elternteil reden und hier weiterüben",
+        "before": "Du erzählst einem Elternteil, was du ausprobieren willst.",
+        "what": "Deine Mutter oder dein Vater war froh, dass du gefragt hast. Ihr habt vereinbart, dass du mit Übungsmünzen weiterlernst und ihr es euch gemeinsam anschaut, wenn du älter bist.",
+        "why": "Ein Erwachsener kann dir helfen, die Regeln zu verstehen, und du brichst sie nicht.",
+        "how": "Wer zuerst mit Übungsmünzen lernt, kennt die Fallen schon, wenn es ernst wird.",
+        "realLife": "Wenn es so weit ist, fang mit einem Erwachsenen an, auf einer lizenzierten Plattform und nur mit einem kleinen Betrag."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Warum fragen echte Krypto-Börsen nach deinem Ausweis?",
+    "a": "Um zu prüfen, wer du bist, und Kriminalität zu erschweren",
+    "b": "Nur um deine Daten zu verkaufen",
+    "c": "Müssen sie nicht: Es ist freiwillig, wenn man nett fragt",
+    "explanation": "Lizenzierte Plattformen müssen in vielen Ländern, auch in der EU, die Identität prüfen, um Geldwäsche und Betrug zu bekämpfen."
+  },
+  "q2": {
+    "prompt": "Du bist unter 18 und willst eine echte Krypto-Börse nutzen. Was ist der richtige Schritt?",
+    "a": "Den Ausweis eines Elternteils nehmen und vorsichtig sein",
+    "b": "Mit einem Elternteil reden, mit Übungsmünzen lernen und warten, bis du darfst",
+    "c": "Eine App ohne Altersprüfung suchen",
+    "explanation": "Die meisten Krypto-Börsen sind für Erwachsene. Zuerst mit Übungsmünzen und einem Erwachsenen deines Vertrauens zu lernen, ist der sichere Weg."
+  },
+  "q3": {
+    "prompt": "Können Krypto-Gewinne steuerpflichtig sein?",
+    "a": "Nein, Krypto ist steuerfrei",
+    "b": "Nur, wenn du Münzen zurück in Euro tauschst",
+    "c": "Ja, in vielen Ländern, auch in Deutschland und Österreich",
+    "explanation": "Steuerregeln sind von Land zu Land verschieden, aber Krypto-Gewinne sind oft steuerpflichtig. Ein Grund mehr, es offen mit einem Erwachsenen zu machen."
+  },
+  "misc": {
+    "sellData": "„Die wollen nur meine Daten verkaufen.“ Identitätsprüfungen sind in vielen Ländern gesetzlich vorgeschrieben, um Kriminalität und Betrug zu bekämpfen.",
+    "optional": "„Ausweisprüfungen sind freiwillig.“ Lizenzierte Plattformen müssen die Identität prüfen. Wer das nicht tut, ist ein Warnzeichen.",
+    "parentId": "„Den Ausweis eines Elternteils zu nehmen ist okay, wenn ich vorsichtig bin.“ Es verstößt gegen die Regeln, und das Konto kann eingefroren und der Inhaber verantwortlich gemacht werden.",
+    "noCheckApp": "„Eine App ohne Altersprüfung ist eine gute Wahl.“ Keine Prüfungen heißt meistens auch kein Schutz für dich.",
+    "taxFree": "„Krypto ist steuerfrei.“ In vielen Ländern, auch in Deutschland und Österreich, können Krypto-Gewinne steuerpflichtig sein.",
+    "onlyCash": "„Steuern zählen nur, wenn ich in Euro auszahle.“ Die Regeln sind je nach Land verschieden, und auch der Tausch einer Münze gegen eine andere kann zählen."
+  },
+  "t1": "Die meisten echten Krypto-Börsen sind für Erwachsene (ab 18) und prüfen deinen Ausweis.",
+  "t2": "Benutz nie das Konto oder den Ausweis von jemand anderem, auch nicht von Familie.",
+  "t3": "Krypto-Gewinne können steuerpflichtig sein. Wenn es so weit ist, fang mit einem Erwachsenen und einer lizenzierten Plattform an.",
+  "talk1": "Welche Regeln wollen wir als Familie für Geld-Apps und Online-Zahlungen?",
+  "talk2": "Wenn du alt genug bist, wie möchtest du den ersten Schritt machen, und wen würdest du fragen?"
+}

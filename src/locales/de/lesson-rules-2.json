@@ -1,0 +1,71 @@
+{
+  "title": "Wenn etwas schiefgeht",
+  "hook": "Jemand hat durch Betrug Münzen verloren und darüber gepostet. Minuten später bekam er eine Nachricht: „Ich bin Experte für Wiederherstellung. Gegen eine kleine Gebühr hole ich deine Münzen zurück.“",
+  "card1": "Wenn du betrogen wirst, handle schnell: Hör auf zu senden, sag es einem Erwachsenen, speichere Screenshots und Adressen und melde es der Plattform und der Polizei.",
+  "analogy1": "Ein Wiederherstellungsbetrug ist wie ein falscher Schlüsseldienst, der direkt nach einem Einbruch auftaucht und anbietet, deine Sachen zurückzuholen, wenn du zuerst bezahlst.",
+  "card2": "Niemand kann eine Blockchain-[[transaction|Transaktion]] rückgängig machen. Wer verspricht, Münzen gegen Gebühr „wiederherzustellen“, ist fast immer ein Betrüger, der Opfer ein zweites Mal ausnimmt.",
+  "card3": "Sich zu schämen ist normal, aber Schweigen hilft Betrügern. Eine Meldung warnt andere, und die Polizei sammelt solche Meldungen.",
+  "sim": {
+    "recovery": {
+      "prompt": "Du hast bei einem gefälschten Gewinnspiel Übungsmünzen verloren. Jetzt schreibt „CryptoRecoveryPro“: „Ich kann deine Münzen aufspüren und zurückholen. Zahl 10 Münzen für die Wiederherstellungssoftware.“",
+      "pay": {
+        "label": "10 Münzen zahlen, um den Rest zurückzubekommen",
+        "before": "Du schickst dem „Experten“ 10 Übungsmünzen.",
+        "what": "Sie wollten noch 20 für „Steuern“ und verschwanden dann. Du hast weitere 10 Münzen verloren.",
+        "why": "Wiederherstellungsbetrüger suchen Menschen, die gerade Geld verloren haben.",
+        "how": "Sie beobachten Beiträge und Kommentare, in denen Leute erzählen, dass sie betrogen wurden.",
+        "realLife": "Echte Polizei und echte Plattformen verlangen nie Geld dafür, einen Fall zu prüfen."
+      },
+      "proof": {
+        "label": "Einen Beweis verlangen, dass sie echt sind",
+        "before": "Du fragst nach einem Beweis, bevor du zahlst.",
+        "what": "Sie schickten Screenshots von „zufriedenen Kunden“. Gefälscht, aber überzeugend. Du hast noch nicht gezahlt.",
+        "why": "Falsche Beweise sind leicht zu machen. Mit ihnen zu reden, gibt ihnen nur mehr Gelegenheiten.",
+        "how": "Screenshots und Bewertungen lassen sich in Minuten erfinden.",
+        "realLife": "Lass dich nicht darauf ein. Blockieren und melden."
+      },
+      "report": {
+        "label": "Blockieren, einem Elternteil erzählen und melden",
+        "before": "Du beendest den Chat und holst dir Hilfe.",
+        "what": "Deine Mutter oder dein Vater hat dir geholfen, den ersten Betrug der Plattform und der Polizei zu melden. Das „Wiederherstellungs“-Konto wurde auch gemeldet.",
+        "why": "Melden ist das, was wirklich hilft, und es schützt andere Menschen.",
+        "how": "Die Polizei sammelt Meldungen, um Muster zu finden und Betrüger zu fassen.",
+        "realLife": "In vielen Ländern, auch in Deutschland, kann man eine Anzeige online bei der Polizei erstatten. Bewahre Screenshots und Adressen als Beweise auf."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Jemand bietet an, deine verlorenen Münzen gegen eine Gebühr zurückzuholen. Was ist das am wahrscheinlichsten?",
+    "a": "Ein Wiederherstellungsbetrug",
+    "b": "Ein echter Dienst, der die Transaktion rückgängig machen kann",
+    "c": "Die Polizei, die sich bei dir meldet",
+    "explanation": "Niemand kann eine Blockchain-Transaktion rückgängig machen, und die Polizei verlangt nie Geld. Es ist ein zweiter Betrug."
+  },
+  "q2": {
+    "prompt": "Du wurdest betrogen. Was solltest du zuerst tun?",
+    "a": "Es geheim halten",
+    "b": "Aufhören zu senden, es einem Erwachsenen sagen und Beweise sichern",
+    "c": "Noch etwas schicken, um dein Geld freizubekommen",
+    "explanation": "Halt an, erzähl es jemandem, dem du vertraust, bewahre die Beweise auf und melde es."
+  },
+  "q3": {
+    "prompt": "Warum einen Betrug melden, wenn die Münzen nicht zurückkommen?",
+    "a": "Es warnt andere und hilft der Polizei, Betrüger zu finden",
+    "b": "Es hat keinen Sinn",
+    "c": "Damit du Ärger bekommst",
+    "explanation": "Meldungen helfen, Betrüger zu stoppen, und schützen andere. Opfer bekommen keinen Ärger, weil sie etwas melden."
+  },
+  "misc": {
+    "recoveryReal": "„Wiederherstellungsexperten können Transaktionen rückgängig machen.“ Niemand kann eine Blockchain-Transaktion rückgängig machen.",
+    "recoveryPolice": "„Das ist die Polizei.“ Die Polizei verlangt nie Geld für Ermittlungen.",
+    "hideIt": "„Ich halte es geheim, damit es niemand erfährt.“ Schweigen hilft Betrügern. Es einem Erwachsenen zu sagen, bringt dir Hilfe.",
+    "sendMore": "„Noch etwas schicken, um den Rest freizubekommen.“ Betrüger erfinden immer neue Gebühren.",
+    "noPoint": "„Melden ist sinnlos.“ Meldungen helfen, Betrüger zu stoppen, und schützen andere.",
+    "reportBlame": "„Ich bekomme Ärger, wenn ich es melde.“ Opfer bekommen keinen Ärger, weil sie eine Straftat melden."
+  },
+  "t1": "Wenn du betrogen wirst: Halt an, sag es einem Erwachsenen, sichere Beweise, melde es.",
+  "t2": "Niemand kann eine Blockchain-[[transaction|Transaktion]] rückgängig machen. „Wiederherstellung gegen Gebühr“ ist Betrug.",
+  "t3": "Melden hilft anderen, auch wenn die Münzen nicht zurückkommen.",
+  "talk1": "Wenn einer von uns online betrogen würde, wem würden wir es zuerst sagen und was würden wir tun?",
+  "talk2": "Warum, glaubst du, schämen sich Menschen, nachdem sie betrogen wurden?"
+}

@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ENGLISH_GLOSSARY, showsEnglishTerm, termEntry } from '../content/glossary';
+import { ENGLISH_GLOSSARY, sameAsEnglish, showsEnglishTerm, termEntry } from '../content/glossary';
 
 interface TermProps {
   id: string;
@@ -21,7 +21,7 @@ export function Term({ id, form, first = false }: TermProps) {
   const language = i18n.language;
   const entry = termEntry(id, language);
   const english = ENGLISH_GLOSSARY[id]?.term ?? id;
-  const withEnglish = showsEnglishTerm(language);
+  const withEnglish = showsEnglishTerm(language) && !sameAsEnglish(id, language);
 
   useEffect(() => {
     if (!open) return;

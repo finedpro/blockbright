@@ -1,0 +1,23 @@
+{
+  "address": {"term": "Adresse", "definition": "Ein öffentlicher Code, der eine Wallet kennzeichnet. Andere brauchen ihn, um dir Münzen zu senden."},
+  "wallet": {"term": "Wallet", "definition": "Eine App oder ein Gerät, das die Schlüssel zu deinen Münzen aufbewahrt und mit dem du sie sendest und empfängst."},
+  "private-key": {"term": "privater Schlüssel", "definition": "Ein geheimer Code, der beweist, dass dir die Münzen an einer Adresse gehören. Wer ihn hat, kann sie bewegen."},
+  "seed-phrase": {"term": "Seed-Phrase", "definition": "12 oder 24 Wörter, mit denen sich eine Wallet samt aller Schlüssel wiederherstellen lässt. Teile sie nie mit jemandem."},
+  "transaction": {"term": "Transaktion", "definition": "Eine Übertragung von Münzen von einer Adresse zur anderen, festgehalten auf der Blockchain."},
+  "fee": {"term": "Gebühr", "definition": "Eine kleine Zahlung an das Netzwerk für die Bearbeitung einer Transaktion."},
+  "irreversible": {"term": "unumkehrbar", "definition": "Kann nicht rückgängig gemacht werden. Eine bestätigte Krypto-Transaktion lässt sich nicht stornieren oder erstatten."},
+  "blockchain": {"term": "Blockchain", "definition": "Ein gemeinsames Verzeichnis aller Transaktionen, geführt von vielen Computern, das niemand heimlich ändern kann."},
+  "airdrop": {"term": "Airdrop", "definition": "Eine kostenlose Verteilung von Münzen oder Token an viele Wallets. Echte gibt es, aber gefälschte Airdrops sind ein häufiger Trick, damit du deine Wallet verbindest."},
+  "phishing": {"term": "Phishing", "definition": "Ein Trick, bei dem Betrüger sich als jemand ausgeben, dem du vertraust, oft mit einer gefälschten Nachricht oder Website, um deine Passwörter oder deine Seed-Phrase zu stehlen."},
+  "cryptocurrency": {"term": "Kryptowährung", "definition": "Digitales Geld, das auf einem Netzwerk von Computern läuft statt bei einer Bank. Bitcoin war die erste."},
+  "block": {"term": "Block", "definition": "Ein Paket von Transaktionen, das gemeinsam zur Blockchain hinzugefügt wird. Jeder Block ist mit dem vorherigen verbunden."},
+  "exchange": {"term": "Krypto-Börse", "definition": "Eine Plattform, auf der Menschen Kryptowährungen kaufen und verkaufen, oft gegen Euro oder Dollar. Die meisten sind nur für Erwachsene."},
+  "volatility": {"term": "Volatilität", "definition": "Wie stark und wie schnell ein Preis steigt und fällt. Krypto-Preise sind sehr volatil."},
+  "rug-pull": {"term": "Rug Pull", "definition": "Ein Betrug, bei dem die Macher einer Münze das Geld der Käufer einsammeln und dann verschwinden, sodass die Münze fast wertlos ist."},
+  "kyc": {"term": "KYC", "definition": "Kurz für „Know Your Customer“: die Identitätsprüfung, die eine lizenzierte Plattform durchführt, bevor du sie nutzen kannst, meist mit einem Ausweis."},
+  "token": {"term": "Token", "definition": "Eine Münze, die auf einer bestehenden Blockchain erstellt wird, statt eine eigene zu haben. Jeder kann in Minuten einen erstellen."},
+  "stablecoin": {"term": "Stablecoin", "definition": "Eine Münze, die versucht, immer so viel wert zu sein wie normales Geld, zum Beispiel 1 Euro oder 1 Dollar."},
+  "confirmation": {"term": "Bestätigung", "definition": "Jeder neue Block, der nach dem Block mit deiner Transaktion hinzugefügt wird. Mehr Bestätigungen machen sie schwerer zu ändern."},
+  "two-factor": {"term": "Zwei-Faktor-Authentifizierung (2FA)", "definition": "Ein zweiter Schritt beim Anmelden, zum Beispiel ein Code aus einer App, zusätzlich zu deinem Passwort."},
+  "leverage": {"term": "Hebel", "definition": "Handeln mit geliehenem Geld. Es macht Gewinne und Verluste um ein Vielfaches größer."}
+}

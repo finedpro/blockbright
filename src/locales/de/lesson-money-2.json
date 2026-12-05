@@ -1,0 +1,71 @@
+{
+  "title": "Nicht alle Münzen sind gleich",
+  "hook": "Ein Freund sagt: „Es gibt Tausende Kryptowährungen. Die sind doch alle im Grunde Bitcoin, oder?“",
+  "card1": "Bitcoin war die erste [[cryptocurrency|Kryptowährung]]. Seitdem sind Tausende weitere entstanden. Manche haben ihre eigene [[blockchain|Blockchain]], andere sind [[token|Token]], die auf einer bestehenden aufgebaut sind.",
+  "analogy1": "Münzen und Token sind wie das Geld eines Landes und Gutscheinkarten. Das Geld gilt überall im Land. Eine Gutscheinkarte nutzt dasselbe System, ist aber nur so gut wie das Geschäft, das sie ausgegeben hat.",
+  "card2": "Ein [[stablecoin|Stablecoin]] versucht, immer so viel wert zu sein wie normales Geld, zum Beispiel 1 Euro oder 1 Dollar. Er ist nur so sicher wie die Firma oder die Regeln, die ihn stabil halten.",
+  "card3": "Meme-Coins entstehen aus Spaß oder für den Hype, oft in wenigen Minuten. Die meisten haben überhaupt keinen Nutzen, und ihr Preis hängt nur davon ab, wie viel Aufmerksamkeit sie bekommen.",
+  "sim": {
+    "newcoin": {
+      "prompt": "Jemand aus deiner Klasse zeigt dir einen brandneuen Token namens „SchoolCoin“ und sagt, er sei „genau wie Bitcoin, nur früh“.",
+      "buy": {
+        "label": "Sofort für 10 Übungsmünzen kaufen",
+        "before": "Du tauschst 10 Übungsmünzen gegen SchoolCoin.",
+        "what": "Am nächsten Tag hat der Macher alles verkauft. SchoolCoin ist jetzt nichts mehr wert, und deine 10 Übungsmünzen sind weg.",
+        "why": "Jeder kann in Minuten einen neuen Token machen. „Genau wie Bitcoin“ ist ein Slogan, keine Tatsache.",
+        "how": "Einen Token auf einer bestehenden Blockchain zu erstellen, dauert ein paar Klicks. Deshalb gibt es Tausende davon.",
+        "realLife": "Früh dabei zu sein zählt nur, wenn die Münze echt ist. Die meisten neuen Token scheitern."
+      },
+      "compare": {
+        "label": "Fragen, was ihn von Bitcoin unterscheidet",
+        "before": "Du fragst, was SchoolCoin besonders macht.",
+        "what": "Er kann es nicht erklären, nur dass er „steigen wird“. Du hast nichts verloren.",
+        "why": "Eine Münze braucht einen Grund, zu existieren. Wenn niemand sagen kann, wofür sie da ist, ist der einzige Grund der Hype.",
+        "how": "Bitcoin hat ein eigenes Netzwerk, das Tausende Computer am Laufen halten. Ein neuer Token hat oft einen einzigen Macher, dem ein großer Teil davon gehört.",
+        "realLife": "Wenn sich jede Antwort nur um den Preis dreht, sei vorsichtig."
+      },
+      "research": {
+        "label": "Prüfen, wer ihn gemacht hat, wofür er ist und wer ihn nutzt",
+        "before": "Du schaust dir den Token an, bevor du entscheidest.",
+        "what": "Du findest heraus, dass ihn gestern ein anonymes Konto erstellt hat, dem das meiste davon gehört. Du lässt es bleiben und behältst deine Münzen.",
+        "why": "Ein paar Minuten Prüfen haben die Warnzeichen gezeigt, die der Hype versteckt hat.",
+        "how": "Block-Explorer zeigen, wann ein Token erstellt wurde und wie viele Wallets ihn halten.",
+        "realLife": "Bevor du einer neuen Münze vertraust, frag: Wer hat sie gemacht, wofür ist sie da und wer nutzt sie?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Was ist ein Stablecoin?",
+    "a": "Eine Münze, die versucht, so viel wert zu bleiben wie normales Geld",
+    "b": "Eine Münze, die nie an Wert verlieren kann",
+    "c": "Ein anderer Name für Bitcoin",
+    "explanation": "Ein Stablecoin versucht, zum Beispiel bei 1 Euro oder 1 Dollar zu bleiben. Er ist nur so sicher wie diejenigen, die ihn stabil halten."
+  },
+  "q2": {
+    "prompt": "Ein brandneuer Token ist „genau wie Bitcoin, nur früh“. Was stimmt?",
+    "a": "Früh dabei sein heißt, dass du reich wirst",
+    "b": "Jeder kann in Minuten einen Token erstellen, also prüf ihn zuerst",
+    "c": "Ein Token auf einer großen Blockchain ist so sicher wie Bitcoin",
+    "explanation": "Einen Token zu machen ist einfach und billig. Die meisten neuen Token scheitern, also prüf, wer ihn gemacht hat und warum."
+  },
+  "q3": {
+    "prompt": "Was bestimmt den Preis eines Meme-Coins?",
+    "a": "Wofür man ihn benutzen kann",
+    "b": "Vor allem Aufmerksamkeit und Hype",
+    "c": "Das Versprechen des Machers",
+    "explanation": "Die meisten Meme-Coins haben keinen Nutzen. Ihr Preis steigt und fällt mit der Aufmerksamkeit."
+  },
+  "misc": {
+    "stableIsSafe": "„Stabil heißt, er kann nie scheitern.“ Ein Stablecoin ist nur so sicher wie diejenigen, die ihn stabil halten. Einige sind zusammengebrochen.",
+    "stableIsBitcoin": "„Ein Stablecoin ist Bitcoin.“ Der Bitcoin-Preis bewegt sich stark. Stablecoins versuchen, sich nicht zu bewegen.",
+    "earlyRich": "„Früh dabei heißt reich werden.“ Früh zahlt sich nur aus, wenn die Münze echt ist. Die meisten neuen Token sind am Ende wertlos.",
+    "sameAsBitcoin": "„Auf einer großen Blockchain heißt sicher.“ Die Blockchain mag sicher sein, der Token darauf kann trotzdem wertlos sein.",
+    "memeValue": "„Meme-Coins haben einen Nutzen.“ Die meisten haben keinen. Der Preis ist nur Aufmerksamkeit.",
+    "memeGuaranteed": "„Der Macher garantiert den Preis.“ Niemand kann einen Preis garantieren."
+  },
+  "t1": "Es gibt Tausende Münzen und [[token|Token]]. Die meisten haben mit Bitcoin nichts gemeinsam.",
+  "t2": "Ein [[stablecoin|Stablecoin]] versucht, bei 1 Euro oder 1 Dollar zu bleiben, ist aber nur so sicher wie diejenigen, die ihn stabil halten.",
+  "t3": "Bevor du einer neuen Münze vertraust, frag, wer sie gemacht hat, wofür sie ist und wer sie nutzt.",
+  "talk1": "Warum, glaubst du, werden jeden Tag so viele neue Münzen erstellt?",
+  "talk2": "Welche Gutscheinkarten oder Treuepunkte nutzen wir zu Hause? Inwiefern sind sie wie Token?"
+}

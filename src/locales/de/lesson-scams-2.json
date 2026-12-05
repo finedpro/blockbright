@@ -1,0 +1,78 @@
+{
+  "title": "Gefälschte Seiten und gefälschte Apps",
+  "hook": "Du suchst nach deiner Wallet-App. Das erste Ergebnis sagt „Offizieller Wallet-Download“ und hat ein kleines „Gesponsert“-Label. Antippen?",
+  "card1": "Betrüger bezahlen für Werbung und kopieren echte Websites und Apps. Die Fälschung sieht richtig aus, stiehlt aber, was du eintippst, oder bittet dich, etwas zu „verbinden“ und zu genehmigen.",
+  "analogy1": "Eine gefälschte Seite ist wie ein falscher Laden mit dem Schild des echten Ladens. Alles sieht gleich aus, bis du an der Kasse bezahlst.",
+  "card2": "Wenn eine Seite dich bittet, deine [[wallet|Wallet]] zu verbinden und eine Anfrage zu genehmigen, lies sie. Eine Genehmigung kann der Seite erlauben, deine Münzen später zu bewegen, auch nachdem du sie verlassen hast.",
+  "walk": {
+    "title": "So stiehlt eine gefälschte Wallet-App Münzen",
+    "f1": "Du suchst nach „Wallet-App“ und tippst auf die oberste Anzeige.",
+    "f2": "Es öffnet sich eine Kopie der echten Seite mit einem großen Download-Knopf.",
+    "f3": "Die App sieht echt aus und bittet dich, deine Wallet mit deiner [[seed-phrase|Seed-Phrase]] „wiederherzustellen“.",
+    "f4": "Die Wörter gehen direkt an den Betrüger, der die Wallet leert."
+  },
+  "card3": "Installiere Apps nur aus dem offiziellen Store deines Handys und prüf den Namen des Entwicklers und die Bewertungen. Tippe wichtige Website-Adressen selbst ein oder nutze ein gespeichertes Lesezeichen.",
+  "sim": {
+    "search": {
+      "prompt": "Du willst eine Wallet-App installieren. Deine Suche zeigt ein gesponsertes Ergebnis „WaIIet - Official“ (mit zwei großen i) und darunter das normale Ergebnis.",
+      "ad": {
+        "label": "Das gesponserte Ergebnis antippen und installieren",
+        "before": "Du installierst die App aus der Anzeige.",
+        "what": "Die App bat dich, deine Wallet mit deiner Seed-Phrase wiederherzustellen. In wenigen Minuten waren alle deine Übungsmünzen weg.",
+        "why": "Jeder kann eine Anzeige kaufen, und im Namen standen große i statt kleiner l.",
+        "how": "Ähnlich aussehende Buchstaben, wie I und l oder 0 und O, lassen falsche Namen echt wirken.",
+        "realLife": "Installiere Wallets nicht über Anzeigen. Geh in den offiziellen Store und prüf den Entwickler."
+      },
+      "check": {
+        "label": "Die Anzeige öffnen, aber zuerst die Webadresse anschauen",
+        "before": "Du prüfst die Adresszeile, bevor du irgendetwas tust.",
+        "what": "Die Adresse war „wallet-official-app.co“. Sie wirkte seltsam, also bist du gegangen. Nichts verloren.",
+        "why": "Die Adresse zu prüfen ist gut, aber gefälschte Adressen können sehr überzeugend aussehen.",
+        "how": "Betrüger registrieren offiziell klingende Namen mit kleinen Änderungen.",
+        "realLife": "Noch sicherer: Fang nie bei einer Anzeige an."
+      },
+      "store": {
+        "label": "Den App-Store öffnen, dort suchen und den Entwickler prüfen",
+        "before": "Du suchst stattdessen im offiziellen Store.",
+        "what": "Du hast die echte App gefunden, mit Millionen Downloads und dem richtigen Entwickler. Deine Münzen sind sicher.",
+        "why": "Offizielle Stores prüfen Apps, und der Entwicklername und die Bewertungen helfen dir, Fälschungen zu erkennen.",
+        "how": "Manchmal schaffen es Fälschungen auch in die Stores, deshalb ist der Entwicklername wichtig.",
+        "realLife": "Wenn du unsicher bist, hol dir den Link von der offiziellen Website der Wallet selbst."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Eine Suchanzeige sagt „Offizieller Wallet-Download“. Was stimmt?",
+    "a": "Anzeigen ganz oben sind immer offiziell",
+    "b": "Jeder kann eine Anzeige kaufen, also geh selbst in den offiziellen Store",
+    "c": "Wenn die Seite ein Schloss-Symbol hat, ist sie sicher",
+    "explanation": "Auch Betrüger kaufen Anzeigen. Fang beim offiziellen Store oder bei einem gespeicherten Lesezeichen an."
+  },
+  "q2": {
+    "prompt": "Eine Seite bittet dich, deine Wallet zu verbinden und eine Anfrage zu genehmigen. Was solltest du wissen?",
+    "a": "Eine Genehmigung kann der Seite erlauben, deine Münzen später zu bewegen",
+    "b": "Das ist wie Anmelden, nichts weiter",
+    "c": "Genehmigungen enden, wenn du die Seite schließt",
+    "explanation": "Lies jede Anfrage. Genehmigungen können einer Seite erlauben, deine Münzen zu bewegen, und viele gelten, bis du sie entfernst."
+  },
+  "q3": {
+    "prompt": "Eine Wallet-App fragt direkt nach der Installation nach deiner Seed-Phrase. Was tust du?",
+    "a": "Eintippen, die App braucht sie",
+    "b": "Nur die Hälfte eintippen",
+    "c": "Anhalten und zuerst prüfen, ob die App echt ist",
+    "explanation": "Tippe deine Seed-Phrase nur ein, wenn du sicher bist, dass die App echt ist und du deine eigene Wallet wiederherstellst."
+  },
+  "misc": {
+    "adOfficial": "„Anzeigen ganz oben sind offiziell.“ Jeder kann eine Anzeige kaufen, auch Betrüger.",
+    "lockSafe": "„Ein Schloss-Symbol heißt sicher.“ Das Schloss bedeutet nur, dass die Verbindung verschlüsselt ist. Gefälschte Seiten haben es auch.",
+    "connectHarmless": "„Verbinden ist nur Anmelden.“ Genehmigungen können einer Seite erlauben, deine Münzen zu bewegen.",
+    "approvalOnce": "„Genehmigungen enden, wenn ich die Seite schließe.“ Viele gelten, bis du sie entfernst.",
+    "restoreNeeded": "„Die App braucht meine Seed-Phrase, um zu funktionieren.“ Eine neue Wallet erzeugt ihre eigene. Tipp deine nur in eine App ein, bei der du sicher bist, dass sie echt ist.",
+    "halfPhrase": "„Die halbe Phrase einzutippen ist sicher.“ Die Hälfte macht den Rest viel leichter zu erraten."
+  },
+  "t1": "Installiere keine Apps und öffne keine Wallet-Seiten über Anzeigen.",
+  "t2": "Lies jede Anfrage, bevor du sie in deiner [[wallet|Wallet]] genehmigst.",
+  "t3": "Nutze den offiziellen Store, prüf den Entwickler und tippe Adressen selbst ein.",
+  "talk1": "Wie prüfen wir, ob eine App die echte ist, bevor wir sie installieren?",
+  "talk2": "Welche wichtigen Websites sollten wir als Lesezeichen speichern?"
+}

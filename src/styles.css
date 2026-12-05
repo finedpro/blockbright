@@ -581,3 +581,6 @@ legend { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; li
 .hero-badge-link:hover rect, .hero-badge-link:focus-visible rect { fill: #FFD666; }
 .hero-badge-link:focus-visible { outline: 3px solid var(--accent); }
 .promise-link { align-self: flex-start; display: inline-flex; align-items: center; min-block-size: 2.75rem; color: var(--accent); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.term-glue .term-button, .term-glue .term-english { white-space: normal; }
+.wt-frame > div { min-inline-size: 0; }
+.walkthrough .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }

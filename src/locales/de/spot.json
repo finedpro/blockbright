@@ -1,0 +1,86 @@
+{
+  "title": "Betrugs-Detektor",
+  "intro": "Echt wirkende Nachrichten, eine nach der anderen. Ist es Betrug oder sicher?",
+  "start": "Start",
+  "scam": "Betrug",
+  "safe": "Wirkt sicher",
+  "right": "Richtig!",
+  "wrong": "Diesmal nicht.",
+  "itWasScam": "Das war Betrug.",
+  "itWasSafe": "Das war sicher.",
+  "next": "Nächste Nachricht",
+  "count": "Nachricht {current} von {total}",
+  "done": "Du hast {score} von {total} richtig erkannt.",
+  "again": "Nochmal spielen",
+  "best": "Bestes Ergebnis: {score} von {total}",
+  "cardText": "Betrug oder sicher? Teste deinen Blick",
+  "channel": {
+    "sms": "SMS",
+    "email": "E-Mail",
+    "game": "Spiel-Chat",
+    "dm": "Private Nachricht",
+    "social": "Gruppenbeitrag"
+  },
+  "m": {
+    "parcel": {
+      "from": "Paketdienst",
+      "text": "Dein Paket wartet. Zahle hier innerhalb von 24 Std. eine Zollgebühr von 1,99 €: parcel-delivery-help.info",
+      "why": "Eine überraschende Gebühr, eine Frist und ein seltsamer Link. Echte Paketdienste informieren über Gebühren in ihrer eigenen App oder auf ihrer Website."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "Hol dir nur heute 5000 Gratis-Münzen! Melde dich mit deinem Spielkonto auf free-skins-gift.net an",
+      "why": "Gratiszeug plus Anmeldung auf einer anderen Seite: So werden Konten gestohlen. Melde dich nur im Spiel oder auf seiner offiziellen Seite an."
+    },
+    "library": {
+      "from": "Emma (Mitschülerin)",
+      "text": "Treffen wir uns immer noch um 4 in der Bibliothek?",
+      "why": "Eine normale Nachricht von jemandem, den du kennst, ohne Link, ohne Geld und ohne Eile."
+    },
+    "update": {
+      "from": "Deine Wallet-App",
+      "text": "Wir haben ein Update veröffentlicht. Bitte aktualisiere die App über den offiziellen App-Store deines Handys.",
+      "why": "Kein Link, nichts einzugeben, und sie schickt dich selbst in den offiziellen Store. Geh trotzdem selbst dorthin, nicht über irgendeinen Link."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "Ich habe in einer Woche aus 100 € 5000 € gemacht. Schick mir 50 € und ich zeig dir, wie.",
+      "why": "Ein Fremder verspricht riesige Gewinne und will, dass du zuerst zahlst. Klassiker."
+    },
+    "mum": {
+      "from": "Mama (neue Nummer)",
+      "text": "Hi, mein Handy ist kaputt, das ist meine neue Nummer. Kannst du mir schnell 50 € schicken? Ruf nicht an, ich kann gerade nicht reden.",
+      "why": "Eine „neue Nummer“, Geld in Eile und „ruf nicht an“. Ruf die echte Nummer an, die du schon hast, bevor du irgendetwas tust."
+    },
+    "sportsDay": {
+      "from": "Klassengruppe",
+      "text": "Erinnerung: Am Freitag ist Sporttag. Bringt eine Wasserflasche und gute Schuhe mit!",
+      "why": "Nur eine Information. Kein Link, kein Geld, keine Anmeldung."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Ungewöhnliche Anmeldung erkannt. Bestätige deine Wallet, indem du innerhalb von 24 Stunden deine 12-Wörter-Wiederherstellungsphrase eingibst, sonst wird sie gesperrt.",
+      "why": "Kein echter Dienst fragt jemals nach deiner Seed-Phrase. Die Frist soll dir Angst machen."
+    },
+    "gg": {
+      "from": "Teamkollege",
+      "text": "gg! noch eine Runde?",
+      "why": "Nur eine freundliche Spielnachricht. Von dir wird nichts verlangt."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "Glückwunsch, du hast ein neues Handy gewonnen! Zahl nur 5 € Versandkosten, um es zu bekommen.",
+      "why": "Du kannst kein Gewinnspiel gewinnen, an dem du nicht teilgenommen hast. „Zahl eine kleine Gebühr für deinen Preis“ ist Betrug."
+    },
+    "card": {
+      "from": "Deine Bank",
+      "text": "Eine Kartenzahlung von 12,50 € in einem Café wurde genehmigt. Wenn du das nicht warst, ruf die Nummer auf der Rückseite deiner Karte an.",
+      "why": "Kein Link und keine Frage nach Codes. Sie sagt dir, die Nummer zu nutzen, die du schon auf deiner Karte hast."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "Leichtes Geld! Empfange Zahlungen auf dein Bankkonto, schick sie weiter und behalte 10 %.",
+      "why": "So schleusen Kriminelle gestohlenes Geld über die Konten junger Leute. Das ist illegal und dein Konto kann gesperrt werden."
+    }
+  }
+}

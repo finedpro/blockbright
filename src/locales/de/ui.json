@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Blockbright",
+    "tagline": "Lerne, wie Krypto funktioniert und wie du sicher bleibst, bevor es je ernst wird.",
+    "footer": "Für alle ab 12 Jahren. Keine Konten. Nichts verlässt dein Gerät.",
+    "betaTranslation": "Beta-Übersetzung",
+    "skipToContent": "Zum Inhalt springen",
+    "publishedBy": "Herausgegeben von einer Privatperson",
+    "notAdvice": "Bildung, keine Finanzberatung."
+  },
+  "nav": {
+    "home": "Lektionen",
+    "glossary": "Glossar",
+    "settings": "Einstellungen",
+    "about": "Info",
+    "start": "Jetzt lernen",
+    "language": "Sprache",
+    "wallet": "Wallet"
+  },
+  "home": {
+    "title": "Dein Weg",
+    "intro": "Sieben Module, von der Frage, was Geld ist, bis zum Schutz vor Betrug. Alles mit Übungsmünzen, nie mit echtem Geld.",
+    "module": "Modul {number}",
+    "start": "Starten",
+    "again": "Nochmal machen",
+    "comingSoon": "Bald verfügbar",
+    "done": "Erledigt: {score} von {total} richtig",
+    "openCount": "{open} von {total} offen",
+    "openNow": "Jetzt offen",
+    "continueTitle": "Dein nächster Block",
+    "startHere": "Hier starten",
+    "lessonsDone": "{done}/{total} erledigt"
+  },
+  "modules": {
+    "m1": "Was ist Geld?",
+    "m2": "Die Blockchain",
+    "m3": "Wallets und Schlüssel",
+    "m4": "Senden und empfangen",
+    "m5": "Betrug",
+    "m6": "Risiko und Hype",
+    "m7": "Regeln und Alter"
+  },
+  "lesson": {
+    "practiceCoins": "Nur Übungsmünzen. Nichts hier ist echtes Geld.",
+    "steps": {
+      "hook": "Situation",
+      "learn": "Lernen",
+      "try": "Ausprobieren",
+      "check": "Prüfen",
+      "remember": "Merken",
+      "before": "Aufwärmen",
+      "story": "Wahre Geschichte",
+      "advice": "Finde den Fehler"
+    },
+    "stepOf": "Schritt {current} von {total}",
+    "next": "Weiter",
+    "back": "Zurück",
+    "finish": "Fertig",
+    "backToLessons": "Zurück zu den Lektionen",
+    "analogy": "Stell es dir so vor"
+  },
+  "sim": {
+    "why": "Warum?",
+    "whyTitle": "Was das bewirkt",
+    "whatHappened": "Was passiert ist",
+    "whyItHappened": "Warum",
+    "howItWorks": "Wie es funktioniert",
+    "inRealLife": "Im echten Leben",
+    "tellMeMore": "Mehr erfahren",
+    "showLess": "Weniger anzeigen",
+    "rewind": "Andere Wahl ausprobieren",
+    "whatIf": "Was wäre, wenn ich anders gewählt hätte?",
+    "youChose": "Deine Wahl: {choice}",
+    "tone": {
+      "good": "Sichere Wahl",
+      "warn": "Riskante Wahl",
+      "bad": "Teurer Fehler"
+    },
+    "continue": "Weiter",
+    "you": "Du",
+    "friend": "Freund",
+    "unknown": "Unbekannt"
+  },
+  "quiz": {
+    "question": "Frage {current} von {total}",
+    "howSure": "Wie sicher bist du?",
+    "confidence": {
+      "unsure": "Unsicher",
+      "fairly": "Ziemlich sicher",
+      "certain": "Ganz sicher"
+    },
+    "check": "Antwort prüfen",
+    "pickAnswer": "Wähle zuerst eine Antwort.",
+    "pickConfidence": "Dann sag uns, wie sicher du bist.",
+    "correct": "Richtig.",
+    "notQuite": "Nicht ganz.",
+    "commonBelief": "Häufiger Irrtum",
+    "next": "Nächste Frage",
+    "resultsTitle": "Deine Ergebnisse",
+    "score": "{score} von {total} richtig",
+    "sureButWrong": "{count, plural, =0 {Keine Antwort war sicher, aber falsch. Gut eingeschätzt.} one {1 Antwort war sicher, aber falsch. Die solltest du dir nochmal ansehen.} other {# Antworten waren sicher, aber falsch. Die solltest du dir nochmal ansehen.}}"
+  },
+  "remember": {
+    "title": "Merken",
+    "newTerms": "Neue Begriffe in dieser Lektion"
+  },
+  "term": {
+    "english": "Englischer Begriff",
+    "close": "Schließen"
+  },
+  "glossary": {
+    "title": "Glossar",
+    "intro": "Jeder Begriff, mit dem englischen Wort, das dir auf echten Plattformen begegnet.",
+    "search": "In jeder Sprache suchen",
+    "empty": "Keine Begriffe gefunden."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "explainLevel": "Erklärungen",
+    "simple": "Einfach",
+    "simpleHint": "Kurz und leicht. Gut für 12- bis 13-Jährige.",
+    "detailed": "Ausführlich",
+    "detailedHint": "Mehr Tiefe. Öffnet „Mehr erfahren“ automatisch.",
+    "progress": "Dein Fortschritt",
+    "progressNote": "Dein Fortschritt wird nur in diesem Browser auf diesem Gerät gespeichert.",
+    "reset": "Fortschritt zurücksetzen",
+    "resetConfirm": "Ja, meinen Fortschritt löschen",
+    "resetCancel": "Abbrechen",
+    "resetDone": "Dein Fortschritt wurde gelöscht."
+  },
+  "about": {
+    "title": "Über Blockbright",
+    "what": "Blockbright ist eine kostenlose Lern-App, die jungen Menschen zeigt, wie Krypto funktioniert und wie man sicher bleibt. Sie nutzt nur Simulationen: kein echtes Geld, keine echten Wallets, keine echten Token.",
+    "notAdvice": "Blockbright ist Bildung, keine Finanzberatung. Die App sagt dir nie, dass du etwas kaufen, verkaufen oder halten sollst. Echte Krypto-Plattformen verlangen, dass du mindestens 18 Jahre alt bist.",
+    "privacyTitle": "Datenschutz",
+    "privacy": "Blockbright hat keine Konten und sammelt keine persönlichen Daten. Dein Fortschritt und deine Einstellungen werden nur in deinem eigenen Browser gespeichert, und nichts wird irgendwohin gesendet. Wenn du deine Browserdaten löschst oder „Fortschritt zurücksetzen“ drückst, ist alles weg.",
+    "publisherTitle": "Herausgeber",
+    "publisher": "Herausgegeben von einer Privatperson in Finnland. Kontaktdaten folgen vor dem Start.",
+    "noAds": "Keine Werbung, kein Tracking, keine Token. Für immer kostenlos."
+  },
+  "landing": {
+    "badge": "Kostenlose Krypto-Sicherheitslektionen ab 12",
+    "heroLead": "Krypto,",
+    "heroAccent": "Block für Block.",
+    "heroText": "Lerne mit Übungsmünzen, wie Krypto funktioniert und wie du sicher bleibst. Triff eine Wahl, sieh, was passiert, und finde genau heraus, warum.",
+    "ctaStart": "Erste Lektion starten",
+    "ctaHow": "So funktioniert es",
+    "heroNote": "Keine Anmeldung · Keine Werbung · Nichts verlässt dein Gerät",
+    "heroArtLabel": "Bunte Blöcke, zu einer Kette verbunden, auf der Übungsmünzen wandern",
+    "practiceBadge": "Übungsmünzen",
+    "promises": {
+      "coin": {
+        "title": "Nur Übungsmünzen",
+        "text": "Jede Wallet, jede Münze und jeder Preis ist eine Simulation. Nichts ist echtes Geld."
+      },
+      "account": {
+        "title": "Keine Konten",
+        "text": "Keine Anmeldung, keine E-Mail, kein Name. Der Fortschritt bleibt in deinem eigenen Browser."
+      },
+      "ads": {
+        "title": "Keine Werbung, keine Token",
+        "text": "Für immer kostenlos. Kein Tracking, kein Token zum Kaufen, keine Finanzberatung."
+      },
+      "language": {
+        "title": "Deine Sprache",
+        "text": "In vielen Sprachen verfügbar. In allen Sprachen außer Englisch werden wichtige Begriffe auch auf Englisch gezeigt."
+      }
+    },
+    "explainTitle": "Jede Wahl bekommt ihre eigene Erklärung.",
+    "explainText": "Wählst du falsch, siehst du, was passiert ist, warum, wie es funktioniert und was du im echten Leben tun solltest. Dann spulst du zurück und probierst einen anderen Weg.",
+    "stepsDesc": {
+      "hook": "Ein echter Moment in zwei Sätzen",
+      "learn": "Kurze Karten, eine Idee pro Karte",
+      "try": "Eine Simulation mit Übungsmünzen",
+      "check": "Ein Quiz, das fragt, wie sicher du bist",
+      "remember": "Drei Merksätze und neue Begriffe"
+    },
+    "modulesTitle": "Sieben Blöcke. Ein Weg.",
+    "modulesText": "Je etwa 20 Minuten, von der Frage, was Geld ist, bis zum Erkennen von Betrug.",
+    "parentsTitle": "Gemacht, um es einem 12-Jährigen in die Hand zu geben.",
+    "parentsText": "Keine Konten und keine persönlichen Daten, also nichts zu unterschreiben und nichts, was durchsickern kann. Bildung, nie Finanzberatung, und keine Links zu Börsen.",
+    "parents1": "Keine Konten und keine persönlichen Daten",
+    "parents2": "Keine Werbung, kein Tracking, keine Token",
+    "parents3": "Läuft auf jedem Handy, auch offline",
+    "finalTitle": "Starte jetzt deinen ersten Block.",
+    "tryWallet": "Übungs-Wallet ausprobieren"
+  },
+  "modulesDesc": {
+    "m1": "Tauschhandel, Vertrauen, Knappheit und Inflation",
+    "m2": "Blöcke, Hashes und eine Geschichte, die niemand heimlich ändern kann",
+    "m3": "Adressen, private Schlüssel, Seed-Phrasen, Selbstverwahrung",
+    "m4": "Adressen, Gebühren und warum eine gesendete Münze nie zurückkommt",
+    "m5": "Gefälschte Airdrops, Phishing, Gewinnspiele und Rug Pulls",
+    "m6": "Volatilität, FOMO und warum niemand Gewinne versprechen kann",
+    "m7": "Warum Krypto ab 18 ist, was KYC bedeutet, und Steuern"
+  },
+  "results": {
+    "complete": "Modul {number} abgeschlossen",
+    "correct": "richtige Antworten",
+    "rememberTitle": "Drei Dinge zum Merken"
+  },
+  "walkthrough": {
+    "tag": "Schritt für Schritt",
+    "step": "Schritt {current} von {total}",
+    "next": "Nächster Schritt",
+    "prev": "Vorheriger Schritt"
+  },
+  "story": {
+    "tag": "Das ist wirklich passiert",
+    "reveal": "Antwort zeigen",
+    "sources": "Quellen"
+  },
+  "advice": {
+    "tag": "Finde den schlechten Rat",
+    "hint": "Tippe jede Zeile an, die du für einen schlechten oder gefährlichen Rat hältst, und prüfe dann.",
+    "check": "Meine Auswahl prüfen",
+    "isBad": "Schlechter Rat.",
+    "isOk": "Guter Rat.",
+    "score": "Du hast {right} von {total} Zeilen richtig eingeschätzt."
+  },
+  "beforeAfter": {
+    "title": "Kurzes Aufwärmen",
+    "intro": "Antworte mit dem, was du jetzt weißt. Noch keine Punkte: Am Ende siehst du, wie viel du gelernt hast.",
+    "start": "Lektion starten",
+    "before": "Vorher",
+    "after": "Nachher"
+  },
+  "talk": {
+    "title": "Zu Hause reden",
+    "intro": "Frag jemanden zu Hause. Es gibt keine falschen Antworten."
+  },
+  "review": {
+    "title": "Kurze Wiederholung",
+    "intro": "Ein paar Fragen aus früheren Lektionen. Wenn du sie später wiedersiehst, bleiben sie besser hängen.",
+    "done": "Fertig! Diese kommen später wieder, damit sie hängen bleiben.",
+    "nothing": "Gerade gibt es nichts zu wiederholen. Komm in ein paar Tagen wieder.",
+    "cardTitle": "Kurze Wiederholung",
+    "cardText": "{count, plural, one {# Frage ist wieder bereit} other {# Fragen sind wieder bereit}}"
+  },
+  "final": {
+    "title": "Abschlusstest",
+    "intro": "{count, plural, one {# Frage} other {# Fragen}} aus allen Lektionen. Schaffe 80 %, um deine Karte mit den goldenen Regeln zu bekommen.",
+    "notAllDone": "Du hast {done} von {total} Lektionen abgeschlossen. Du kannst es trotzdem versuchen.",
+    "start": "Test starten",
+    "passed": "Gut gemacht! Du kennst die goldenen Regeln. Bewahre die Karte dort auf, wo du sie siehst.",
+    "retry": "Fast. Du brauchst {need} richtige. Schau dir die Lektionen nochmal an und versuch es erneut.",
+    "again": "Test wiederholen",
+    "ready": "Alle Lektionen erledigt. Bereit, wenn du es bist.",
+    "anyTime": "Jederzeit ausprobieren"
+  },
+  "rules": {
+    "title": "Goldene Regeln",
+    "subtitle": "Sieben Regeln, die deine Münzen schützen",
+    "cardText": "Sieben Regeln zum Ausdrucken oder Aufbewahren",
+    "footer": "Blockbright · Nur zum Üben, keine Finanzberatung",
+    "print": "Drucken oder als PDF speichern",
+    "printHint": "Wähle im Druckfenster „Als PDF speichern“, um die Karte herunterzuladen.",
+    "r1": {
+      "title": "Deine Seed-Phrase gehört nur dir.",
+      "text": "Gib sie nie auf einer Website, in einem Chat oder einem Formular ein und zeig sie niemandem, auch nicht dem „Support“."
+    },
+    "r2": {
+      "title": "Geschenktes Geld ist eine Falle.",
+      "text": "Niemand verdoppelt deine Münzen. Gewinnspiele, bei denen du zuerst senden oder dich verbinden sollst, sind Betrug."
+    },
+    "r3": {
+      "title": "Werde langsamer, wenn du gedrängt wirst.",
+      "text": "Druck, Geheimhaltung und Countdowns sind Warnzeichen. Eine echte Chance verschwindet nicht in zehn Minuten."
+    },
+    "r4": {
+      "title": "Prüf die Adresse, dann prüf sie nochmal.",
+      "text": "Vergleiche die ersten und letzten Zeichen und sende zuerst einen kleinen Test. Eine gesendete Transaktion ist endgültig."
+    },
+    "r5": {
+      "title": "Setz nur ein, was du verlieren kannst.",
+      "text": "Preise können schnell fallen. Leih dir nie Geld, um Krypto zu kaufen."
+    },
+    "r6": {
+      "title": "Geh selbst zur Quelle.",
+      "text": "Tippe die Adresse der Seite selbst ein oder öffne die offizielle App. Vertraue keinen Links in Nachrichten."
+    },
+    "r7": {
+      "title": "Sprich mit jemandem, dem du vertraust.",
+      "text": "Vor deinem ersten echten Schritt oder wenn sich etwas falsch anfühlt, frag ein Elternteil oder einen anderen Erwachsenen, dem du vertraust."
+    }
+  },
+  "wallet": {
+    "title": "Übungs-Wallet",
+    "intro": "Deine eigene Spiel-Wallet. Übungsmünzen sind nichts wert und verlassen nie dieses Gerät.",
+    "balanceShort": "{count, plural, one {Guthaben: # Münze} other {Guthaben: # Münzen}}",
+    "balanceLabel": "Guthaben in Übungsmünzen",
+    "lost": "{count, plural, one {# Übungsmünze verloren} other {# Übungsmünzen verloren}}",
+    "safe": "Keine Münzen verloren",
+    "address": "Deine Adresse",
+    "copy": "Adresse kopieren",
+    "copied": "Kopiert",
+    "tab": {
+      "send": "Senden",
+      "receive": "Empfangen",
+      "seed": "Seed-Phrase",
+      "history": "Verlauf"
+    },
+    "pickFriend": "Wähle einen Freund oder füge eine Adresse ein, die du bekommen hast.",
+    "addressField": "Adresse",
+    "amount": "Betrag",
+    "fee": "Netzwerkgebühr",
+    "total": "Gesamt",
+    "feeNote": "{count, plural, one {Jede Sendung kostet # Münze Netzwerkgebühr.} other {Jede Sendung kostet # Münzen Netzwerkgebühr.}}",
+    "review": "Prüfen",
+    "reviewTitle": "Vor dem Senden prüfen",
+    "to": "An",
+    "unknownAddress": "Keiner deiner Freunde",
+    "edit": "Ändern",
+    "confirm": "Jetzt senden",
+    "irreversible": "Gesendete Münzen kann man nicht zurückholen. Vergleiche die ersten und letzten Zeichen mit der Adresse, die du bekommen hast.",
+    "typoTip": "Tipp: Ändere ein Zeichen in Mias Adresse und versuch zu senden. Schau, was passiert.",
+    "err": {
+      "address": "Das sieht nicht wie eine Übungsadresse aus. Sie beginnen mit bb1 und sind 30 Zeichen lang.",
+      "typo": "Diese Adresse hat einen Tippfehler: Ihr Prüfzeichen passt nicht. Viele echte Wallets erkennen solche Fehler, aber nicht alle, also prüf immer auch selbst.",
+      "self": "Das ist deine eigene Adresse.",
+      "amount": "Gib eine ganze Zahl an Münzen ein, mindestens 1.",
+      "funds": "Nicht genug Münzen. Denk an die Netzwerkgebühr."
+    },
+    "receiveText": "Um bezahlt zu werden, gib der anderen Person deine Adresse. Jeder kann Münzen dorthin senden, aber nur deine Schlüssel können sie wieder bewegen.",
+    "ask": "{name} um 10 Münzen bitten",
+    "seedWarn": "Das ist eine Übungs-Seed-Phrase. Im echten Leben: Zeig sie nie jemandem, gib sie nie auf einer Website ein und bewahre sie auf Papier auf, offline.",
+    "show": "Meine Übungs-Seed-Phrase zeigen",
+    "hide": "Wieder verbergen",
+    "pending": "Wartet auf Bestätigung durch das Netzwerk…",
+    "kind": {
+      "start": "Startmünzen",
+      "reset": "Neustart",
+      "lesson": "In einer Lektion verloren: {title}",
+      "receive": "Von {name}",
+      "send": "Gesendet an {name}"
+    },
+    "reset": "Mit 100 Münzen neu starten",
+    "resetConfirm": "Neu starten? Dein Guthaben geht zurück auf 100 Übungsmünzen.",
+    "resetYes": "Ja, neu starten",
+    "cancel": "Abbrechen"
+  },
+  "read": {
+    "start": "Vorlesen",
+    "stop": "Vorlesen beenden"
+  }
+}

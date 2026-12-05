@@ -1,0 +1,77 @@
+{
+  "title": "Was macht Geld zu Geld?",
+  "hook": "Deine Klasse beschließt, beim Schulfest Kronkorken als Geld zu benutzen. Plötzlich bekommt man für einen Korken einen Keks. Aber warum sollte jemand einen Kronkorken annehmen?",
+  "card1": "Geld funktioniert, weil Menschen ihm vertrauen und sich einig sind, es zu benutzen. Gutes Geld ist leicht zu tragen, leicht zu teilen, schwer zu fälschen, und die Leute glauben, dass es morgen noch etwas wert ist.",
+  "analogy1": "Geld ist wie Punkte in einem Spiel. Punkte zählen nur, solange alle nach denselben Regeln spielen. Wenn die Spieler nicht mehr an die Punkte glauben, sind sie nichts mehr wert.",
+  "card2": "Eine [[cryptocurrency|Kryptowährung]] ist digitales Geld, das keine Bank und kein Staat verwaltet. Stattdessen hält ein Netzwerk von Computern auf einer [[blockchain|Blockchain]] fest, wem was gehört.",
+  "card3": "Ein Krypto-Preis ist einfach das, was Menschen gerade bereit sind, dafür zu zahlen. Das ändert sich ständig, manchmal stark an einem Tag. Das nennt man [[volatility|Volatilität]].",
+  "story": {
+    "title": "Die zwei berühmtesten Pizzen der Krypto-Welt",
+    "body": "Am 22. Mai 2010 bezahlte ein Programmierer aus Florida namens Laszlo Hanyecz 10.000 Bitcoin für zwei Pizzen. Es war das erste bekannte Mal, dass jemand mit Bitcoin etwas Echtes kaufte. Damals waren die Münzen etwa 41 US-Dollar wert. Jahre später waren dieselben 10.000 Bitcoin Hunderte Millionen Dollar wert, zeitweise sogar mehr als eine Milliarde.",
+    "question": "War das ein schlechtes Geschäft?",
+    "answer": "Damals nicht. Niemand wusste, was passieren würde, und der Kauf half zu zeigen, dass Bitcoin als Geld funktionieren kann. Die eigentliche Lehre: Krypto-Preise können sich in beide Richtungen enorm bewegen, und niemand weiß vorher, in welche."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "Beim Schulfest bietet dir jemand aus deiner Klasse 20 seiner neuen „KlassenCoins“ für dein Handy-Ladegerät an. Er sagt, KlassenCoins sind nächste Woche viel wert.",
+      "accept": {
+        "label": "Ladegerät gegen 20 KlassenCoins tauschen",
+        "before": "Du gibst dein Ladegerät her und bekommst 20 KlassenCoins.",
+        "what": "Nächste Woche will fast niemand KlassenCoins. Du kannst nichts damit kaufen, und dein Ladegerät ist weg.",
+        "why": "Etwas ist nur so viel wert, wie andere dir dafür geben. Ein Versprechen, dass es „viel wert sein wird“, ist kein Wert.",
+        "how": "Geld braucht Menschen, die es annehmen. Wenn sonst niemand KlassenCoins benutzt, gibt es niemanden zum Tauschen.",
+        "realLife": "Jedes Jahr entstehen Tausende neue Münzen, und viele sind am Ende fast nichts wert. Frag, wer eine Münze wirklich benutzt, bevor du ihr vertraust."
+      },
+      "ask": {
+        "label": "Fragen, wer KlassenCoins sonst noch annimmt",
+        "before": "Du fragst, wo du sie ausgeben könntest.",
+        "what": "Die Antwort: „Bald alle.“ Im Moment benutzen sie nur zwei Freunde. Du hast nichts verloren, aber auch keine echte Antwort bekommen.",
+        "why": "Gute Frage! Aber „bald“ ist eine Vermutung. Was Geld wert ist, hängt davon ab, wer es heute annimmt.",
+        "how": "Geld mit wenigen Nutzern ist schwer auszugeben, und sein Preis kann stark schwanken.",
+        "realLife": "Fragen stellen ist klug. Wenn die Antwort ein Versprechen statt Fakten ist, sei vorsichtig."
+      },
+      "keep": {
+        "label": "Ladegerät behalten oder normales Geld verlangen",
+        "before": "Du sagst nein oder bittest darum, in Euro bezahlt zu werden.",
+        "what": "Du behältst etwas Nützliches oder bekommst Geld, das du beim Fest wirklich ausgeben kannst.",
+        "why": "Euro werden beim Fest überall angenommen. KlassenCoins noch nirgends.",
+        "how": "Vertrauen und breite Nutzung lassen Geld funktionieren. Du hast das Geld gewählt, dem die Leute schon vertrauen.",
+        "realLife": "Bevor du etwas Echtes gegen eine neue Münze tauschst, frag: Wer nimmt sie an, und bekäme ich meinen Wert morgen zurück?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Was gibt Geld seinen Wert?",
+    "a": "Menschen vertrauen ihm und sind sich einig, es zu benutzen",
+    "b": "Es besteht aus etwas Seltenem, zum Beispiel Gold",
+    "c": "Wer es gemacht hat, sagt, dass es wertvoll ist",
+    "explanation": "Geld funktioniert, wenn viele Menschen ihm vertrauen und es annehmen. Euro, Kronkorken und Bitcoin hängen alle davon ab."
+  },
+  "q2": {
+    "prompt": "Wer betreibt eine Kryptowährung wie Bitcoin?",
+    "a": "Eine Bank in der Schweiz",
+    "b": "Ein Netzwerk von Computern, die alle dasselbe Verzeichnis führen",
+    "c": "Niemand, also kann jeder das Verzeichnis ändern",
+    "explanation": "Eine Kryptowährung wird von einem Netzwerk von Computern betrieben. Alle haben eine Kopie desselben Verzeichnisses, der Blockchain, und folgen denselben Regeln."
+  },
+  "q3": {
+    "prompt": "Der Preis einer Münze ist gestern um 40 % gestiegen. Was weißt du über morgen?",
+    "a": "Er steigt weiter",
+    "b": "Nichts Sicheres. Er kann stark steigen oder fallen",
+    "c": "Er kann jetzt nicht mehr viel fallen",
+    "explanation": "Krypto-Preise sind volatil: Sie können schnell stark steigen oder fallen. Niemand kennt den Preis von morgen."
+  },
+  "misc": {
+    "goldOnly": "„Geld muss durch Gold gedeckt sein.“ Das meiste Geld heute ist es nicht. Es funktioniert, weil Menschen ihm vertrauen und es annehmen.",
+    "creatorSays": "„Wenn der Macher sagt, es ist wertvoll, dann ist es das.“ Der Wert kommt daher, was andere dafür geben, nicht aus dem Versprechen des Machers.",
+    "bankRuns": "„Eine Bank betreibt Bitcoin.“ Keine Bank und kein Staat betreibt es. Ein Netzwerk von Computern auf der ganzen Welt führt das Verzeichnis.",
+    "anyoneChanges": "„Ohne Chef kann jeder das Verzeichnis ändern.“ Das Netzwerk folgt strengen Regeln, und alte Einträge zu ändern ist extrem schwer.",
+    "trendContinues": "„Wenn es steigt, steigt es weiter.“ Vergangene Bewegungen versprechen nichts für die Zukunft. Preise können sich in Minuten drehen.",
+    "safeAfterRise": "„Nach einem großen Anstieg ist es sicher.“ Auf große Anstiege folgen oft große Abstürze. Genau das bedeutet Volatilität."
+  },
+  "t1": "Geld funktioniert, weil Menschen ihm vertrauen und es annehmen.",
+  "t2": "Eine [[cryptocurrency|Kryptowährung]] ist digitales Geld, das ein Netzwerk von Computern verwaltet, keine Bank.",
+  "t3": "Krypto-Preise können sich schnell stark ändern. Niemand kennt den Preis von morgen.",
+  "talk1": "Womit haben Leute in unserer Familie bezahlt, als sie jung waren? Wie hat sich das Bezahlen verändert?",
+  "talk2": "Würdest du einer Münze vertrauen, die nur wenige Leute benutzen? Warum oder warum nicht?"
+}

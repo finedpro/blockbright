@@ -1,0 +1,100 @@
+{
+  "title": "Hype, FOMO und Rug Pulls",
+  "hook": "Alle in der Schule reden über eine neue Münze. Ein Video sagt, sie ist diese Woche um 500 % gestiegen und „es ist noch nicht zu spät“. Du hast das Gefühl, etwas zu verpassen.",
+  "card1": "Dieses Gefühl hat einen Namen: FOMO, die Angst, etwas zu verpassen. Hype ist dafür gemacht, dass du es spürst, denn wer sich gehetzt fühlt, hält nicht an, um zu prüfen.",
+  "analogy1": "Hype ist wie eine Menschenmenge, die auf einen Laden zurennt. Du rennst mit, ohne zu wissen, warum. Manchmal gibt es dort einen Ausverkauf. Manchmal sind die Leute ganz vorne die, die verkaufen.",
+  "card2": "Krypto-Preise haben eine hohe [[volatility|Volatilität]]. Eine Münze kann sich in einer Woche verdoppeln und in der nächsten 90 % verlieren. Oft verkaufen die, die sie beworben haben, zuerst.",
+  "card3": "Bei einem [[rug-pull|Rug Pull]] machen die Macher einer Münze Hype, sammeln das Geld der Käufer ein und verschwinden damit. Der Preis fällt auf fast null, oft innerhalb von Minuten.",
+  "story": {
+    "title": "Die Münze, die nach einer Serie benannt wurde",
+    "body": "Ende Oktober 2021 kam eine neue Münze namens SQUID heraus, benannt nach der Erfolgsserie Squid Game, obwohl die Macher der Serie nichts damit zu tun hatten. Ihr Preis schoss von etwa einem Cent auf rund 2.800 US-Dollar bis zum 1. November. Aber die Käufer merkten, dass sie nicht verkaufen konnten. Dann verschwanden die anonymen Macher mit rund 3,38 Millionen Dollar, und der Preis stürzte innerhalb von Minuten auf fast null.",
+    "question": "Welche Warnzeichen hätten die Käufer bemerken können?",
+    "answer": "Die Macher waren anonym, die Münze nutzte einen berühmten Namen ohne Recht dazu, der Preis stieg unmöglich schnell, und Käufer berichteten, dass sie nicht verkaufen konnten. Wenn du nicht rauskommst, ist es keine Investition. Es ist eine Falle."
+  },
+  "adviceIntro": "Ein Video über eine neue Münze hat Millionen Aufrufe. Welche Zeilen würdest du nicht befolgen?",
+  "advice": {
+    "l1": {
+      "text": "Steck all deine Ersparnisse rein. Man lebt nur einmal!",
+      "why": "Steck nie mehr rein, als du komplett verlieren kannst. Preise können auf null fallen."
+    },
+    "l2": {
+      "text": "Leih dir Geld von Freunden, um jetzt mehr zu kaufen.",
+      "why": "Wenn der Preis fällt, verlierst du die Münzen und schuldest das Geld trotzdem."
+    },
+    "l3": {
+      "text": "Nimm nur Geld, dessen Verlust nicht wehtun würde.",
+      "why": "Krypto-Preise können abstürzen. Nur einzusetzen, was du verlieren kannst, schützt dich."
+    },
+    "l4": {
+      "text": "Verkauf nie, auch nicht beim Absturz. Diamond Hands!",
+      "why": "Solche Sprüche halten Käufer drin, während die Werber verkaufen. Mach deinen eigenen Plan."
+    },
+    "l5": {
+      "text": "Prüf, wer die Münze gemacht hat und ob du sie wirklich verkaufen kannst.",
+      "why": "Anonyme Macher und Münzen, die man nicht verkaufen kann, sind klassische Zeichen für einen Rug Pull."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "Ein Freund sagt: „Diese Münze steigt 50 % am Tag! Steck jetzt dein Geburtstagsgeld rein, bevor es zu spät ist!“",
+      "all": {
+        "label": "Das ganze Geburtstagsgeld reinstecken",
+        "before": "Du gibst dein ganzes Geburtstagsgeld für die Münze aus.",
+        "what": "Zwei Tage später verkauften die Macher ihre Münzen und der Preis fiel um 95 %. Dein Geburtstagsgeld ist fast komplett weg.",
+        "why": "Wenn ein Preis so schnell steigt, ist es oft Hype, und die, die ihn gestartet haben, verkaufen an die Nachzügler.",
+        "how": "Der Preis steigt nur, solange neue Käufer kommen. Wenn sie ausbleiben, kann er einbrechen.",
+        "realLife": "Steck nie Geld rein, dessen Verlust du dir nicht leisten kannst, und nie, weil jemand „jetzt oder nie“ sagt."
+      },
+      "little": {
+        "label": "Ein bisschen reinstecken, nur zum Ausprobieren",
+        "before": "Du steckst einen kleinen Teil deines Geldes rein.",
+        "what": "Der Preis ist abgestürzt und dein kleiner Betrag ist fast weg. Es tat weniger weh, aber verloren ist es trotzdem.",
+        "why": "Weniger auszugeben begrenzt den Schaden, macht eine schlechte Münze aber nicht gut.",
+        "how": "Auch kleine Käufe erhöhen das Geld, das frühe Verkäufer herausnehmen.",
+        "realLife": "Kleine Beträge sind klug. Die Münze vorher zu prüfen ist klüger."
+      },
+      "research": {
+        "label": "Warten und die Münze zuerst prüfen",
+        "before": "Du schaust nach, wer die Münze gemacht hat und ob Leute sie verkaufen können.",
+        "what": "Du hast anonyme Macher gefunden und Berichte, dass niemand verkaufen kann. Du hast dein Geld behalten.",
+        "why": "Echte Chancen verschwinden nicht an einem Tag. Sich Zeit zum Prüfen zu nehmen, schützt dich vor Hype.",
+        "how": "Hype funktioniert, indem er Menschen hetzt. Langsamer werden bricht den Trick.",
+        "realLife": "Frag: Wer hat sie gemacht, kann ich sie verkaufen, und was passiert, wenn sie auf null fällt?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Eine Münze ist diese Woche um 500 % gestiegen und alle reden darüber. Was ist der kluge Schritt?",
+    "a": "Jetzt kaufen, bevor du es verpasst",
+    "b": "Langsamer werden und prüfen, wer sie gemacht hat und ob du sie verkaufen könntest",
+    "c": "Kaufen, denn wenn alle darüber reden, muss sie sicher sein",
+    "explanation": "FOMO und Hype drängen dich, schnell zu handeln. Langsamer zu werden und zu prüfen ist das, was dich schützt."
+  },
+  "q2": {
+    "prompt": "Was ist ein Rug Pull?",
+    "a": "Macher pushen eine Münze, nehmen das Geld der Käufer und verschwinden",
+    "b": "Ein normaler kleiner Preisrückgang",
+    "c": "Etwas, das nur winzigen Münzen passiert, von denen niemand gehört hat",
+    "explanation": "Bei einem Rug Pull kassieren die Leute hinter einer Münze ab und verschwinden, und die Käufer bleiben auf fast wertlosen Münzen sitzen."
+  },
+  "q3": {
+    "prompt": "Wie viel solltest du in eine riskante Münze stecken?",
+    "a": "Alles, für den größten Gewinn",
+    "b": "Etwas dazuleihen, der Preis steigt ja",
+    "c": "Nur so viel, dass ein kompletter Verlust nicht wehtun würde",
+    "explanation": "Krypto-Preise können auf null fallen. Nimm nur Geld, das du verlieren kannst, und leih dir nie Geld zum Kaufen."
+  },
+  "misc": {
+    "fomoBuy": "„Wenn ich jetzt nicht kaufe, verpasse ich es für immer.“ Hype ist genau dafür gemacht, dieses Gefühl zu erzeugen. Echte Chancen lassen dir Zeit zum Prüfen.",
+    "popularSafe": "„Wenn alle darüber reden, muss sie sicher sein.“ Beliebt ist nicht dasselbe wie sicher. Rug Pulls brauchen Menschenmengen.",
+    "normalDip": "„Ein Rug Pull ist nur ein normaler Rückgang.“ Es ist Betrug: Die Macher nehmen das Geld und verschwinden.",
+    "onlyBigCoins": "„Nur winzige unbekannte Münzen trifft ein Rug Pull.“ SQUID war überall in den Nachrichten, bevor sie zusammenbrach.",
+    "allIn": "„Alles setzen für den größten Gewinn.“ Je größer der Einsatz, desto mehr kannst du verlieren.",
+    "borrow": "„Leihen ist okay, wenn der Preis steigt.“ Das weiß niemand. Wenn er fällt, schuldest du das Geld trotzdem."
+  },
+  "t1": "Hype und FOMO sind dafür gemacht, dich zu hetzen. Werde langsamer und prüfe.",
+  "t2": "Nimm nur Geld, das du komplett verlieren kannst. Leih dir nie Geld zum Kaufen.",
+  "t3": "Anonyme Macher und Münzen, die man nicht verkaufen kann, sind Zeichen für einen [[rug-pull|Rug Pull]].",
+  "talk1": "Hast du schon mal etwas gekauft, weil alle anderen es hatten? Wie ist es ausgegangen?",
+  "talk2": "Wenn du 50 Euro hättest, wie viel davon wärst du bereit, komplett zu verlieren?"
+}
