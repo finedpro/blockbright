@@ -1,0 +1,94 @@
+{
+  "title": "Claves, no monedas",
+  "hook": "Descargas una app de monedero. Te muestra 12 palabras al azar y dice: «Apúntalas. Cualquiera que tenga estas palabras puede llevarse tus monedas.» Espera, ¿qué?",
+  "card1": "Un [[wallet|monedero]] en realidad no contiene monedas. Las monedas están registradas en la [[blockchain|blockchain]]. El monedero guarda las claves que te permiten moverlas.",
+  "analogy1": "Tu clave privada es como la llave de un buzón de cristal en una calle concurrida. Todo el mundo ve el buzón y puede meter monedas, pero solo la llave lo abre.",
+  "card2": "Tu [[seed-phrase|frase de recuperación]] es una copia de seguridad de todas tus claves. Si pierdes el móvil, las 12 o 24 palabras te devuelven el monedero. Si otra persona las consigue, consigue tus monedas.",
+  "card3": "En algunas apps, una empresa guarda las claves por ti, un poco como un banco. Es más fácil, pero tienes que confiar en la empresa. Con tu propio monedero, las claves las tienes tú, y nadie puede ayudarte si las pierdes.",
+  "adviceIntro": "Alguien en un foro comparte trucos para guardar seguro una frase de recuperación. ¿Cuáles son malos?",
+  "advice": {
+    "l1": {
+      "text": "Hazle una foto para no perderla.",
+      "why": "Las fotos se copian en la nube y se pueden piratear o encontrar. Usa papel, guardado sin conexión."
+    },
+    "l2": {
+      "text": "Escríbela en papel y guárdala en un sitio seguro de casa.",
+      "why": "El papel no se puede piratear. Algunas personas guardan una segunda copia en otro sitio seguro."
+    },
+    "l3": {
+      "text": "Mándatela por correo para tenerla siempre.",
+      "why": "Las cuentas de correo se piratean. Todo lo que está en internet puede filtrarse."
+    },
+    "l4": {
+      "text": "Nunca la escribas en una web, aunque parezca oficial.",
+      "why": "Solo la escribes en tu propia app de monedero, cuando restauras el monedero."
+    },
+    "l5": {
+      "text": "Compártela con un amigo para que cada uno guarde la mitad.",
+      "why": "Media frase es mucho más fácil de adivinar, y además dependes de otra persona."
+    }
+  },
+  "sim": {
+    "setup": {
+      "prompt": "Tu nueva app de monedero muestra tu frase de recuperación de 12 palabras y te pide que la guardes.",
+      "screenshot": {
+        "label": "Hacer una captura de pantalla",
+        "before": "Guardas las palabras como imagen en tu móvil.",
+        "what": "Meses después, un juego que habías instalado tenía código malicioso que leía tus fotos. Se llevaron tus monedas de práctica.",
+        "why": "Las capturas acaban en la galería y en las copias en la nube, al alcance de otras apps y de piratas.",
+        "how": "Algunas apps maliciosas buscan frases de recuperación en las fotos. Basta con una imagen.",
+        "realLife": "Nunca guardes tu frase de recuperación en una foto, una captura, una nota o un mensaje."
+      },
+      "later": {
+        "label": "Saltarlo y hacerlo más tarde",
+        "before": "Te saltas la copia de seguridad de momento.",
+        "what": "Tu móvil se rompió una semana después. Sin las palabras, el monedero no se puede restaurar y las monedas de práctica se han perdido.",
+        "why": "La frase de recuperación es la única copia de seguridad. Ninguna empresa puede restablecerla por ti.",
+        "how": "Tu propio monedero no tiene botón de «he olvidado la contraseña». Las claves solo existen en tu dispositivo y en la frase de recuperación.",
+        "realLife": "Apunta la frase de recuperación enseguida, antes de meter monedas."
+      },
+      "paper": {
+        "label": "Escribirla en papel y guardarla segura en casa",
+        "before": "Copias las 12 palabras en papel, en orden.",
+        "what": "Tu móvil se rompió una semana después. Escribiste las 12 palabras en un móvil nuevo y recuperaste tu monedero.",
+        "why": "El papel está sin conexión, así que no se puede piratear, y te permite restaurar tu monedero.",
+        "how": "Las mismas palabras siempre recrean las mismas claves, en cualquier monedero compatible.",
+        "realLife": "Guarda el papel en un sitio seguro y privado, y comprueba que has copiado bien cada palabra."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Dónde están realmente tus monedas?",
+    "a": "En tu móvil",
+    "b": "En la blockchain. El monedero guarda las claves para moverlas",
+    "c": "En la empresa del monedero",
+    "explanation": "Las monedas viven en la blockchain. Tu monedero guarda las claves privadas que te permiten moverlas."
+  },
+  "q2": {
+    "prompt": "Pierdes el móvil que tiene tu propio monedero. ¿Qué te devuelve tus monedas?",
+    "a": "El soporte de la app puede restablecerlo",
+    "b": "Tu frase de recuperación, escrita en un monedero en un dispositivo nuevo",
+    "c": "La contraseña de tu móvil",
+    "explanation": "La frase de recuperación es la copia de seguridad de todas tus claves. Guárdala segura y sin conexión, y escríbela solo en tu app de monedero al restaurarlo."
+  },
+  "q3": {
+    "prompt": "¿Cuál es la mejor forma de guardar una frase de recuperación?",
+    "a": "En una foto, mientras el móvil esté bloqueado",
+    "b": "En una app de notas o un archivo en la nube",
+    "c": "Escrita en papel, guardada en un sitio seguro y privado",
+    "explanation": "El papel guardado sin conexión no se puede piratear. Nunca guardes la frase en una foto, una nota o un mensaje."
+  },
+  "misc": {
+    "coinsInPhone": "«Las monedas están en mi móvil.» El móvil solo guarda claves. Las monedas están registradas en la blockchain.",
+    "coinsAtCompany": "«La empresa del monedero guarda mis monedas.» Con tu propio monedero, ninguna empresa las guarda. El registro está en la blockchain.",
+    "supportReset": "«El soporte puede restablecer mi monedero.» Nadie puede restablecer tu propio monedero. Solo la frase de recuperación lo restaura.",
+    "passwordRestores": "«La contraseña del móvil lo recupera.» Esa contraseña solo desbloquea ese móvil. La frase de recuperación es lo que restaura el monedero.",
+    "photoSafe": "«Una foto es segura si el móvil está bloqueado.» Las fotos se copian y se comparten con apps. El papel sin conexión es más seguro.",
+    "cloudNote": "«Una app de notas o un archivo en la nube está bien.» Todo lo que está en internet puede filtrarse o piratearse."
+  },
+  "t1": "Un [[wallet|monedero]] guarda claves. Las monedas están en la [[blockchain|blockchain]].",
+  "t2": "Tu [[seed-phrase|frase de recuperación]] es la copia de seguridad de todo. Escríbela en papel y guárdala sin conexión.",
+  "t3": "Nadie puede restablecer tu propio monedero por ti. Si una empresa guarda las claves, tienes que confiar en ella.",
+  "talk1": "¿Dónde habría en casa un sitio seguro y privado para guardar algo importante en papel?",
+  "talk2": "¿Prefieres guardar tú las claves o que las guarde una empresa? ¿Qué ventajas e inconvenientes tiene cada opción?"
+}

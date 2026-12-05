@@ -1,0 +1,78 @@
+{
+  "title": "Webs y apps falsas",
+  "hook": "Buscas tu app de monedero. El primer resultado dice «Descarga oficial del monedero» y lleva una pequeña etiqueta de «Patrocinado». ¿Lo pulsas?",
+  "card1": "Los estafadores pagan anuncios y copian webs y apps reales. La copia parece correcta, pero roba lo que escribes o te pide «conectar» y aprobar algo.",
+  "analogy1": "Una web falsa es como una tienda falsa con el letrero de la de verdad. Todo parece igual hasta que pagas en la caja.",
+  "card2": "Cuando una web te pide conectar tu [[wallet|monedero]] y aprobar una solicitud, léela. Una aprobación puede permitir a la web mover tus monedas más tarde, incluso después de que te hayas ido.",
+  "walk": {
+    "title": "Cómo roba monedas una app de monedero falsa",
+    "f1": "Buscas «app monedero» y pulsas el anuncio de arriba del todo.",
+    "f2": "Se abre una copia de la web real con un gran botón de descarga.",
+    "f3": "La app parece real y te pide «restaurar» tu monedero con tu [[seed-phrase|frase de recuperación]].",
+    "f4": "Las palabras van directas al estafador, que vacía el monedero."
+  },
+  "card3": "Instala apps solo desde la tienda oficial de tu móvil y comprueba el nombre del desarrollador y las reseñas. Escribe tú mismo las direcciones de las webs importantes o usa un marcador guardado.",
+  "sim": {
+    "search": {
+      "prompt": "Quieres instalar una app de monedero. Tu búsqueda muestra un resultado patrocinado «WaIIet - Official» (con dos íes mayúsculas) y el resultado normal debajo.",
+      "ad": {
+        "label": "Pulsar el resultado patrocinado e instalar",
+        "before": "Instalas la app desde el anuncio.",
+        "what": "La app te pidió restaurar tu monedero con tu frase de recuperación. En minutos, todas tus monedas de práctica habían desaparecido.",
+        "why": "Cualquiera puede comprar un anuncio, y el nombre usaba íes mayúsculas en lugar de eles minúsculas.",
+        "how": "Las letras parecidas, como I y l o 0 y O, hacen que los nombres falsos parezcan reales.",
+        "realLife": "No instales un monedero desde un anuncio. Ve a la tienda oficial y comprueba el desarrollador."
+      },
+      "check": {
+        "label": "Abrir el anuncio, pero mirar primero la dirección web",
+        "before": "Compruebas la barra de direcciones antes de hacer nada.",
+        "what": "La dirección era «wallet-official-app.co». Parecía rara, así que te fuiste. No perdiste nada.",
+        "why": "Comprobar la dirección está bien, pero las direcciones falsas pueden ser muy convincentes.",
+        "how": "Los estafadores registran nombres que suenan oficiales, con pequeñas diferencias.",
+        "realLife": "Aún más seguro: nunca empieces desde un anuncio."
+      },
+      "store": {
+        "label": "Abrir la tienda de tu móvil, buscar allí y comprobar el desarrollador",
+        "before": "Buscas en la tienda oficial.",
+        "what": "Encontraste la app real, con millones de descargas y el desarrollador correcto. Tus monedas están a salvo.",
+        "why": "Las tiendas oficiales revisan las apps, y el nombre del desarrollador y las reseñas te ayudan a detectar las falsas.",
+        "how": "A veces también llegan apps falsas a las tiendas, por eso importa el nombre del desarrollador.",
+        "realLife": "Si dudas, coge el enlace de la web oficial del propio monedero."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Un anuncio en los resultados de búsqueda dice «Descarga oficial del monedero». ¿Qué es cierto?",
+    "a": "Los anuncios de arriba siempre son oficiales",
+    "b": "Cualquiera puede comprar un anuncio, así que ve tú mismo a la tienda oficial",
+    "c": "Si la web tiene un candado, es segura",
+    "explanation": "Los estafadores también compran anuncios. Empieza desde la tienda oficial o un marcador que hayas guardado."
+  },
+  "q2": {
+    "prompt": "Una web te pide conectar tu monedero y aprobar una solicitud. ¿Qué debes saber?",
+    "a": "Una aprobación puede permitir a la web mover tus monedas más tarde",
+    "b": "Es como iniciar sesión, nada más",
+    "c": "Las aprobaciones terminan cuando cierras la web",
+    "explanation": "Lee cada solicitud. Las aprobaciones pueden permitir a una web mover tus monedas, y muchas siguen activas hasta que las retiras."
+  },
+  "q3": {
+    "prompt": "Una app de monedero te pide tu frase de recuperación justo después de instalarla. ¿Qué haces?",
+    "a": "La escribo, la app la necesita",
+    "b": "Solo escribo la mitad",
+    "c": "Paro y compruebo primero que la app es auténtica",
+    "explanation": "Escribe tu frase de recuperación solo si estás seguro de que la app es auténtica y estás restaurando tu propio monedero."
+  },
+  "misc": {
+    "adOfficial": "«Los anuncios de arriba son oficiales.» Cualquiera puede comprar un anuncio, también los estafadores.",
+    "lockSafe": "«Un candado significa que es seguro.» El candado solo significa que la conexión está cifrada. Las webs falsas también lo tienen.",
+    "connectHarmless": "«Conectar es solo iniciar sesión.» Las aprobaciones pueden permitir a una web mover tus monedas.",
+    "approvalOnce": "«Las aprobaciones terminan cuando cierro la web.» Muchas siguen activas hasta que las retiras.",
+    "restoreNeeded": "«La app necesita mi frase de recuperación para funcionar.» Un monedero nuevo crea la suya. Escribe la tuya solo en una app que sepas que es auténtica.",
+    "halfPhrase": "«Escribir media frase no tiene riesgo.» La mitad hace que el resto sea mucho más fácil de adivinar."
+  },
+  "t1": "No instales apps ni abras webs de monederos desde anuncios.",
+  "t2": "Lee cada solicitud antes de aprobarla en tu [[wallet|monedero]].",
+  "t3": "Usa la tienda oficial, comprueba el desarrollador y escribe tú las direcciones.",
+  "talk1": "¿Cómo comprobamos que una app es la de verdad antes de instalarla?",
+  "talk2": "¿Qué webs importantes deberíamos guardar en marcadores?"
+}

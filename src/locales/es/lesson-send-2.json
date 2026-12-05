@@ -1,0 +1,71 @@
+{
+  "title": "Trampas con direcciones",
+  "hook": "Quieres enviar más monedas a tu amigo. En el historial de tu monedero hay una dirección que empieza y termina exactamente como la suya. ¿La copias?",
+  "card1": "Los estafadores envían cantidades diminutas desde [[address|direcciones]] parecidas para que aparezcan en tu historial. Se llama envenenamiento de direcciones. Si copias desde tu historial, puedes copiar la suya.",
+  "analogy1": "Es como un contacto falso guardado como «Mamá» con un número casi igual. Una cifra mal y la llamada va a un desconocido.",
+  "card2": "Coge siempre la dirección de la fuente: el propio mensaje de tu amigo, la pantalla Recibir de su monedero o un contacto que tú mismo hayas guardado y comprobado.",
+  "card3": "Cuando la cantidad importa, comprueba más que los cuatro primeros y últimos caracteres, porque algunas imitaciones coinciden en los dos extremos. Enviar antes una pequeña prueba ayuda.",
+  "sim": {
+    "history": {
+      "prompt": "Tu historial muestra dos direcciones: la que pagaste a tu amigo la semana pasada y una de ayer que te envió una diminuta moneda de 0,001 que no recuerdas. Las dos empiezan por «bb1qx7» y terminan en «9kd2».",
+      "newest": {
+        "label": "Copiar la más reciente, está arriba",
+        "before": "Copias la dirección de arriba y envías 20 monedas.",
+        "what": "Has enviado 20 monedas de práctica a la dirección imitación del estafador. Se han perdido.",
+        "why": "La transacción diminuta era un cebo para poner la dirección falsa arriba del todo en tu historial.",
+        "how": "Los estafadores crean direcciones cuyos primeros y últimos caracteres coinciden. El medio es distinto.",
+        "realLife": "Nunca copies una dirección de tu historial sin comprobar de dónde viene."
+      },
+      "compare": {
+        "label": "Comparar los primeros y últimos caracteres",
+        "before": "Compruebas los dos extremos de cada dirección.",
+        "what": "Las dos coinciden. Sigues sin saber cuál es la real.",
+        "why": "Las direcciones imitación están hechas para pasar justo esta comprobación.",
+        "how": "Hacer coincidir unos pocos caracteres en cada extremo es fácil para el ordenador de un estafador.",
+        "realLife": "Cuando coinciden los dos extremos, comprueba también el medio o vuelve a pedir la dirección."
+      },
+      "ask": {
+        "label": "Pedir a tu amigo que vuelva a enviar su dirección",
+        "before": "Pides la dirección directamente a tu amigo.",
+        "what": "Tu amigo la envió. Coincide con la de la semana pasada, no con la de ayer. Enviaste las monedas sin riesgo.",
+        "why": "Coger la dirección de la fuente es mejor que cualquier recuerdo o historial.",
+        "how": "El extraño envío de 0,001 vino de un desconocido, no de tu amigo.",
+        "realLife": "Guarda contactos comprobados en tu monedero e ignora los envíos pequeños inesperados."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Qué es el envenenamiento de direcciones?",
+    "a": "Estafadores que cuelan una dirección imitación en tu historial",
+    "b": "Un virus que rompe tu monedero",
+    "c": "Cuando una blockchain se daña",
+    "explanation": "Envíos diminutos desde direcciones imitación intentan que más tarde copies la equivocada."
+  },
+  "q2": {
+    "prompt": "¿Dónde es más seguro conseguir la dirección de un amigo?",
+    "a": "En el historial de tu monedero",
+    "b": "Directamente de tu amigo, o de un contacto que hayas guardado y comprobado",
+    "c": "En un buscador",
+    "explanation": "Cógela de la fuente cada vez, o de un contacto que hayas comprobado tú mismo."
+  },
+  "q3": {
+    "prompt": "Recibes 0,001 monedas de una dirección que no conoces. ¿Qué debes hacer?",
+    "a": "Devolverla",
+    "b": "Ignorarla y no copiar nunca esa dirección",
+    "c": "Dar las gracias, es un regalo",
+    "explanation": "Los envíos pequeños inesperados suelen ser cebos. Ignóralos y no respondas."
+  },
+  "misc": {
+    "poisonVirus": "«Es un virus.» El envenenamiento de direcciones no necesita virus. Solo te empuja a copiar la dirección equivocada.",
+    "poisonBlock": "«La blockchain está envenenada.» La blockchain está bien. Solo tu historial recibe una entrada falsa.",
+    "historyCopy": "«Puedo copiar desde mi historial sin riesgo.» Los estafadores pueden colar ahí direcciones imitación.",
+    "searchAddr": "«Puedo encontrar la dirección en internet.» Los resultados de búsqueda se pueden falsear. Pregunta a tu amigo.",
+    "sendBack": "«Devolverla por educación.» Eso es lo que quieren: responder vuelve a poner su dirección en tu historial.",
+    "smallGift": "«Es un pequeño regalo.» Los envíos pequeños inesperados suelen ser cebos."
+  },
+  "t1": "Las [[address|direcciones]] imitación pueden tener los mismos primeros y últimos caracteres.",
+  "t2": "Coge la dirección de la fuente, no de tu historial.",
+  "t3": "Ignora los envíos pequeños inesperados y guarda contactos comprobados.",
+  "talk1": "¿Alguna vez hemos guardado un número o un correo equivocado? ¿Cómo nos dimos cuenta?",
+  "talk2": "¿Cómo podrías comprobar una dirección con un amigo de una forma que un estafador no pueda imitar?"
+}

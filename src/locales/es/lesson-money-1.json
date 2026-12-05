@@ -1,0 +1,77 @@
+{
+  "title": "¿Qué hace que el dinero sea dinero?",
+  "hook": "Tu clase decide usar chapas de botella como dinero en la feria del colegio. De repente, una chapa se cambia por una galleta. Pero ¿por qué alguien aceptaría una chapa?",
+  "card1": "El dinero funciona porque la gente confía en él y está de acuerdo en usarlo. Un buen dinero es fácil de llevar, fácil de dividir, difícil de falsificar, y la gente cree que mañana seguirá valiendo algo.",
+  "analogy1": "El dinero es como los puntos de un juego. Los puntos solo importan mientras todos jueguen con las mismas reglas. Si los jugadores dejan de creer en ellos, los puntos no valen nada.",
+  "card2": "Una [[cryptocurrency|criptomoneda]] es dinero digital que no gestiona ningún banco ni ningún gobierno. En su lugar, una red de ordenadores anota quién tiene qué en una [[blockchain|blockchain]].",
+  "card3": "El precio de una cripto es simplemente lo que la gente está dispuesta a pagar por ella ahora mismo. Cambia todo el tiempo, a veces mucho en un solo día. Esto se llama [[volatility|volatilidad]].",
+  "story": {
+    "title": "Las dos pizzas más famosas de las cripto",
+    "body": "El 22 de mayo de 2010, un programador de Florida, Laszlo Hanyecz, pagó dos pizzas con 10 000 bitcoins. Fue la primera vez conocida en que alguien compró algo real con bitcoin. En aquel momento esas monedas valían unos 41 dólares estadounidenses. Años después, esos mismos 10 000 bitcoins valían cientos de millones de dólares, y a veces más de mil millones.",
+    "question": "¿Fue un mal negocio?",
+    "answer": "No en aquel momento. Nadie sabía lo que iba a pasar, y la compra ayudó a demostrar que el bitcoin podía funcionar como dinero. La verdadera lección: los precios de las cripto pueden moverse muchísimo en cualquier dirección, y nadie puede saber de antemano en cuál."
+  },
+  "sim": {
+    "fair": {
+      "prompt": "En la feria del colegio, alguien de tu clase te ofrece 20 de sus nuevas «ClassCoins» a cambio de tu cargador del móvil. Dice que las ClassCoins valdrán mucho la semana que viene.",
+      "accept": {
+        "label": "Cambiar el cargador por 20 ClassCoins",
+        "before": "Das tu cargador y recibes 20 ClassCoins.",
+        "what": "La semana siguiente casi nadie quiere ClassCoins. No puedes comprar nada con ellas y tu cargador ya no está.",
+        "why": "Algo solo vale lo que otros estén dispuestos a darte por ello. Una promesa de que «valdrá mucho» no es valor.",
+        "how": "El dinero necesita gente que lo acepte. Si nadie más usa ClassCoins, no hay nadie con quien cambiarlas.",
+        "realLife": "Cada año aparecen miles de monedas nuevas, y muchas acaban valiendo casi nada. Pregunta quién usa de verdad una moneda antes de confiar en ella."
+      },
+      "ask": {
+        "label": "Preguntar quién más acepta ClassCoins",
+        "before": "Preguntas dónde podrías gastarlas.",
+        "what": "Te dice «todo el mundo, pronto». Ahora mismo solo las usan dos amigos. No has perdido nada, pero tampoco has recibido una respuesta real.",
+        "why": "¡Buena pregunta! Pero «pronto» es una suposición. Lo que vale un dinero depende de quién lo acepta hoy.",
+        "how": "Un dinero con pocos usuarios es difícil de gastar y su precio puede oscilar mucho.",
+        "realLife": "Hacer preguntas es inteligente. Cuando la respuesta es una promesa en lugar de hechos, ten cuidado."
+      },
+      "keep": {
+        "label": "Quedarte el cargador o pedir dinero normal",
+        "before": "Dices que no, o pides que te paguen en euros.",
+        "what": "Te quedas con algo útil, o recibes dinero que de verdad puedes gastar en la feria.",
+        "why": "Los euros se aceptan en toda la feria. Las ClassCoins, todavía en ningún sitio.",
+        "how": "La confianza y un uso amplio son lo que hace funcionar el dinero. Elegiste el dinero en el que la gente ya confía.",
+        "realLife": "Antes de cambiar algo real por una moneda nueva, pregúntate: ¿quién la acepta y podría recuperar mi valor mañana?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Qué le da valor al dinero?",
+    "a": "La gente confía en él y está de acuerdo en usarlo",
+    "b": "Está hecho de algo raro, como el oro",
+    "c": "Quien lo creó dice que tiene valor",
+    "explanation": "El dinero funciona cuando mucha gente confía en él y lo acepta. Los euros, las chapas y el bitcoin dependen de eso."
+  },
+  "q2": {
+    "prompt": "¿Quién hace funcionar una criptomoneda como el bitcoin?",
+    "a": "Un banco en Suiza",
+    "b": "Una red de ordenadores que tienen todos el mismo registro",
+    "c": "Nadie, así que cualquiera puede cambiar el registro",
+    "explanation": "Una criptomoneda funciona gracias a una red de ordenadores. Todos tienen una copia del mismo registro, la blockchain, y siguen las mismas reglas."
+  },
+  "q3": {
+    "prompt": "El precio de una moneda subió un 40 % ayer. ¿Qué sabes de mañana?",
+    "a": "Seguirá subiendo",
+    "b": "Nada seguro. Puede subir o bajar mucho",
+    "c": "Ahora ya no puede bajar mucho",
+    "explanation": "Los precios de las cripto son volátiles: pueden subir o bajar mucho, muy rápido. Nadie conoce el precio de mañana."
+  },
+  "misc": {
+    "goldOnly": "«El dinero tiene que estar respaldado por oro.» La mayor parte del dinero actual no lo está. Funciona porque la gente confía en él y lo acepta.",
+    "creatorSays": "«Si el creador dice que tiene valor, es verdad.» El valor viene de lo que otros dan a cambio, no de las promesas del creador.",
+    "bankRuns": "«Un banco hace funcionar el bitcoin.» Ningún banco ni gobierno lo gestiona. Una red de ordenadores de todo el mundo mantiene el registro.",
+    "anyoneChanges": "«No hay jefe, así que cualquiera puede cambiar el registro.» La red sigue reglas estrictas, y cambiar entradas antiguas es extremadamente difícil.",
+    "trendContinues": "«Si sube, seguirá subiendo.» Los movimientos pasados no prometen nada para el futuro. Los precios pueden darse la vuelta en minutos.",
+    "safeAfterRise": "«Después de una gran subida, es seguro.» A las grandes subidas suelen seguirles grandes caídas. Eso es la volatilidad."
+  },
+  "t1": "El dinero funciona porque la gente confía en él y lo acepta.",
+  "t2": "Una [[cryptocurrency|criptomoneda]] es dinero digital mantenido por una red de ordenadores, no por un banco.",
+  "t3": "Los precios de las cripto pueden cambiar mucho, muy rápido. Nadie conoce el precio de mañana.",
+  "talk1": "¿Qué usaba como dinero la gente de nuestra familia cuando era joven? ¿Cómo ha cambiado la forma de pagar?",
+  "talk2": "¿Confiarías en una moneda que solo usan unas pocas personas? ¿Por qué?"
+}

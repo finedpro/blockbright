@@ -1,0 +1,78 @@
+{
+  "title": "Cómo lleva las cuentas una blockchain",
+  "hook": "Tus amigos y tú tenéis un cuaderno común donde apuntáis quién debe caramelos a quién. Un día, alguien borra una línea a escondidas. ¿Cómo podrías darte cuenta?",
+  "card1": "Una [[blockchain|blockchain]] es un registro compartido de cada [[transaction|transacción]]. Miles de ordenadores tienen la misma copia, así que nadie puede cambiarla a escondidas.",
+  "analogy1": "Imagina un cuaderno de clase del que cada alumno tiene una copia exacta. Si alguien cambia la suya, ya no coincide con la de los demás, y la clase la ignora.",
+  "card2": "Las transacciones se agrupan en un [[block|bloque]]. Cada bloque nuevo se une al anterior, como los eslabones de una cadena. Cambiar un bloque antiguo rompería todos los eslabones que vienen después.",
+  "walk": {
+    "title": "Qué pasa cuando envías una moneda",
+    "f1": "Pulsas Enviar. Tu monedero firma la transacción con tu [[private-key|clave privada]] para demostrar que las monedas son tuyas.",
+    "f2": "La transacción sale a la red. Los ordenadores comprueban que la firma es correcta y que de verdad tienes las monedas.",
+    "f3": "Las transacciones comprobadas se meten en un bloque nuevo, que se añade al final de la cadena.",
+    "f4": "Cada ordenador actualiza su copia. La transacción queda registrada para siempre y cualquiera puede consultarla."
+  },
+  "card3": "La mayoría de las blockchains son públicas. Cualquiera puede ver qué [[address|direcciones]] enviaron monedas a cuáles y cuándo. Tu nombre no aparece, pero el rastro se queda para siempre.",
+  "sim": {
+    "record": {
+      "prompt": "Un amigo dice que te ha enviado 30 monedas. Te enseña una captura de pantalla que pone «¡Enviado!».",
+      "trust": {
+        "label": "Creerte la captura de pantalla",
+        "before": "Tomas la captura como prueba de que se enviaron las monedas.",
+        "what": "Nunca llegó ninguna moneda. La captura estaba retocada.",
+        "why": "Una captura de pantalla es solo una imagen, y cualquiera puede editar una imagen.",
+        "how": "La prueba es la propia blockchain, no una imagen de ella. Cada transacción real se puede consultar en una web exploradora de bloques.",
+        "realLife": "Nunca aceptes una captura de pantalla como prueba de pago. Comprueba tu propio monedero o un explorador de bloques."
+      },
+      "wait": {
+        "label": "Esperar un poco y confiar",
+        "before": "Esperas a ver si pasa algo.",
+        "what": "No ha cambiado nada. Sigues sin saber si envió algo.",
+        "why": "Esperar no te da hechos. Si la transacción fuera real, el registro ya existiría.",
+        "how": "La mayoría de las blockchains confirman una transacción en segundos o minutos, y puedes comprobar su estado enseguida.",
+        "realLife": "No esperes adivinando. Compruébalo."
+      },
+      "check": {
+        "label": "Buscar la transacción en tu propio monedero",
+        "before": "Abres tu monedero y buscas la transacción entrante.",
+        "what": "No hay ninguna transacción entrante. Lo supiste enseguida, sin discutir.",
+        "why": "Tu monedero lee el registro compartido. Si no está en la blockchain, no ha pasado.",
+        "how": "Los monederos y los exploradores de bloques muestran cada transacción hacia tu dirección, con la hora y la cantidad.",
+        "realLife": "Tu monedero o un explorador de bloques muestra la verdad. Las capturas de pantalla y las promesas, no."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Por qué es tan difícil cambiar una transacción antigua en una blockchain?",
+    "a": "Miles de ordenadores tienen la misma copia y los bloques están unidos entre sí",
+    "b": "La protege una contraseña segura",
+    "c": "No es difícil: un administrador puede borrar los errores",
+    "explanation": "Cada bloque está unido al anterior, y miles de ordenadores tienen copias. Cambiar el pasado significaría cambiar casi todas a la vez."
+  },
+  "q2": {
+    "prompt": "¿Qué puede ver cualquiera en una blockchain pública?",
+    "a": "Nada, las cripto son totalmente privadas",
+    "b": "Tu nombre y tu dirección postal",
+    "c": "Qué direcciones enviaron cuánto a cuáles y cuándo",
+    "explanation": "La mayoría de las blockchains son registros públicos. Se ven las direcciones, las cantidades y las horas, así que piénsalo antes de compartir tu dirección."
+  },
+  "q3": {
+    "prompt": "Un amigo te enseña una captura que dice que te ha pagado. ¿Cuál es la prueba real?",
+    "a": "La captura de pantalla",
+    "b": "La transacción que aparece en tu monedero o en un explorador de bloques",
+    "c": "La palabra de tu amigo",
+    "explanation": "La blockchain es el registro compartido. Si la transacción está ahí, ocurrió. Si no, no."
+  },
+  "misc": {
+    "passwordProtected": "«Una contraseña segura protege la blockchain.» No es una contraseña: son miles de copias iguales y bloques unidos.",
+    "adminDeletes": "«Un administrador puede borrar los errores.» No hay administrador. Una vez confirmada una transacción, nadie puede borrarla.",
+    "fullyPrivate": "«Las cripto son totalmente privadas.» En la mayoría de las blockchains las transacciones son públicas, y el rastro se queda para siempre.",
+    "namesVisible": "«Mi nombre y mi dirección están en la blockchain.» Los nombres no, pero las direcciones y las cantidades sí, y a veces se pueden relacionar con personas.",
+    "screenshotProof": "«Una captura de pantalla lo demuestra.» Las imágenes son fáciles de retocar. La prueba está en la blockchain.",
+    "friendWord": "«Si lo dice un amigo, es verdad.» Hasta los amigos honrados se equivocan. El registro muestra lo que pasó de verdad."
+  },
+  "t1": "Una [[blockchain|blockchain]] es un registro compartido que mantienen miles de ordenadores.",
+  "t2": "Los bloques están unidos, así que nadie puede cambiar el pasado a escondidas.",
+  "t3": "Comprueba tu monedero o un explorador de bloques. Una captura de pantalla no es una prueba.",
+  "talk1": "¿Dónde más lleva la gente un registro común en el que todos confían, como la lista de clase o un marcador?",
+  "talk2": "¿Es bueno o malo que cualquiera pueda ver las transacciones de la blockchain? ¿Por qué?"
+}

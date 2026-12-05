@@ -1,0 +1,136 @@
+{
+  "title": "Detecta la estafa",
+  "hook": "Aparece un mensaje: «¡Enhorabuena! Has ganado un [[airdrop|airdrop]] gratis de 500 monedas. Conecta tu [[wallet|monedero]] en 10 minutos para reclamarlo.» Se te acelera el corazón. ¡Monedas gratis!",
+  "card1": "Casi todas las estafas cripto quieren una de dos cosas: tu [[seed-phrase|frase de recuperación]], o que tú mismo envíes monedas. Si consiguen cualquiera de las dos, tus monedas se pierden, porque una [[transaction|transacción]] es [[irreversible|irreversible]].",
+  "analogy1": "Tu frase de recuperación es como la llave maestra de tu casa y de todas las cerraduras de dentro. Un cerrajero de verdad, un banco o un amigo nunca te pedirían que les enviaras una copia. Quien la pide quiere entrar y llevárselo todo.",
+  "card2": "Fíjate en las señales de alarma: prisa («solo quedan 10 minutos»), secreto («no se lo cuentes a nadie»), una recompensa demasiado buena («duplica tus monedas») y cualquier petición de enviar primero o de «verificar» tu monedero.",
+  "card3": "Trucos habituales: falsos agentes de soporte que te escriben primero, airdrops sorpresa que te piden conectar el monedero y sorteos de «famosos» que prometen devolverte el doble.",
+  "walk": {
+    "title": "Cómo funciona un ataque de [[phishing|phishing]]",
+    "f1": "Recibes un mensaje: «Tu monedero está bloqueado. Arréglalo aquí.» El enlace parece normal.",
+    "f2": "La web es idéntica a la de tu monedero de verdad. Solo la barra de direcciones tiene una letra distinta.",
+    "f3": "Te pide que escribas tu frase de recuperación para «desbloquear» el monedero. Los monederos reales nunca la piden en una web.",
+    "f4": "El estafador ya tiene tus claves. En minutos, se lleva cada moneda, y nadie puede deshacerlo."
+  },
+  "story": {
+    "title": "Cuando cuentas famosas pidieron bitcoins",
+    "body": "El 15 de julio de 2020, unos piratas tomaron el control de 130 cuentas de Twitter, entre ellas las de Barack Obama, Joe Biden, Bill Gates y Elon Musk. Desde 45 de ellas publicaron la misma oferta: envía bitcoins a esta dirección y recibe el doble. En pocas horas, la gente envió unos 110 000 dólares estadounidenses. Cientos de personas perdieron sus monedas, que nunca volvieron. Más tarde se acusó a tres jóvenes.",
+    "question": "¿Qué habría protegido a la gente que envió monedas?",
+    "answer": "Una regla: nadie duplica tu dinero. Ni un famoso, ni una empresa, ni un amigo. Los nombres famosos lo hacían creíble, pero la propia oferta era la señal de alarma. Un sorteo de verdad nunca te pide que envíes primero."
+  },
+  "sim": {
+    "dm": {
+      "prompt": "Has hecho una pregunta sobre tu monedero en un chat de grupo. Segundos después, «WalletSupport_Help» te escribe por privado: «Puedo arreglar tu problema. Comparte tu frase de recuperación de 12 palabras para que verifique tu monedero.»",
+      "share": {
+        "label": "Compartir la frase de recuperación para que te ayude",
+        "before": "Envías tus 12 palabras a esa persona.",
+        "what": "En un minuto, todas tus monedas de práctica se movieron a una dirección desconocida. El «soporte» ya no contesta.",
+        "why": "Quien tiene tu [[seed-phrase|frase de recuperación]] controla tu monedero. Puede restaurarlo en su propio móvil y moverlo todo.",
+        "how": "La frase de recuperación recrea cada [[private-key|clave privada]] de tu monedero. La red no puede distinguirte de alguien que tenga una copia.",
+        "realLife": "El soporte real nunca, nunca pide tu frase de recuperación. Quien la pide es un estafador, aunque parezca muy amable.",
+        "more": "Una frase de recuperación no es una contraseña que puedas cambiar tras una filtración. La única solución es un monedero nuevo, y un estafador suele vaciar el antiguo en minutos."
+      },
+      "proof": {
+        "label": "Pedirle que demuestre que trabaja para la empresa del monedero",
+        "before": "Pides un nombre, una placa o un enlace antes de decidir.",
+        "what": "Te envió una «tarjeta de empleado» y un enlace a una web que parece oficial. Todavía no has perdido nada, pero sigues hablando con un estafador.",
+        "why": "Placas, capturas y webs son fáciles de falsificar. Pedir pruebas alarga la conversación, y eso es justo lo que quiere.",
+        "how": "Los estafadores copian logotipos y nombres de empresas reales. Un perfil llamado «Support» no cuesta nada.",
+        "realLife": "No intentes verificar a la persona. Sal del chat y contacta tú mismo con el soporte a través de la app o la web oficial."
+      },
+      "block": {
+        "label": "Ignorar, bloquear y denunciar la cuenta",
+        "before": "Dejas de responder, bloqueas la cuenta y la denuncias en el grupo.",
+        "what": "El estafador ha perdido una víctima y tu denuncia avisa a los demás del grupo. Tus monedas están a salvo.",
+        "why": "El soporte real no te escribe primero y nunca necesita tu frase de recuperación. Cortar enseguida no le da nada al estafador.",
+        "how": "La mayoría de las plataformas permiten denunciar cuentas, y los moderadores pueden eliminarlas antes de que lleguen a más gente.",
+        "realLife": "Si necesitas ayuda, abre la app oficial o escribe tú mismo la dirección de la web y usa su página de ayuda."
+      }
+    },
+    "giveaway": {
+      "prompt": "Más tarde ves una publicación de una cuenta que parece verificada: «¡Sorteo! Envía 1 moneda a esta dirección y recibe 2. ¡Solo quedan 10 minutos!»",
+      "test": {
+        "label": "Enviar 1 moneda para probar",
+        "before": "Envías 1 moneda de práctica a la dirección de la publicación.",
+        "what": "No volvió nada y tu moneda se ha perdido. Los comentarios dicen «¡Funciona!», pero son de cuentas falsas.",
+        "why": "Una «pequeña prueba» es justo lo que quiere el estafador. Cada moneda enviada es una ganancia para él, y la [[transaction|transacción]] no se puede deshacer.",
+        "how": "La dirección es del estafador. Nada en la [[blockchain|blockchain]] le obliga a devolver nada.",
+        "realLife": "Enviar un poco sigue siendo perder un poco. Ningún sorteo real te pide que envíes primero.",
+        "more": "Los estafadores a menudo envían monedas a su propia dirección desde otros monederos para que parezca activa y «demostrada». No demuestra nada."
+      },
+      "verify": {
+        "label": "Comprobar si la cuenta está realmente verificada",
+        "before": "Miras la insignia de la cuenta y su número de seguidores.",
+        "what": "La insignia parece real y la cuenta tiene muchos seguidores. Eso no hace que la oferta sea segura.",
+        "why": "Las cuentas reales se piratean, y las falsas compran insignias y seguidores. El problema es la oferta, no solo la cuenta.",
+        "how": "En el pirateo de Twitter de 2020, fueron las cuentas reales de personas famosas las que publicaron justo este tipo de oferta.",
+        "realLife": "Juzga la oferta, no el nombre. «Envía 1, recibe 2» siempre es una estafa, la publique quien la publique."
+      },
+      "ignore": {
+        "label": "Ignorarlo y seguir bajando",
+        "before": "No envías nada y sigues a lo tuyo.",
+        "what": "Te quedaste con tus monedas. La cuenta atrás terminó y no pasó nada, porque nunca hubo una oferta real.",
+        "why": "Nadie duplica monedas. El temporizador estaba ahí para meterte prisa antes de que pudieras pensar.",
+        "how": "Los estafadores meten prisa porque quien frena y comprueba no cae en la trampa.",
+        "realLife": "Cuando sientas prisa, frena. Esa sensación es en sí misma una señal de alarma."
+      }
+    }
+  },
+  "adviceIntro": "Esta publicación se está compartiendo. ¿Qué líneas no seguirías?",
+  "advice": {
+    "l1": {
+      "text": "Esta moneda va a hacer x100 antes del viernes. ¡Compra ya antes de que sea tarde!",
+      "why": "Nadie puede prometer un precio. Un plazo más una promesa enorme es presión de manual."
+    },
+    "l2": {
+      "text": "Escribe tu frase de recuperación en papel y guárdala segura, sin conexión.",
+      "why": "El papel sin conexión no se puede piratear. Nunca la guardes en una foto o en un chat."
+    },
+    "l3": {
+      "text": "Mándame tu frase de recuperación por privado y te añado a mi grupo VIP.",
+      "why": "Nunca compartas tu frase de recuperación. Quien la tiene es dueño de tu monedero."
+    },
+    "l4": {
+      "text": "Comprueba siempre la dirección de la web antes de conectar tu monedero.",
+      "why": "Las webs de [[phishing|phishing]] copian las reales y cambian una letra en la dirección."
+    },
+    "l5": {
+      "text": "Desactiva tu antivirus para que se pueda instalar la app de bonificaciones.",
+      "why": "Las apps reales no necesitan eso. Permite que un programa malicioso robe lo que hay en tu dispositivo."
+    }
+  },
+  "q1": {
+    "prompt": "Alguien del «soporte» te escribe primero y te pide tu frase de recuperación para arreglar un problema. ¿Qué haces?",
+    "a": "Se la doy, porque el soporte la necesita para ayudar",
+    "b": "No la comparto. Lo bloqueo y contacto yo mismo con el soporte a través de la app oficial",
+    "c": "Solo la comparto si su perfil tiene una insignia de verificado",
+    "explanation": "Tu frase de recuperación controla tu monedero. El soporte real nunca la pide y nunca te escribe primero. Si necesitas ayuda, ve tú mismo a la app o la web oficial."
+  },
+  "q2": {
+    "prompt": "La cuenta de una persona famosa publica: «¡Envía 1 moneda y recibe 2!» ¿Qué es cierto?",
+    "a": "Los famosos a veces devuelven de verdad el doble",
+    "b": "Vale la pena una pequeña prueba, la moneda se puede recuperar si es falso",
+    "c": "Es una estafa, la publique quien la publique",
+    "explanation": "«Envía primero y recibe el doble» siempre es una estafa. En 2020 unos piratas la publicaron desde las cuentas reales de gente famosa, y las monedas enviadas nunca volvieron."
+  },
+  "q3": {
+    "prompt": "Un mensaje dice que has ganado un airdrop, pero tienes que conectar tu monedero en 10 minutos. ¿Cuál es la mayor señal de alarma?",
+    "a": "La prisa: un plazo corto que te hace actuar sin pensar",
+    "b": "Ninguna, los plazos cortos son normales en los premios",
+    "c": "Ninguna, mientras solo hagas clic sin escribir nada",
+    "explanation": "La prisa, el secreto y las recompensas demasiado buenas son las tres grandes señales de alarma. Cuando veas una, para y comprueba la fuente tú mismo."
+  },
+  "misc": {
+    "supportCheck": "«El soporte necesita mi frase de recuperación para verificar mi monedero.» El soporte real nunca la necesita. Solo la piden los estafadores.",
+    "verifiedBadge": "«Una insignia de verificado significa que es seguro.» Las insignias se pueden falsificar o comprar, y las cuentas reales se piratean. Nadie necesita tu frase de recuperación.",
+    "doubleBack": "«Los famosos a veces devuelven el doble.» Nadie lo hace. Aunque venga de una cuenta real, esa cuenta ha sido pirateada.",
+    "refund": "«Si es falso, puedo recuperar mis monedas.» Una transacción cripto es definitiva. Ningún banco puede deshacerla.",
+    "urgency": "«Los premios de verdad también tienen plazos cortos.» La presión es la herramienta favorita de los estafadores. Una oportunidad real te deja tiempo para comprobar.",
+    "justClick": "«Solo hacer clic o conectar es seguro.» Conectar tu monedero a una web falsa puede permitirle pedir permiso para mover tus monedas."
+  },
+  "t1": "Nunca compartas tu [[seed-phrase|frase de recuperación]]: ni con el soporte, ni con amigos, ni con nadie.",
+  "t2": "Nadie duplica tus monedas. «Envía primero y recibe más» siempre es una estafa.",
+  "t3": "La prisa, el secreto y las recompensas demasiado buenas son señales de alarma. Frena y ve tú mismo a la fuente.",
+  "talk1": "¿Alguien en casa ha recibido alguna vez un mensaje de estafa, por SMS, correo o en el chat de un juego? ¿Qué lo delató?",
+  "talk2": "¿A quién preguntarías primero si un mensaje sobre dinero te pareciera urgente o raro?"
+}

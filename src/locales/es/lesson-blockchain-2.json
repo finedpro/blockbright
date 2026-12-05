@@ -1,0 +1,71 @@
+{
+  "title": "Comisiones y esperas",
+  "hook": "Envías monedas y tu monedero pone «Pendiente». Diez minutos después sigue pendiente. ¿Ha salido algo mal?",
+  "card1": "Cada [[transaction|transacción]] paga una [[fee|comisión]] a los ordenadores que la añaden a un [[block|bloque]]. La comisión va a la red, no a la persona a la que pagas.",
+  "analogy1": "Una blockchain con mucho tráfico es como un autobús con plazas limitadas. Cuando mucha gente quiere subir, los que ofrecen más suben primero. Las comisiones pequeñas pueden esperar al siguiente autobús.",
+  "card2": "Cada bloque nuevo que se añade después del que contiene tu transacción es una [[confirmation|confirmación]]. Cuantas más confirmaciones, más difícil es cambiarla. Las tiendas suelen esperar unas cuantas antes de dar un pago por hecho.",
+  "card3": "Las comisiones cambian según lo ocupada que esté la red. Antes de enviar, mira la comisión que muestra tu monedero. Algunas redes son baratas y otras pueden ser caras.",
+  "sim": {
+    "busy": {
+      "prompt": "Quieres enviar 5 monedas de práctica a un amigo, pero la red está muy ocupada. Tu monedero te ofrece tres niveles de comisión.",
+      "lowest": {
+        "label": "Elegir la comisión más baja posible",
+        "before": "Pagas la comisión más pequeña y esperas.",
+        "what": "Tu transacción esperó horas antes de pasar. Tu amigo también tuvo que esperar.",
+        "why": "Una comisión baja te pone al final de la cola cuando la red está ocupada.",
+        "how": "Los ordenadores que construyen los bloques suelen elegir primero las transacciones que pagan más.",
+        "realLife": "Si no corre prisa, una comisión baja está bien. Si es urgente, paga la comisión normal."
+      },
+      "normal": {
+        "label": "Elegir la comisión normal (recomendada)",
+        "before": "Pagas la comisión que sugiere tu monedero.",
+        "what": "Tu transacción se confirmó en unos minutos y pagaste una comisión razonable.",
+        "why": "Los monederos sugieren comisiones según lo ocupada que esté la red en ese momento.",
+        "how": "Tu transacción entró en uno de los siguientes bloques porque su comisión estaba al nivel de las demás.",
+        "realLife": "La comisión recomendada suele ser la buena opción."
+      },
+      "again": {
+        "label": "Está atascada, así que reenviarla con más comisión",
+        "before": "Envías otras 5 monedas mientras la primera transacción sigue pendiente.",
+        "what": "Al final pasaron las dos transacciones. Tu amigo recibió 10 monedas en lugar de 5, y pagaste la comisión dos veces.",
+        "why": "Una transacción pendiente normalmente no se ha perdido. Reenviar puede significar pagar dos veces.",
+        "how": "Algunos monederos pueden acelerar o cancelar correctamente una transacción pendiente. Enviar una nueva no es lo mismo.",
+        "realLife": "Si algo está pendiente, ten paciencia y compruébalo en un explorador de bloques antes de hacer nada más."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Quién recibe la comisión de red?",
+    "a": "La persona a la que envías las monedas",
+    "b": "La red que procesa la transacción",
+    "c": "Siempre la app del monedero",
+    "explanation": "Las comisiones de red van a los ordenadores que añaden bloques. Algunas apps añaden su propia comisión encima, y deben mostrártela."
+  },
+  "q2": {
+    "prompt": "Tu transacción lleva mucho tiempo pendiente. ¿Qué es lo mejor que puedes hacer primero?",
+    "a": "Reenviarla",
+    "b": "Esperar y comprobarla en un explorador de bloques",
+    "c": "Darla por perdida y pedir a tu amigo que te la devuelva",
+    "explanation": "Pendiente normalmente solo significa en la cola. Compruébalo antes de hacer algo que te haga pagar dos veces."
+  },
+  "q3": {
+    "prompt": "¿Qué es una confirmación?",
+    "a": "Un bloque nuevo añadido después del que contiene tu transacción",
+    "b": "Un correo de tu app de monedero",
+    "c": "Tu amigo diciendo que ha recibido las monedas",
+    "explanation": "Cada bloque nuevo encima hace que tu transacción sea más difícil de cambiar. Por eso las tiendas esperan confirmaciones."
+  },
+  "misc": {
+    "feeToReceiver": "«La comisión va a la persona a la que pago.» Va a la red que procesa la transacción.",
+    "feeToApp": "«La app del monedero se queda la comisión.» Las comisiones de red van a los ordenadores que añaden bloques. Si una app añade la suya, debe mostrarla.",
+    "sendAgain": "«Basta con reenviarla.» Seguramente la primera sigue en camino. Podrías pagar dos veces.",
+    "pendingLost": "«Pendiente significa perdida.» Normalmente solo está esperando en la cola.",
+    "confirmEmail": "«Una confirmación es un correo.» Es un bloque nuevo en la cadena.",
+    "confirmFriend": "«Mi amigo lo confirma.» Solo la red confirma una transacción."
+  },
+  "t1": "Cada [[transaction|transacción]] paga una [[fee|comisión]] a la red.",
+  "t2": "Cuando la red está ocupada, pagas más o esperas más.",
+  "t3": "Pendiente no significa perdida. Compruébalo antes de reenviar.",
+  "talk1": "¿Dónde más paga la gente más para ir más rápido, como con un envío urgente?",
+  "talk2": "¿Prefieres pagar más o esperar más? ¿Cuándo importa?"
+}

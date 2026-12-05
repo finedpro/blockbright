@@ -1,0 +1,71 @@
+{
+  "title": "Edad, normas y plataformas reales",
+  "hook": "Tienes 14 años y quieres probar una app cripto real. Te pide tu fecha de nacimiento y una foto de tu documento de identidad. Un amigo dice: «Usa la cuenta de tu madre y ya está.»",
+  "card1": "La mayoría de las plataformas cripto reales, llamadas [[exchange|plataformas de intercambio]], solo aceptan adultos (mayores de 18). Antes de que puedas comprar nada, comprueban quién eres. Esto se llama [[kyc|KYC]].",
+  "analogy1": "Un control de identidad es como enseñar tu documento en el banco o al contratar una línea de móvil. Es un poco pesado, pero hace más difícil que los delincuentes escondan dinero robado.",
+  "card2": "Usar la cuenta de otra persona va contra las normas de la plataforma. La cuenta puede quedar congelada con el dinero dentro, y su titular es responsable de todo lo que se haga con ella.",
+  "card3": "En muchos países, también en España, las ganancias con cripto pueden pagar impuestos. Es una razón más para hacer las cosas abiertamente, con un adulto que conozca las normas.",
+  "sim": {
+    "account": {
+      "prompt": "Un amigo dice: «¿Todavía no tienes 18? Abre una cuenta con el DNI de tu madre y ya está. Ni se va a enterar.»",
+      "borrow": {
+        "label": "Usar el documento de tu madre sin preguntar",
+        "before": "Te registras con los datos de tu madre.",
+        "what": "La plataforma detectó actividad inusual y congeló la cuenta. Tu madre recibió un correo sobre ello y el dinero se quedó bloqueado.",
+        "why": "Una cuenta pertenece a la persona cuyo documento se usó. Usar la identidad de alguien sin permiso va contra las normas y rompe su confianza.",
+        "how": "Las plataformas vigilan señales de que no es el titular quien usa la cuenta, y pueden congelarla.",
+        "realLife": "Nunca uses la identidad de otra persona, ni siquiera de tu familia. Os puede meter en problemas reales a los dos."
+      },
+      "noCheck": {
+        "label": "Buscar una app que no pregunte la edad",
+        "before": "Buscas una plataforma sin comprobaciones.",
+        "what": "Encontraste una, pero no tenía licencia, ni soporte, y sus reseñas eran terribles. Las monedas de práctica que metiste ya no se podían sacar.",
+        "why": "Las plataformas que se saltan las comprobaciones suelen saltarse también otras normas, como mantener tu dinero seguro.",
+        "how": "Las plataformas autorizadas en la UE tienen que cumplir normas, entre ellas comprobar la identidad. Las que no lo hacen son arriesgadas.",
+        "realLife": "No tener control de identidad es una señal de alarma, no una ventaja."
+      },
+      "talk": {
+        "label": "Hablarlo con tu padre o tu madre y seguir practicando aquí",
+        "before": "Le cuentas a tu padre o tu madre lo que quieres probar.",
+        "what": "Se alegró de que preguntaras. Acordasteis que seguirás aprendiendo con monedas de práctica y que lo miraréis juntos cuando seas mayor.",
+        "why": "Un adulto puede ayudarte a entender las normas, y así evitas saltártelas.",
+        "how": "Aprender primero con monedas de práctica significa que ya conoces las trampas cuando empiezas de verdad.",
+        "realLife": "Cuando llegue el momento, empieza con un adulto, en una plataforma autorizada y solo con una cantidad pequeña."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Por qué las plataformas de intercambio reales piden tu documento de identidad?",
+    "a": "Para comprobar quién eres y ponérselo más difícil a los delincuentes",
+    "b": "Solo para vender tus datos",
+    "c": "No están obligadas: es opcional si lo pides con educación",
+    "explanation": "En muchos países, también en la UE, las plataformas autorizadas tienen que comprobar la identidad para luchar contra el blanqueo de dinero y el fraude."
+  },
+  "q2": {
+    "prompt": "Tienes menos de 18 años y quieres usar una plataforma de intercambio real. ¿Cuál es la buena decisión?",
+    "a": "Usar el documento de tu padre o tu madre y tener cuidado",
+    "b": "Hablarlo con tu padre o tu madre, aprender con monedas de práctica y esperar a tener permiso",
+    "c": "Buscar una app sin control de edad",
+    "explanation": "La mayoría de las plataformas de intercambio son para adultos. Aprender primero con monedas de práctica y un adulto de confianza es el camino seguro."
+  },
+  "q3": {
+    "prompt": "¿Pueden pagar impuestos las ganancias con cripto?",
+    "a": "No, las cripto están libres de impuestos",
+    "b": "Solo cuando vuelves a cambiar las monedas a euros",
+    "c": "Sí, en muchos países, también en España",
+    "explanation": "Las normas fiscales varían según el país, pero las ganancias con cripto suelen pagar impuestos. Es una razón más para hacerlo abiertamente con un adulto."
+  },
+  "misc": {
+    "sellData": "«Solo quieren vender mis datos.» Los controles de identidad los exige la ley en muchos países para luchar contra el delito y el fraude.",
+    "optional": "«Los controles de identidad son opcionales.» Las plataformas autorizadas tienen que comprobar la identidad. Las que no lo hacen son una señal de alarma.",
+    "parentId": "«Usar el documento de mi padre o mi madre está bien si tengo cuidado.» Va contra las normas, la cuenta puede congelarse y su titular puede ser responsable.",
+    "noCheckApp": "«Una app sin control de edad es buena opción.» Sin control suele significar que tampoco hay protección para ti.",
+    "taxFree": "«Las cripto están libres de impuestos.» En muchos países, también en España, las ganancias con cripto pueden pagar impuestos.",
+    "onlyCash": "«Los impuestos solo cuentan cuando vuelvo a cambiar a euros.» Las normas varían según el país, y cambiar una moneda por otra también puede contar."
+  },
+  "t1": "La mayoría de las plataformas de intercambio reales son para adultos (mayores de 18) y comprueban tu identidad.",
+  "t2": "Nunca uses la cuenta o el documento de otra persona, ni siquiera de tu familia.",
+  "t3": "Las ganancias con cripto pueden pagar impuestos. Cuando llegue el momento, empieza con un adulto y una plataforma autorizada.",
+  "talk1": "¿Qué normas quiere nuestra familia para las apps de dinero y los pagos por internet?",
+  "talk2": "Cuando seas lo bastante mayor, ¿cómo te gustaría dar el primer paso y a quién preguntarías?"
+}

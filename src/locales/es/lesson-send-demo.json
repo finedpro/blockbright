@@ -1,0 +1,61 @@
+{
+  "title": "Práctica: enviar monedas",
+  "hook": "Tu amigo te pide que envíes 50 monedas de práctica a su monedero. Pega su [[address|dirección]] en un chat.",
+  "card1": "Una [[address|dirección]] es como un número de cuenta de un [[wallet|monedero]]. Cualquiera puede enviar monedas a ella, pero solo quien tiene la [[private-key|clave privada]] puede sacarlas.",
+  "card2": "Las direcciones son largas y difíciles de leer. Los estafadores lo aprovechan: cambian un carácter o sustituyen la dirección que copiaste por la suya.",
+  "card3": "Enviar monedas crea una [[transaction|transacción]]. También pagas una pequeña [[fee|comisión]] a la red para procesarla.",
+  "card4": "Una vez confirmada, una transacción es [[irreversible|irreversible]]. Ningún banco puede cancelarla ni devolverte las monedas.",
+  "sim": {
+    "paste": {
+      "prompt": "La dirección de tu amigo ha llegado al chat. ¿Qué haces antes de pulsar Enviar?",
+      "type": {
+        "label": "Escribir la dirección a mano",
+        "before": "Copias la dirección tú mismo, carácter a carácter.",
+        "what": "Escribiste mal un carácter. Tus 50 monedas de práctica fueron a otra dirección y se han perdido para siempre.",
+        "why": "Casi cualquier serie de caracteres con la longitud correcta puede ser una dirección válida, así que la red la aceptó y entregó las monedas.",
+        "how": "No hay ningún banco en medio que compruebe nombres o detenga errores. La red solo comprueba que la dirección tenga un formato válido.",
+        "realLife": "Nunca escribas una dirección a mano. Cópiala y pégala, y luego compara los 4 primeros y los 4 últimos caracteres con el original.",
+        "more": "La dirección equivocada puede ser de alguien o de nadie. En ambos casos, sin la [[private-key|clave privada]] de esa dirección, nadie puede devolverte las monedas."
+      },
+      "send": {
+        "label": "Copiar, pegar y enviar enseguida",
+        "before": "Pegas la dirección y envías sin comprobar.",
+        "what": "Esta vez las monedas llegaron. Pero te saltaste la comprobación que te protege del malware que cambia direcciones.",
+        "why": "Algunos programas maliciosos vigilan lo que copias y cambian una dirección de monedero por la del atacante.",
+        "how": "Una dirección cambiada parece la original a primera vista; solo comparar los caracteres la delata.",
+        "realLife": "Después de pegar, compara siempre los 4 primeros y los 4 últimos caracteres con la dirección que te envió tu amigo."
+      },
+      "check": {
+        "label": "Copiar, pegar y comprobar los 4 primeros y últimos caracteres",
+        "before": "Pegas la dirección y comparas el principio y el final con el original.",
+        "what": "Los caracteres coinciden. Tus 50 monedas de práctica llegan sin problema al monedero de tu amigo.",
+        "why": "Copiar y pegar evita erratas, y la comprobación detecta una dirección cambiada.",
+        "how": "Una dirección equivocada casi nunca tiene por casualidad los mismos 4 primeros y 4 últimos caracteres que la correcta.",
+        "realLife": "Para cantidades grandes, envía primero una pequeña prueba y pide a tu amigo que confirme que ha llegado."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Has enviado monedas a la dirección equivocada. ¿Qué puedes hacer?",
+    "a": "Pedir a una plataforma o a un banco que lo cancele",
+    "b": "Nada, salvo que el dueño de esa dirección las devuelva",
+    "c": "Esperar 24 horas y las monedas vuelven solas",
+    "explanation": "Una transacción confirmada es irreversible. Solo el dueño de la dirección de destino podría devolver las monedas, y solo si quiere."
+  },
+  "q2": {
+    "prompt": "¿Cuál es la forma más segura de introducir una dirección?",
+    "a": "Escribirla con mucho cuidado",
+    "b": "Copiarla y pegarla y comprobar los 4 primeros y últimos caracteres",
+    "c": "Usar la dirección que te manda por privado un desconocido amable",
+    "explanation": "Copiar y pegar evita erratas, y comprobar el principio y el final detecta una dirección que ha sido cambiada."
+  },
+  "misc": {
+    "refund": "Mucha gente cree que un pago se puede cancelar. En una blockchain nadie puede: una transacción confirmada es definitiva.",
+    "autoReturn": "Las transacciones no caducan ni vuelven. Si la dirección es válida, las monedas se quedan allí.",
+    "carefulTyping": "Hasta escribiendo con cuidado se cometen errores, y basta con un carácter equivocado para perderlo todo.",
+    "trustDm": "La dirección de un desconocido es adonde irían tus monedas. Los desconocidos amables por privado son una estafa clásica."
+  },
+  "t1": "Nunca escribas una dirección a mano.",
+  "t2": "Después de pegar, compara los 4 primeros y los 4 últimos caracteres.",
+  "t3": "Una transacción confirmada no se puede deshacer."
+}

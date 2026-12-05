@@ -22,6 +22,7 @@ export const LANGUAGES: Language[] = [
   { code: 'de', name: 'Deutsch', dir: 'ltr', status: 'beta', locale: 'de' },
   { code: 'sv', name: 'Svenska', dir: 'ltr', status: 'beta', locale: 'sv' },
   { code: 'fr', name: 'Français', dir: 'ltr', status: 'beta', locale: 'fr' },
+  { code: 'es', name: 'Español', dir: 'ltr', status: 'beta', locale: 'es' },
   // Right-to-left layout test: English text in an RTL layout. Development builds only.
   { code: 'rtl-test', name: 'RTL test', dir: 'rtl', status: 'dev', locale: 'en' },
 ];

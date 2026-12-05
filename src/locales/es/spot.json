@@ -1,0 +1,86 @@
+{
+  "title": "Detector de estafas",
+  "intro": "Mensajes que parecen reales, uno a uno. ¿Estafa o seguro?",
+  "start": "Empezar",
+  "scam": "Estafa",
+  "safe": "Parece seguro",
+  "right": "¡Bien visto!",
+  "wrong": "Esta vez no.",
+  "itWasScam": "Era una estafa.",
+  "itWasSafe": "Era seguro.",
+  "next": "Siguiente mensaje",
+  "count": "Mensaje {current} de {total}",
+  "done": "Acertaste {score} de {total} mensajes.",
+  "again": "Jugar otra vez",
+  "best": "Mejor puntuación: {score} de {total}",
+  "cardText": "¿Estafa o no? Pon a prueba tu ojo",
+  "channel": {
+    "sms": "SMS",
+    "email": "Correo",
+    "game": "Chat del juego",
+    "dm": "Mensaje privado",
+    "social": "Post del grupo"
+  },
+  "m": {
+    "parcel": {
+      "from": "Servicio de paquetería",
+      "text": "Tu paquete te espera. Paga 1,99 € de aduanas aquí en 24 h: parcel-delivery-help.info",
+      "why": "Un cargo sorpresa, un plazo y un enlace raro. Las empresas de reparto reales informan de los cargos en su propia app o web."
+    },
+    "skins": {
+      "from": "FreeSkinsBot",
+      "text": "¡Consigue 5000 monedas gratis, solo hoy! Inicia sesión con tu cuenta del juego en free-skins-gift.net",
+      "why": "Regalos gratis más iniciar sesión en otra web: así se roban cuentas. Inicia sesión solo dentro del juego o en su web oficial."
+    },
+    "library": {
+      "from": "Emma (de tu clase)",
+      "text": "¿Sigue en pie lo de la biblioteca a las 16:00?",
+      "why": "Un mensaje normal de alguien que conoces, sin enlaces, sin dinero y sin prisas."
+    },
+    "update": {
+      "from": "Tu app de monedero",
+      "text": "Hemos publicado una actualización. Actualiza la app desde la tienda oficial de tu móvil.",
+      "why": "Sin enlaces, nada que escribir, y te manda tú mismo a la tienda oficial. Aun así, ve por tu cuenta, no a través de un enlace."
+    },
+    "mentor": {
+      "from": "Crypto_Mentor",
+      "text": "Convertí 100 € en 5000 € en una semana. Envíame 50 € y te enseño cómo.",
+      "why": "Un desconocido que promete ganancias enormes y quiere que pagues primero. Un clásico."
+    },
+    "mum": {
+      "from": "Mamá (número nuevo)",
+      "text": "Hola, se me ha roto el móvil, este es mi número nuevo. ¿Me puedes enviar 50 € rápido? No llames, no puedo hablar.",
+      "why": "Un «número nuevo», dinero urgente y «no llames». Llama al número de verdad que ya tienes antes de hacer nada."
+    },
+    "sportsDay": {
+      "from": "Grupo de clase",
+      "text": "Recordatorio: el día del deporte es el viernes. ¡Traed una botella de agua y buen calzado!",
+      "why": "Solo información. Sin enlaces, sin dinero y sin nada en lo que iniciar sesión."
+    },
+    "verify": {
+      "from": "Wallet Support",
+      "text": "Detectado un inicio de sesión inusual. Verifica tu monedero introduciendo tu frase de recuperación de 12 palabras en 24 horas o será bloqueado.",
+      "why": "Ningún servicio real te pide nunca tu frase de recuperación. El plazo está ahí para asustarte."
+    },
+    "gg": {
+      "from": "Compañero de equipo",
+      "text": "gg! ¿otra partida?",
+      "why": "Solo un mensaje amable del juego. No te piden nada."
+    },
+    "giveaway": {
+      "from": "Mega Giveaways",
+      "text": "¡Enhorabuena, has ganado un móvil nuevo! Solo paga 5 € de envío para recibirlo.",
+      "why": "No puedes ganar un sorteo en el que no has participado. «Paga un poco para recibir tu premio» es una estafa."
+    },
+    "card": {
+      "from": "Tu banco",
+      "text": "Se ha aprobado un pago con tarjeta de 12,50 € en una cafetería. Si no fuiste tú, llama al número que aparece en el dorso de tu tarjeta.",
+      "why": "Sin enlaces y sin pedir códigos. Te dice que uses el número que ya tienes en tu tarjeta."
+    },
+    "job": {
+      "from": "Easy Job",
+      "text": "¡Dinero fácil! Recibe pagos en tu cuenta bancaria, reenvíalos y quédate con el 10 %.",
+      "why": "Así es como los delincuentes mueven dinero robado a través de las cuentas de jóvenes. Es ilegal y pueden cerrarte la cuenta."
+    }
+  }
+}

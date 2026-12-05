@@ -1,0 +1,94 @@
+{
+  "title": "Cerrojos para tus cuentas",
+  "hook": "Te llega al móvil un código de acceso de 6 cifras de tu app de cripto. No lo has pedido. Un minuto después, la cuenta de un amigo te escribe: «Uy, he enviado mi código a tu número sin querer. ¿Me lo reenvías?»",
+  "card1": "Las apps que guardan monedas por ti están protegidas con tu contraseña y un segundo paso, la [[two-factor|verificación en dos pasos]] (2FA): un código de una app o de un SMS.",
+  "analogy1": "La 2FA es como una puerta con dos cerraduras. Un ladrón que roba una llave sigue sin poder entrar, a menos que tú mismo le des la segunda.",
+  "card2": "Un código de un solo uso es precisamente la segunda llave. Cualquiera que te lo pida, aunque sea desde la cuenta de un amigo, está intentando entrar en tu cuenta. Nunca compartas códigos.",
+  "card3": "Usa una contraseña larga y distinta para cada cuenta, y guárdalas en un gestor de contraseñas. Si una web sufre una filtración, las demás siguen protegidas.",
+  "adviceIntro": "Un vídeo da «consejos de seguridad». ¿Cuáles son malos?",
+  "advice": {
+    "l1": {
+      "text": "Usa la misma contraseña segura en todas partes para acordarte.",
+      "why": "Si una web sufre una filtración, todas las cuentas con esa contraseña quedan abiertas."
+    },
+    "l2": {
+      "text": "Activa la 2FA con una app de autenticación.",
+      "why": "Un código de una app es más difícil de robar que un SMS."
+    },
+    "l3": {
+      "text": "Envía tu código de acceso al soporte si te lo pide.",
+      "why": "El soporte nunca necesita tus códigos. Quien lo pide está intentando entrar como si fuera tú."
+    },
+    "l4": {
+      "text": "Guarda contraseñas largas y distintas en un gestor de contraseñas.",
+      "why": "Él las recuerda por ti, así que nunca tienes que repetir ninguna."
+    },
+    "l5": {
+      "text": "Pon tu contraseña en tu biografía para no olvidarla.",
+      "why": "Todo lo que es público lo puede ver cualquiera."
+    }
+  },
+  "sim": {
+    "code": {
+      "prompt": "La cuenta de tu amigo escribe: «Te he enviado mi código de acceso sin querer, ¡reenvíamelo, porfa!»",
+      "send": {
+        "label": "Enviar el código",
+        "before": "Envías las 6 cifras a esa cuenta.",
+        "what": "El falso «amigo» usó el código para entrar en tu cuenta de la app y envió todas tus monedas de práctica a otro sitio.",
+        "why": "El código era tuyo: alguien estaba entrando en tu cuenta y lo necesitaba.",
+        "how": "Los códigos se envían a tu móvil precisamente porque solo tú debes tenerlos.",
+        "realLife": "Nunca compartas un código de acceso, lo pida quien lo pida."
+      },
+      "call": {
+        "label": "Llamar a tu amigo para comprobarlo",
+        "before": "Llamas a tu amigo antes de hacer nada.",
+        "what": "Tu amigo dice que no ha enviado nada: le han pirateado la cuenta. Te quedaste el código.",
+        "why": "Comprobarlo por otra vía fue inteligente. Pero nunca necesitas compartir un código, así que podías simplemente ignorarlo.",
+        "how": "Los estafadores usan a menudo cuentas pirateadas de gente que conoces, porque confías en ellas.",
+        "realLife": "Avisa a tu amigo de que le han pirateado la cuenta, y cambia también tu contraseña."
+      },
+      "change": {
+        "label": "No compartirlo y cambiar tu contraseña",
+        "before": "Ignoras la petición y cambias tu contraseña enseguida.",
+        "what": "Alguien tenía tu contraseña, pero no pudo pasar la segunda cerradura. Ahora tu contraseña es nueva y se ha quedado fuera.",
+        "why": "Un código inesperado significa que alguien escribió tu contraseña e intentó entrar.",
+        "how": "La 2FA lo detuvo. La contraseña nueva le quita la llave que ya tenía.",
+        "realLife": "Un código inesperado es un aviso: cambia tu contraseña enseguida."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Qué es la 2FA?",
+    "a": "Un segundo paso, como un código, además de tu contraseña",
+    "b": "Tener dos contraseñas para una misma cuenta",
+    "c": "Algo que solo usan los bancos",
+    "explanation": "La 2FA es algo que sabes (tu contraseña) más algo que tienes (tu móvil o una app)."
+  },
+  "q2": {
+    "prompt": "Recibes un código de acceso que no has pedido. ¿Qué significa?",
+    "a": "Es solo un fallo",
+    "b": "Puede que alguien esté intentando entrar con tu contraseña",
+    "c": "Un amigo lo necesita",
+    "explanation": "Normalmente alguien ha escrito tu contraseña. No compartas el código y cambia tu contraseña."
+  },
+  "q3": {
+    "prompt": "¿Por qué usar una contraseña distinta para cada cuenta?",
+    "a": "Si una web sufre una filtración, las demás siguen protegidas",
+    "b": "No importa mientras sea segura",
+    "c": "Para poder cambiarlas cada semana",
+    "explanation": "Una contraseña filtrada se prueba enseguida en otras webs. Las contraseñas distintas lo impiden."
+  },
+  "misc": {
+    "twoPasswords": "«La 2FA son dos contraseñas.» Es tu contraseña más algo que tienes, como tu móvil.",
+    "onlyBanks": "«Solo los bancos usan la 2FA.» La mayoría de las apps la ofrecen. Actívala siempre que puedas.",
+    "codeGlitch": "«Los códigos al azar son fallos.» Normalmente alguien está intentando entrar con tu contraseña.",
+    "codeShare": "«Un amigo necesita mi código.» Nadie necesita nunca tu código.",
+    "reuseOk": "«Una contraseña segura basta para todo.» Si se filtra una vez, todas las cuentas que la usan quedan abiertas.",
+    "pwChange": "«Lo importante es cambiar la contraseña a menudo.» Importan más las contraseñas largas y distintas que cambiarlas a menudo."
+  },
+  "t1": "Activa la [[two-factor|2FA]], a ser posible con una app de autenticación.",
+  "t2": "Nunca compartas un código de acceso, lo pida quien lo pida.",
+  "t3": "Usa contraseñas largas y distintas, guardadas en un gestor de contraseñas.",
+  "talk1": "¿Qué cuentas de nuestra familia tienen la 2FA activada?",
+  "talk2": "¿Qué haríamos si nos piratearan una de nuestras cuentas?"
+}

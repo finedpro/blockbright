@@ -1,0 +1,71 @@
+{
+  "title": "Cuando algo sale mal",
+  "hook": "Alguien perdió monedas por una estafa y lo contó en internet. Minutos después recibió un mensaje: «Soy experto en recuperación. Puedo recuperar tus monedas por una pequeña comisión.»",
+  "card1": "Si te estafan, actúa rápido: deja de enviar, cuéntaselo a un adulto, guarda capturas de pantalla y las direcciones, y denúncialo a la plataforma y a la policía.",
+  "analogy1": "Una estafa de recuperación es como un cerrajero falso que aparece justo después de un robo y se ofrece a recuperar tus cosas, si pagas primero.",
+  "card2": "Nadie puede deshacer una [[transaction|transacción]] en una blockchain. Quienes prometen «recuperar» monedas a cambio de una comisión son casi siempre estafadores que van a por las víctimas por segunda vez.",
+  "card3": "Sentir vergüenza es normal, pero callarse ayuda a los estafadores. Denunciar avisa a los demás, y la policía reúne esas denuncias.",
+  "sim": {
+    "recovery": {
+      "prompt": "Perdiste monedas de práctica en un sorteo falso. Ahora «CryptoRecoveryPro» te escribe: «Puedo rastrear y devolverte tus monedas. Paga 10 monedas por el software de recuperación.»",
+      "pay": {
+        "label": "Pagar 10 monedas para recuperar el resto",
+        "before": "Envías 10 monedas de práctica al «experto».",
+        "what": "Te pidieron 20 más por «impuestos» y luego desaparecieron. Perdiste 10 monedas más.",
+        "why": "Los estafadores de recuperación buscan a gente que acaba de perder dinero.",
+        "how": "Vigilan publicaciones y comentarios en los que la gente cuenta que la han estafado.",
+        "realLife": "La policía real y las plataformas reales nunca te cobran por estudiar un caso."
+      },
+      "proof": {
+        "label": "Pedirles que demuestren que son reales",
+        "before": "Pides pruebas antes de pagar.",
+        "what": "Te enviaron capturas de «clientes satisfechos». Falsas, pero convincentes. Todavía no has pagado.",
+        "why": "Las pruebas falsas son fáciles de fabricar. Hablar con ellos solo les da más oportunidades.",
+        "how": "Las capturas y las reseñas se pueden inventar en minutos.",
+        "realLife": "No discutas. Bloquea y denuncia."
+      },
+      "report": {
+        "label": "Bloquearlos, contárselo a tu padre o tu madre y denunciar",
+        "before": "Cortas la conversación y pides ayuda.",
+        "what": "Te ayudaron a denunciar la primera estafa a la plataforma y a la policía. La cuenta de «recuperación» también se denunció.",
+        "why": "Denunciar es lo que de verdad ayuda, y protege a los demás.",
+        "how": "La policía reúne las denuncias para detectar patrones y atrapar a los estafadores.",
+        "realLife": "En muchos países, también en España, se puede denunciar una estafa por internet ante la policía. Guarda las capturas de pantalla y las direcciones como prueba."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Alguien se ofrece a recuperar tus monedas perdidas a cambio de una comisión. ¿Qué es lo más probable?",
+    "a": "Una estafa de recuperación",
+    "b": "Un servicio real que puede deshacer la transacción",
+    "c": "La policía contactándote",
+    "explanation": "Nadie puede deshacer una transacción en una blockchain, y la policía nunca te cobra. Es una segunda estafa."
+  },
+  "q2": {
+    "prompt": "Te han estafado. ¿Qué debes hacer primero?",
+    "a": "Guardarlo en secreto",
+    "b": "Dejar de enviar, contárselo a un adulto y guardar las pruebas",
+    "c": "Enviar un poco más para desbloquear tu dinero",
+    "explanation": "Para, cuéntaselo a alguien de confianza, guarda las pruebas y denuncia."
+  },
+  "q3": {
+    "prompt": "¿Por qué denunciar una estafa si las monedas no se pueden recuperar?",
+    "a": "Avisa a los demás y ayuda a la policía a encontrar a los estafadores",
+    "b": "No sirve para nada",
+    "c": "Para que te metas en problemas",
+    "explanation": "Las denuncias ayudan a detener a los estafadores y protegen a los demás. Las víctimas no se meten en problemas por denunciar."
+  },
+  "misc": {
+    "recoveryReal": "«Los expertos en recuperación pueden deshacer transacciones.» Nadie puede deshacer una transacción en una blockchain.",
+    "recoveryPolice": "«Es la policía.» La policía nunca cobra por investigar.",
+    "hideIt": "«Lo guardo en secreto para que nadie se entere.» El silencio ayuda a los estafadores. Contárselo a un adulto es conseguir ayuda.",
+    "sendMore": "«Enviar más para desbloquear el resto.» Los estafadores siempre se inventan nuevas comisiones.",
+    "noPoint": "«Denunciar no sirve para nada.» Las denuncias ayudan a detener a los estafadores y protegen a los demás.",
+    "reportBlame": "«Me meteré en problemas si lo denuncio.» Las víctimas no se meten en problemas por denunciar un delito."
+  },
+  "t1": "Si te estafan: para, cuéntaselo a un adulto, guarda las pruebas, denuncia.",
+  "t2": "Nadie puede deshacer una [[transaction|transacción]] en una blockchain. «Recuperación a cambio de una comisión» es una estafa.",
+  "t3": "Denunciar ayuda a los demás, aunque las monedas no vuelvan.",
+  "talk1": "Si a alguno de nosotros le estafaran por internet, ¿a quién se lo contaríamos primero y qué haríamos?",
+  "talk2": "¿Por qué crees que la gente siente vergüenza después de que la estafen?"
+}

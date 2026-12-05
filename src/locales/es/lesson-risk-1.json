@@ -1,0 +1,100 @@
+{
+  "title": "Euforia, FOMO y rug pulls",
+  "hook": "Todo el mundo en el instituto habla de una moneda nueva. Un vídeo dice que ha subido un 500 % esta semana y que «todavía no es tarde». Sientes que te lo estás perdiendo.",
+  "card1": "Esa sensación tiene nombre: FOMO, el miedo a perderse algo. La euforia está hecha para que lo sientas, porque la gente con prisa no se para a comprobar.",
+  "analogy1": "La euforia es como una multitud corriendo hacia una tienda. Tú también empiezas a correr sin saber por qué. A veces hay rebajas. A veces, los que van delante son los que venden.",
+  "card2": "Los precios de las cripto tienen mucha [[volatility|volatilidad]]. Una moneda puede duplicarse en una semana y perder el 90 % la siguiente. A menudo, quienes la promocionaron son los primeros en vender.",
+  "card3": "En un [[rug-pull|rug pull]], los creadores de una moneda inflan la euforia, se quedan con el dinero de los compradores y desaparecen con él. El precio cae casi a cero, a menudo en minutos.",
+  "story": {
+    "title": "La moneda con nombre de serie",
+    "body": "A finales de octubre de 2021 salió una moneda nueva llamada SQUID, en referencia a la serie de éxito El juego del calamar, aunque los creadores de la serie no tenían nada que ver. Su precio pasó de alrededor de un céntimo a casi 2800 dólares estadounidenses el 1 de noviembre. Pero los compradores descubrieron que no podían vender. Entonces los creadores anónimos desaparecieron con unos 3,38 millones de dólares, y el precio se hundió casi a cero en minutos.",
+    "question": "¿Qué señales de alarma podrían haber visto los compradores?",
+    "answer": "Los creadores eran anónimos, la moneda usaba un nombre famoso sin permiso, el precio subía a una velocidad imposible y algunos compradores decían que no podían vender. Si no puedes salir, no es una inversión. Es una trampa."
+  },
+  "adviceIntro": "Un vídeo sobre una moneda nueva tiene millones de visualizaciones. ¿Qué líneas no seguirías?",
+  "advice": {
+    "l1": {
+      "text": "Mete todos tus ahorros. ¡Solo se vive una vez!",
+      "why": "Nunca metas más de lo que puedes permitirte perder por completo. Los precios pueden caer a cero."
+    },
+    "l2": {
+      "text": "Pide dinero prestado a tus amigos para comprar más ahora.",
+      "why": "Si el precio baja, pierdes las monedas y además sigues debiendo el dinero."
+    },
+    "l3": {
+      "text": "Usa solo dinero que podrías perder sin que te duela.",
+      "why": "Los precios de las cripto pueden hundirse. Usar solo lo que puedes perder te protege."
+    },
+    "l4": {
+      "text": "No vendas nunca, aunque se hunda. ¡Diamond hands!",
+      "why": "Este tipo de eslóganes mantiene dentro a los compradores mientras los promotores venden. Haz tu propio plan."
+    },
+    "l5": {
+      "text": "Comprueba quién creó la moneda y si de verdad puedes venderla.",
+      "why": "Los creadores anónimos y las monedas que no se pueden vender son señales clásicas de rug pull."
+    }
+  },
+  "sim": {
+    "hype": {
+      "prompt": "Un amigo dice: «¡Esta moneda sube un 50 % al día! ¡Mete ya el dinero de tu cumpleaños, antes de que sea tarde!»",
+      "all": {
+        "label": "Meter todo el dinero de tu cumpleaños",
+        "before": "Gastas todo el dinero de tu cumpleaños en la moneda.",
+        "what": "Dos días después, los creadores vendieron sus monedas y el precio cayó un 95 %. El dinero de tu cumpleaños casi ha desaparecido.",
+        "why": "Cuando un precio sube así de rápido, suele ser euforia, y quienes la empezaron venden a los que llegan tarde.",
+        "how": "El precio solo sube mientras lleguen compradores nuevos. Cuando dejan de llegar, puede hundirse.",
+        "realLife": "Nunca metas dinero que no puedas permitirte perder, y nunca porque alguien diga «ahora o nunca»."
+      },
+      "little": {
+        "label": "Meter solo un poco, para probar",
+        "before": "Metes una pequeña parte de tu dinero.",
+        "what": "El precio se hundió y tu pequeña cantidad casi ha desaparecido. Duele menos, pero sigue perdida.",
+        "why": "Gastar menos limita el daño, pero no convierte una mala moneda en buena.",
+        "how": "Incluso las compras pequeñas suman al dinero que se llevan los primeros vendedores.",
+        "realLife": "Mantener cantidades pequeñas es sensato. Comprobar la moneda primero es más sensato todavía."
+      },
+      "research": {
+        "label": "Esperar y comprobar la moneda primero",
+        "before": "Buscas quién creó la moneda y si la gente puede venderla.",
+        "what": "Encontraste creadores anónimos y relatos de gente que no puede vender. Te quedaste con tu dinero.",
+        "why": "Las oportunidades reales no desaparecen en un día. Tomarte tiempo para comprobar te protege de la euforia.",
+        "how": "La euforia funciona metiendo prisa a la gente. Frenar rompe la trampa.",
+        "realLife": "Pregúntate: ¿quién la creó, puedo venderla y qué pasa si cae a cero?"
+      }
+    }
+  },
+  "q1": {
+    "prompt": "Una moneda ha subido un 500 % esta semana y todo el mundo habla de ella. ¿Qué es lo sensato?",
+    "a": "Comprar ya antes de perder la oportunidad",
+    "b": "Frenar y comprobar quién la creó y si podrías venderla",
+    "c": "Comprar, porque si todo el mundo habla de ella debe de ser segura",
+    "explanation": "El FOMO y la euforia te empujan a actuar rápido. Frenar para comprobar es lo que te protege."
+  },
+  "q2": {
+    "prompt": "¿Qué es un rug pull?",
+    "a": "Los creadores inflan una moneda, se quedan con el dinero de los compradores y desaparecen",
+    "b": "Una pequeña bajada de precio normal",
+    "c": "Algo que solo pasa con monedas diminutas de las que nadie ha oído hablar",
+    "explanation": "En un rug pull, la gente que hay detrás de una moneda cobra y desaparece, y deja a los compradores con monedas que ya casi no valen nada."
+  },
+  "q3": {
+    "prompt": "¿Cuánto deberías meter en una moneda arriesgada?",
+    "a": "Todo, para la mayor ganancia",
+    "b": "Pedir prestado un poco más, ya que el precio va a subir",
+    "c": "Solo lo que podrías perder por completo sin que te doliera",
+    "explanation": "Los precios de las cripto pueden caer a cero. Usa solo dinero que puedas permitirte perder y nunca pidas prestado para comprar."
+  },
+  "misc": {
+    "fomoBuy": "«Si no compro ahora, me lo pierdo para siempre.» La euforia está hecha para que sientas eso. Las oportunidades reales te dejan tiempo para comprobar.",
+    "popularSafe": "«Si todo el mundo habla de ella, debe de ser segura.» Popular no significa seguro. Los rug pulls necesitan multitudes.",
+    "normalDip": "«Un rug pull es solo una bajada normal.» Es una estafa: los creadores se quedan el dinero y desaparecen.",
+    "onlyBigCoins": "«Solo afecta a monedas diminutas y desconocidas.» SQUID salía en las noticias antes de hundirse.",
+    "allIn": "«Apostarlo todo para la mayor ganancia.» Cuanto más metes, más puedes perder.",
+    "borrow": "«Pedir prestado está bien si el precio va a subir.» Nadie lo sabe. Si baja, sigues debiendo el dinero."
+  },
+  "t1": "La euforia y el FOMO están hechos para meterte prisa. Frena y comprueba.",
+  "t2": "Usa solo dinero que podrías perder por completo. Nunca pidas prestado para comprar.",
+  "t3": "Los creadores anónimos y las monedas imposibles de vender son señales de un [[rug-pull|rug pull]].",
+  "talk1": "¿Alguna vez has comprado algo porque todo el mundo lo tenía? ¿Cómo salió?",
+  "talk2": "Si tuvieras 50 euros, ¿cuánto estarías dispuesto a perder por completo?"
+}

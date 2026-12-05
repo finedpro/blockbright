@@ -1,0 +1,94 @@
+{
+  "title": "Apps de trading, apalancamiento y apuestas",
+  "hook": "Una app muestra: «¡Opera con apalancamiento x100! ¡Convierte 10 € en 1000 €!» Colores vivos, confeti y una cuenta atrás.",
+  "card1": "El [[leverage|apalancamiento]] es operar con dinero prestado. Con x100, un movimiento del precio del 1 % en tu contra borra todo lo que has puesto.",
+  "analogy1": "El apalancamiento es como andar por una cuerda floja 100 veces más alta. Un pequeño tambaleo que cerca del suelo no importa se convierte en una caída desde el tejado.",
+  "card2": "Algunas apps están diseñadas como juegos, con confeti, rachas y notificaciones. Es para que sigas operando, porque eso le da dinero a la app.",
+  "card3": "Los casinos cripto y las webs de apuestas a menudo no tienen licencia ni controlan la edad. Apostar con cripto sigue siendo apostar, y a la larga gana la casa.",
+  "adviceIntro": "Comentarios bajo un vídeo de trading. ¿Cuáles no seguirías?",
+  "advice": {
+    "l1": {
+      "text": "Usa el máximo apalancamiento. Así es como los profesionales se hacen ricos.",
+      "why": "Con mucho apalancamiento, un movimiento mínimo en contra lo borra todo."
+    },
+    "l2": {
+      "text": "Nunca operes con dinero que necesites.",
+      "why": "Al operar se puede perder todo."
+    },
+    "l3": {
+      "text": "¿Has perdido dinero? Recupéralo con una apuesta más grande.",
+      "why": "Perseguir las pérdidas es como las pérdidas pequeñas se vuelven grandes."
+    },
+    "l4": {
+      "text": "Desactiva las notificaciones de las apps de trading.",
+      "why": "Las notificaciones están hechas para que vuelvas a la app."
+    },
+    "l5": {
+      "text": "Los casinos cripto son geniales, no comprueban tu edad.",
+      "why": "Sin control de edad suele significar sin licencia y sin protección."
+    }
+  },
+  "sim": {
+    "lever": {
+      "prompt": "Una app de trading te ofrece un «bono gratis» de 50 monedas si abres ahora mismo una posición con apalancamiento x100.",
+      "go": {
+        "label": "Abrir una posición x100 con 20 monedas",
+        "before": "Usas 20 monedas de práctica con apalancamiento x100.",
+        "what": "El precio se movió un 1 % en contra en un minuto. Tus 20 monedas se borraron, y el bono tenía condiciones imposibles de cumplir.",
+        "why": "Con x100, un movimiento del 1 % en contra es una pérdida del 100 %.",
+        "how": "La app cierra tu posición automáticamente cuando se acaba tu dinero. Eso se llama liquidación.",
+        "realLife": "El apalancamiento y los bonos están hechos para que operes más. Muchos países los limitan para principiantes."
+      },
+      "small": {
+        "label": "Probar un apalancamiento x2 con 5 monedas",
+        "before": "Usas 5 monedas de práctica con apalancamiento x2.",
+        "what": "El precio bajó y luego volvió a subir. Acabaste donde empezaste, pero fue estresante verlo.",
+        "why": "Un apalancamiento menor es menos peligroso, pero sigue siendo dinero prestado y los movimientos son el doble de grandes.",
+        "how": "Con x2, un movimiento del 50 % en contra borra la posición.",
+        "realLife": "Como principiante, no necesitas apalancamiento en absoluto."
+      },
+      "skip": {
+        "label": "Pasar y cerrar la app",
+        "before": "Ignoras la oferta.",
+        "what": "Te quedaste con todas tus monedas y no te dejaste arrastrar por el bono.",
+        "why": "Los «bonos gratis» con condiciones existen para que asumas riesgos.",
+        "how": "La app gana dinero con las comisiones de cada operación, ganes o pierdas.",
+        "realLife": "Si una app te empuja a actuar ya, da un paso atrás."
+      }
+    }
+  },
+  "q1": {
+    "prompt": "¿Qué significa un apalancamiento x100?",
+    "a": "Un movimiento del 1 % en contra puede borrar todo lo que has puesto",
+    "b": "Siempre ganas 100 veces más",
+    "c": "La app te protege de las pérdidas",
+    "explanation": "El apalancamiento multiplica las pérdidas igual que las ganancias. Con x100, un movimiento mínimo en contra acaba con la posición."
+  },
+  "q2": {
+    "prompt": "¿Por qué algunas apps de trading usan confeti, rachas y notificaciones?",
+    "a": "Para que aprender sea divertido",
+    "b": "Para que operes más",
+    "c": "Para premiar las buenas operaciones",
+    "explanation": "Más trading significa más comisiones para la app. El diseño tipo juego está ahí para que vuelvas."
+  },
+  "q3": {
+    "prompt": "Has perdido monedas en una apuesta. ¿Qué es lo sensato?",
+    "a": "Apostar más para recuperarlas",
+    "b": "Parar, aceptar la pérdida y hablarlo con alguien",
+    "c": "Seguir, la suerte va a cambiar",
+    "explanation": "Perseguir las pérdidas suele hacerlas más grandes. Parar y hablarlo con alguien es la decisión fuerte."
+  },
+  "misc": {
+    "leverageWin": "«El apalancamiento es ganar más.» También pierdes mucho más rápido.",
+    "leverageSafe": "«La app me protege.» La app simplemente cierra tu posición cuando se acaba tu dinero.",
+    "appCares": "«Quieren que me divierta.» Quieren que operes más, porque eso les da dinero.",
+    "appReward": "«El confeti significa que he operado bien.» Las apps celebran las operaciones, no las buenas decisiones.",
+    "chaseLoss": "«Lo recuperaré todo con una apuesta más grande.» Perseguir las pérdidas suele hacerlas más grandes.",
+    "waitLuck": "«La suerte va a cambiar.» Cada apuesta es independiente. Las probabilidades no te deben una victoria."
+  },
+  "t1": "El [[leverage|apalancamiento]] multiplica las pérdidas igual de rápido que las ganancias.",
+  "t2": "Las apps que parecen juegos están hechas para que sigas operando.",
+  "t3": "Apostar con cripto sigue siendo apostar. Nunca persigas tus pérdidas.",
+  "talk1": "¿Qué apps de nuestros móviles se esfuerzan más en que volvamos? ¿Cómo lo hacen?",
+  "talk2": "¿Con quién podrías hablar si algún día las apuestas o el trading se te fueran de las manos?"
+}

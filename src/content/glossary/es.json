@@ -1,0 +1,23 @@
+{
+  "address": {"term": "dirección", "definition": "Un código público que identifica un monedero. Los demás lo necesitan para enviarte monedas."},
+  "wallet": {"term": "monedero", "definition": "Una app o un dispositivo que guarda las claves de tus monedas y te permite enviarlas y recibirlas."},
+  "private-key": {"term": "clave privada", "definition": "Un código secreto que demuestra que eres dueño de las monedas de una dirección. Quien la tenga puede moverlas."},
+  "seed-phrase": {"term": "frase de recuperación", "definition": "12 o 24 palabras que restauran un monedero y todas sus claves. Nunca la compartas con nadie."},
+  "transaction": {"term": "transacción", "definition": "Un envío de monedas de una dirección a otra, registrado en la blockchain."},
+  "fee": {"term": "comisión", "definition": "Un pequeño pago a la red por procesar una transacción."},
+  "irreversible": {"term": "irreversible", "definition": "No se puede deshacer. Una transacción cripto confirmada no se puede cancelar ni devolver."},
+  "blockchain": {"term": "blockchain", "definition": "Un registro compartido de transacciones, mantenido por muchos ordenadores, que nadie puede cambiar a escondidas."},
+  "airdrop": {"term": "airdrop", "definition": "Un reparto gratuito de monedas o tokens a muchos monederos. Los hay reales, pero los airdrops falsos son un truco habitual para que conectes tu monedero."},
+  "phishing": {"term": "phishing", "definition": "Un engaño en el que los estafadores se hacen pasar por alguien de confianza, a menudo con un mensaje o una web falsos, para robar tus contraseñas o tu frase de recuperación."},
+  "cryptocurrency": {"term": "criptomoneda", "definition": "Dinero digital que funciona en una red de ordenadores en lugar de un banco. Bitcoin fue la primera."},
+  "block": {"term": "bloque", "definition": "Un lote de transacciones que se añaden juntas a la blockchain. Cada bloque está unido al anterior."},
+  "exchange": {"term": "plataforma de intercambio", "definition": "Una plataforma donde se compran y venden criptomonedas, a menudo con euros o dólares. La mayoría son solo para adultos."},
+  "volatility": {"term": "volatilidad", "definition": "Cuánto y qué tan rápido sube y baja un precio. Los precios de las criptomonedas son muy volátiles."},
+  "rug-pull": {"term": "rug pull", "definition": "Una estafa en la que los creadores de una moneda se llevan el dinero de los compradores y desaparecen, dejando la moneda casi sin valor."},
+  "kyc": {"term": "KYC (verificación de identidad)", "definition": "La comprobación de identidad que hace una plataforma autorizada antes de que puedas usarla, normalmente con un documento de identidad."},
+  "token": {"term": "token", "definition": "Una moneda creada sobre una blockchain que ya existe en lugar de tener la suya propia. Cualquiera puede crear uno en minutos."},
+  "stablecoin": {"term": "stablecoin", "definition": "Una moneda que intenta valer siempre lo mismo que el dinero normal, por ejemplo 1 euro o 1 dólar."},
+  "confirmation": {"term": "confirmación", "definition": "Cada nuevo bloque que se añade después del que contiene tu transacción. Cuantas más confirmaciones, más difícil es cambiarla."},
+  "two-factor": {"term": "verificación en dos pasos (2FA)", "definition": "Un segundo paso al iniciar sesión, como un código de una app, además de tu contraseña."},
+  "leverage": {"term": "apalancamiento", "definition": "Operar con dinero prestado. Hace mucho más grandes tanto las ganancias como las pérdidas."}
+}
